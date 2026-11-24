@@ -1,0 +1,30 @@
+{
+  "id": "20261123-211539-6cbe",
+  "name": "NPU probe: LFM3-1.7B int8 (OpenVINO official export), OpenVINO 2026.4.1",
+  "command": "<venvs>/openvino/Scripts/python.exe -I <bench-queue>/scripts/ov-npu-probe.py --canary <models>/ov/LFM2.5-350M-int8-ov --models <models>/ov/LFM3-1.7B-int8-ov",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "Yuri (openvino#40098) gets 6/7 CPU-identical prompts with this IR on Panther Lake + custom NPU DLL; this is Meteor Lake 155H, driver 5600, stock wheel",
+  "series": "ov-npu-probe",
+  "tags": {
+    "openvino": "2026.4.1",
+    "driver": "5600",
+    "model": "LFM3-int8"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T01:15:39.044Z",
+  "startedAt": "2026-11-24T01:17:32.306Z",
+  "endedAt": "2026-11-24T01:21:18.762Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

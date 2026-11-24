@@ -1,0 +1,21 @@
+{
+ "head": "LFM3-1.7B-int4-cw-ov on NPU: 0 of 2 prompts token-for-token identical to CPU (32 greedy tokens, prompts 10 to 176 tokens)",
+ "identical": 0,
+ "rows": [
+  {
+   "promptTokens": 10,
+   "cpuTokPerSec": 19.1,
+   "verdict": "FAILED",
+   "error": "Exception from src\\inference\\src\\cpp\\infer_request.cpp:224:"
+  },
+  {
+   "promptTokens": 176,
+   "cpuTokPerSec": 20.7,
+   "verdict": "FAILED",
+   "error": "Exception from src\\inference\\src\\cpp\\infer_request.cpp:224:"
+  }
+ ],
+ "npuLoadS": 35.9,
+ "cpuLoadS": 5.1,
+ "npuError": null
+}

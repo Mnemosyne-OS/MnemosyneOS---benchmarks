@@ -1,0 +1,14 @@
+benchq: job 20261124-001009-5040 "NPU settings sweep: LFM3-1.7B-int4-cw-ov [vopt-no]"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-nightly-liquid/Scripts/python.exe -I <bench-queue>/scripts/ov-npu-parity.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --doc <fixtures>/longdoc-165.txt --prompts 2 --gen 32 --max-prompt 512 --config "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\"}"
+benchq: started 2026-11-24T04:17:17.689Z
+
+LFM3-1.7B-int4-cw-ov on NPU: 2 of 2 prompts token-for-token identical to CPU (32 greedy tokens, prompts 10 to 176 tokens)
+model <models>/ov/LFM3-1.7B-int4-cw-ov; NPU config {"NPUW_LLM_OPTIMIZE_V_TENSORS":"NO"}; MAX_PROMPT_LEN 512; load CPU 2.0 s, NPU 40.5 s (compile included)
+| prompt tokens | verdict | NPU tok/s | CPU tok/s | NPU first token ms |
+|---|---|---|---|---|
+| 10 | IDENTICAL | 0.3 | 33.1 | 5154 |
+| 176 | IDENTICAL | 0.3 | 34.8 | 3924 |
+
+
+benchq: ended 2026-11-24T04:21:57.270Z code=0 signal=null

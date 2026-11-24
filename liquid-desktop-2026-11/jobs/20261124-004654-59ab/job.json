@@ -1,0 +1,28 @@
+{
+  "id": "20261124-004654-59ab",
+  "name": "NPU speed control: LFM3-1.7B-int4-cw-ov on openvino-nightly-liquid",
+  "command": "<venvs>/openvino-nightly-liquid/Scripts/python.exe -I <bench-queue>/scripts/ov-speed.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --device NPU --gen 64",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "parity script gave LFM2.5-1.2B 1.3 tok/s on NPU (job 4ac9) vs 29 on 19/11 with ov-speed: is it the build, the script or the machine",
+  "series": "ov-npu-sweep",
+  "tags": {
+    "variant": "speed-openvino-nightly-liquid"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T04:46:54.268Z",
+  "startedAt": "2026-11-24T04:55:56.180Z",
+  "endedAt": "2026-11-24T05:08:04.137Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": "20261124-002818-d0c9"
+}

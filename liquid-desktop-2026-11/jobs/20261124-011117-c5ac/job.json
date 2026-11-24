@@ -1,0 +1,28 @@
+{
+  "id": "20261124-011117-c5ac",
+  "name": "NPU speed: LFM2.5-1.2B on 2026.5.1rc1 stock",
+  "command": "<venvs>/openvino-5.1rc1/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov --device NPU --gen 64",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "Liquid 5.1 DLL bc9d3ae423 (sha256 0e8bb225) on its exact base 2026.5.1rc1 (090a5ac5241); the 1119 DLL made NPU ~18x slower",
+  "series": "ov-npu-sweep",
+  "tags": {
+    "variant": "rc1-stock"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T05:11:17.729Z",
+  "startedAt": "2026-11-24T05:11:17.968Z",
+  "endedAt": "2026-11-24T05:14:00.151Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

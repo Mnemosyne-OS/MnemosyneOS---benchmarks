@@ -1,0 +1,111 @@
+{
+  "fixed": 1,
+  "models": 1,
+  "rows": [
+    {
+      "config": "default",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": true,
+      "loadS": 2.3,
+      "genS": 60.87,
+      "text": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light"
+    },
+    {
+      "config": "default",
+      "model": "LFM3-1.7B-int8-ov",
+      "canary": false,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "attn STATIC",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": true,
+      "loadS": 2.3,
+      "genS": 59.61,
+      "text": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light"
+    },
+    {
+      "config": "attn STATIC",
+      "model": "LFM3-1.7B-int8-ov",
+      "canary": false,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "attn PYRAMID",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": true,
+      "loadS": 2.2,
+      "genS": 58.37,
+      "text": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light"
+    },
+    {
+      "config": "attn PYRAMID",
+      "model": "LFM3-1.7B-int8-ov",
+      "canary": false,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "attn DYNAMIC",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "attn HFA",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\infer_request.cpp:246:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "no V-opt",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": true,
+      "loadS": 2.3,
+      "genS": 57.27,
+      "text": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light"
+    },
+    {
+      "config": "no V-opt",
+      "model": "LFM3-1.7B-int8-ov",
+      "canary": false,
+      "ok": true,
+      "loadS": 17.5,
+      "genS": 278.15,
+      "text": "We need to explain in three sentences why the sky is blue. The question: \"Explain in three sentences why the sky is blue. Explain in three sentences why",
+      "agree": 0.14,
+      "overlap": 0.83,
+      "verdict": "OK",
+      "cpuText": "We need to explain why the sky is blue in three sentences. The user asks: \"Explain in three sentences why the sky is blue.\" So we need to"
+    }
+  ]
+}

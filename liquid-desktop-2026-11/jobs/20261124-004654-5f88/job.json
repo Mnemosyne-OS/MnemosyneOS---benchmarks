@@ -1,0 +1,28 @@
+{
+  "id": "20261124-004654-5f88",
+  "name": "NPU speed control: LFM2.5-1.2B on openvino-nightly (stock DLL)",
+  "command": "<venvs>/openvino-nightly/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov --device NPU --gen 64",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "stable 24.7 tok/s (5cfa); separates nightly from Liquid DLL",
+  "series": "ov-npu-sweep",
+  "tags": {
+    "variant": "speed-openvino-nightly"
+  },
+  "after": [],
+  "status": "failed",
+  "submittedAt": "2026-11-24T04:46:54.506Z",
+  "startedAt": "2026-11-24T05:08:05.149Z",
+  "endedAt": "2026-11-24T05:08:20.277Z",
+  "exitCode": 2816,
+  "error": null,
+  "retryOf": null
+}

@@ -1,0 +1,28 @@
+{
+  "id": "20261124-001009-5040",
+  "name": "NPU settings sweep: LFM3-1.7B-int4-cw-ov [vopt-no]",
+  "command": "<venvs>/openvino-nightly-liquid/Scripts/python.exe -I <bench-queue>/scripts/ov-npu-parity.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --doc <fixtures>/longdoc-165.txt --prompts 2 --gen 32 --max-prompt 512 --config \"{\\\"NPUW_LLM_OPTIMIZE_V_TENSORS\\\":\\\"NO\\\"}\"",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "why LFM3 is 0.3 tok/s on NPU (job 2b56); 2 prompts, 32 tokens, MAX_PROMPT_LEN 512; Liquid DLL",
+  "series": "ov-npu-sweep",
+  "tags": {
+    "variant": "vopt-no"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T04:10:09.656Z",
+  "startedAt": "2026-11-24T04:17:17.646Z",
+  "endedAt": "2026-11-24T04:21:57.270Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

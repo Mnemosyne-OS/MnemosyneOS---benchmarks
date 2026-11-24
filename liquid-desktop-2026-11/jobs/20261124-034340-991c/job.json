@@ -1,0 +1,28 @@
+{
+  "id": "20261124-034340-991c",
+  "name": "NPU LFM3 partition knob [pipeline-none]",
+  "command": "<venvs>/openvino-5.1rc1-liquid/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --device NPU --gen 32 --repeat 1 --config \"{\\\"NPUW_LLM_OPTIMIZE_V_TENSORS\\\":\\\"NO\\\",\\\"NPUW_LLM_VOCAB_ASYM_SHARED\\\":\\\"NO\\\",\\\"++NPUW_LLM_GENERATE_CONFIG\\\":{\\\"NPUW_ONLINE_PIPELINE\\\":\\\"NONE\\\"}}\"",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 6,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "every NPUW_LLM setting leaves LFM3 at 0.5 tok/s; try the partitioning of the generate model",
+  "series": "ov-npu-regression",
+  "tags": {
+    "variant": "part-pipeline-none"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T07:43:40.255Z",
+  "startedAt": "2026-11-24T07:57:59.663Z",
+  "endedAt": "2026-11-24T08:00:31.580Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

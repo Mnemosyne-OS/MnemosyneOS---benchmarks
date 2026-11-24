@@ -1,0 +1,8 @@
+benchq: job 20261123-221742-114a "NPU parity + speed, long prompts: LFM3-1.7B-int4-cw-ov, nightly 20261119 + Liquid NPU DLL"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-nightly-liquid/Scripts/python.exe -I <bench-queue>/scripts/ov-npu-parity.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --doc <fixtures>/longdoc-165.txt --config "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\"}"
+benchq: started 2026-11-24T02:17:44.753Z
+
+CPU reference failed: exit 1: Traceback (most recent call last): |   File "<bench-queue>\scripts\ov-npu-parity.py", line 153, in <module> |     main() |   File "<bench-queue>\scripts\ov-npu-parity.py", line 99, in main |     child(a.model, a.child, a.config, a.gen, a.max_prompt, a.doc) |   File "<bench-queue>\scripts\ov-npu-parity.py", line 47, in child |     pipe = ovg.LLMPipeline(model, device, **cfg) |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | RuntimeError: Exception from src\inference\src\cpp\core.cpp:120: | Exception from src\inference\src\dev\plugin.cpp:54: | Exception from src\plugins\intel_cpu\src\config.cpp:515: | NotFound: Unsupported property NPUW_LLM_OPTIMIZE_V_TENSORS by CPU plugin.
+
+benchq: ended 2026-11-24T02:17:46.215Z code=1 signal=null

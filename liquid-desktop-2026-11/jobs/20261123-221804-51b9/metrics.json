@@ -1,0 +1,8 @@
+{
+ "head": "LFM3-1.7B-int8-ov on NPU: REFUSED (timeout after 3600 s)",
+ "identical": 0,
+ "rows": [],
+ "npuLoadS": null,
+ "cpuLoadS": 1.6,
+ "npuError": "timeout after 3600 s"
+}

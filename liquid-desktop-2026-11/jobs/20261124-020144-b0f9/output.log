@@ -1,0 +1,30 @@
+benchq: job 20261124-020144-b0f9 "NPU speed: LFM3 int4-cw, 5.1rc1 + Liquid DLL, V-opt NO + vocab-asym-shared NO"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-5.1rc1-liquid/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --device NPU --gen 64 --config "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\"}"
+benchq: started 2026-11-24T06:01:46.721Z
+
+ov-speed: measuring the idle machine for 10 s
+LFM3-1.7B-int4-cw-ov · NPU: 0.4 tok/s, 0.01 CPU cores used, +7.8 % machine CPU
+{
+  "model": "LFM3-1.7B-int4-cw-ov",
+  "device": "NPU",
+  "deviceName": "Intel(R) AI Boost",
+  "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+  "loadMs": 77836,
+  "genTokens": 64,
+  "genTokPerSec": 0.4,
+  "genTokPerSecMin": 0.4,
+  "genTokPerSecMax": 0.5,
+  "firstTokenMs": 3911,
+  "repeat": 3,
+  "procCores": 0.01,
+  "baselineCpuPct": 25.2,
+  "machineCpuPct": 33.0,
+  "addedCpuPct": 7.8,
+  "baselineNvPct": 37.5,
+  "nvUtilPct": 50.5,
+  "rssMB": 2038,
+  "logicalCpus": 22
+}
+
+benchq: ended 2026-11-24T06:11:25.418Z code=0 signal=null

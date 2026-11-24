@@ -1,0 +1,30 @@
+benchq: job 20261124-015137-f931 "NPU 4.1->5.1 regression hunt: LFM2.5-1.2B on 5.1rc1 [vocab-asym-shared-no]"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-5.1rc1/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov --device NPU --gen 64 --config "{\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\"}"
+benchq: started 2026-11-24T06:00:16.323Z
+
+ov-speed: measuring the idle machine for 10 s
+LFM2.5-1.2B-Instruct-int4-gq-ov · NPU: 31.4 tok/s, 0.13 CPU cores used, +0.3 % machine CPU
+{
+  "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+  "device": "NPU",
+  "deviceName": "Intel(R) AI Boost",
+  "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+  "loadMs": 14338,
+  "genTokens": 64,
+  "genTokPerSec": 31.4,
+  "genTokPerSecMin": 31.3,
+  "genTokPerSecMax": 31.5,
+  "firstTokenMs": 1243,
+  "repeat": 3,
+  "procCores": 0.13,
+  "baselineCpuPct": 7.5,
+  "machineCpuPct": 7.8,
+  "addedCpuPct": 0.3,
+  "baselineNvPct": 0.0,
+  "nvUtilPct": 0,
+  "rssMB": 2153,
+  "logicalCpus": 22
+}
+
+benchq: ended 2026-11-24T06:00:54.871Z code=0 signal=null

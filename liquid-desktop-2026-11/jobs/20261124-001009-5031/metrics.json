@@ -1,0 +1,27 @@
+{
+ "head": "LFM3-1.7B-int4-cw-ov on NPU: 1 of 2 prompts token-for-token identical to CPU (32 greedy tokens, prompts 10 to 176 tokens)",
+ "identical": 1,
+ "rows": [
+  {
+   "promptTokens": 10,
+   "cpuTokPerSec": 21.8,
+   "verdict": "IDENTICAL",
+   "npuTokPerSec": 0.3,
+   "npuFirstTokenMs": 4295,
+   "cpuFirstTokenMs": 4542,
+   "npuText": "We need to explain in three sentences why the sky is blue. The user asks: \"Explain in three sentences why the sky is blue.\" So we need to",
+   "cpuText": "We need to explain in three sentences why the sky is blue. The user asks: \"Explain in three sentences why the sky is blue.\" So we need to"
+  },
+  {
+   "promptTokens": 176,
+   "cpuTokPerSec": 22.5,
+   "verdict": "DIVERGES at token 29",
+   "npuTokPerSec": 0.3,
+   "npuFirstTokenMs": 4140,
+   "cpuFirstTokenMs": 1354
+  }
+ ],
+ "npuLoadS": 90,
+ "cpuLoadS": 2.5,
+ "npuError": null
+}

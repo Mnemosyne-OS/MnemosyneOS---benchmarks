@@ -1,0 +1,28 @@
+{
+  "id": "20261124-034341-8d9b",
+  "name": "NPU LFM2.5 partition plan dump (reference)",
+  "command": "<venvs>/openvino-5.1rc1-liquid/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov --device NPU --gen 32 --repeat 1 --config \"{\\\"NPUW_LLM_VOCAB_ASYM_SHARED\\\":\\\"NO\\\",\\\"++NPUW_LLM_GENERATE_CONFIG\\\":{\\\"NPUW_ONLINE_DUMP_PLAN\\\":\\\"<npu-plan>/lfm25-generate.xml\\\"}}\"",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 6,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": null,
+  "series": "ov-npu-regression",
+  "tags": {
+    "variant": "part-dump-lfm25"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T07:43:41.199Z",
+  "startedAt": "2026-11-24T08:06:55.939Z",
+  "endedAt": "2026-11-24T08:07:14.789Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

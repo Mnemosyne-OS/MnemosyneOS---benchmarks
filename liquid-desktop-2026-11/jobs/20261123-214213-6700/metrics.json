@@ -1,0 +1,200 @@
+{
+  "fixed": 3,
+  "models": 3,
+  "rows": [
+    {
+      "config": "default",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": true,
+      "loadS": 3.4,
+      "genS": 57.74,
+      "text": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light"
+    },
+    {
+      "config": "default",
+      "model": "LFM3-1.7B-int8-ov",
+      "canary": false,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "default",
+      "model": "LFM3-1.7B-int4-cw-ov",
+      "canary": false,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "default",
+      "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+      "canary": false,
+      "ok": true,
+      "loadS": 29.5,
+      "genS": 26.38,
+      "text": "The sky appears blue due to a phenomenon called Rayleigh scattering, where shorter wavelengths of light (like blue) are scattered more by the atmosphere than longer wavelengths.",
+      "agree": 0.59,
+      "overlap": 0.94,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to a phenomenon called Rayleigh scattering, where shorter wavelengths of light (blue and violet) are scattered more by the atmosphere than longer wavelengths"
+    },
+    {
+      "config": "attn STATIC",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": true,
+      "loadS": 3.6,
+      "genS": 60.49,
+      "text": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light"
+    },
+    {
+      "config": "attn STATIC",
+      "model": "LFM3-1.7B-int8-ov",
+      "canary": false,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "attn STATIC",
+      "model": "LFM3-1.7B-int4-cw-ov",
+      "canary": false,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "attn STATIC",
+      "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+      "canary": false,
+      "ok": true,
+      "loadS": 3.1,
+      "genS": 23.27,
+      "text": "The sky appears blue due to a phenomenon called Rayleigh scattering, where shorter wavelengths of light (like blue) are scattered more by the atmosphere than longer wavelengths.",
+      "agree": 0.59,
+      "overlap": 0.94,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to a phenomenon called Rayleigh scattering, where shorter wavelengths of light (blue and violet) are scattered more by the atmosphere than longer wavelengths"
+    },
+    {
+      "config": "attn PYRAMID",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": true,
+      "loadS": 1.8,
+      "genS": 57.81,
+      "text": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light"
+    },
+    {
+      "config": "attn PYRAMID",
+      "model": "LFM3-1.7B-int8-ov",
+      "canary": false,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "attn PYRAMID",
+      "model": "LFM3-1.7B-int4-cw-ov",
+      "canary": false,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "attn PYRAMID",
+      "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+      "canary": false,
+      "ok": true,
+      "loadS": 8.0,
+      "genS": 23.86,
+      "text": "The sky appears blue due to a phenomenon called Rayleigh scattering, where shorter wavelengths of light (like blue) are scattered more by the atmosphere than longer wavelengths.",
+      "agree": 0.59,
+      "overlap": 0.94,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to a phenomenon called Rayleigh scattering, where shorter wavelengths of light (blue and violet) are scattered more by the atmosphere than longer wavelengths"
+    },
+    {
+      "config": "attn DYNAMIC",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "attn HFA",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\infer_request.cpp:246:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "no V-opt",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": true,
+      "loadS": 1.7,
+      "genS": 58.7,
+      "text": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light"
+    },
+    {
+      "config": "no V-opt",
+      "model": "LFM3-1.7B-int8-ov",
+      "canary": false,
+      "ok": true,
+      "loadS": 10.5,
+      "genS": 277.51,
+      "text": "We need to explain why the sky is blue in three sentences. The user asks: \"Explain in three sentences why the sky is blue.\" So we need to",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "We need to explain why the sky is blue in three sentences. The user asks: \"Explain in three sentences why the sky is blue.\" So we need to"
+    },
+    {
+      "config": "no V-opt",
+      "model": "LFM3-1.7B-int4-cw-ov",
+      "canary": false,
+      "ok": true,
+      "loadS": 33.5,
+      "genS": 105.98,
+      "text": "We need to explain in three sentences why the sky is blue. The user asks: \"Explain in three sentences why the sky is blue.\" So we need to",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "We need to explain in three sentences why the sky is blue. The user asks: \"Explain in three sentences why the sky is blue.\" So we need to"
+    },
+    {
+      "config": "no V-opt",
+      "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+      "canary": false,
+      "ok": true,
+      "loadS": 12.0,
+      "genS": 23.38,
+      "text": "The sky appears blue due to a phenomenon called Rayleigh scattering, where shorter wavelengths of light (like blue) are scattered more by the atmosphere than longer wavelengths.",
+      "agree": 0.59,
+      "overlap": 0.94,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to a phenomenon called Rayleigh scattering, where shorter wavelengths of light (blue and violet) are scattered more by the atmosphere than longer wavelengths"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+  "device": "NPU",
+  "deviceName": "Intel(R) AI Boost",
+  "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+  "loadMs": 1075,
+  "genTokens": 64,
+  "genTokPerSec": 1.4,
+  "genTokPerSecMin": 1.4,
+  "genTokPerSecMax": 1.4,
+  "firstTokenMs": 1900,
+  "repeat": 3,
+  "procCores": 0.02,
+  "baselineCpuPct": 6.7,
+  "machineCpuPct": 9.3,
+  "addedCpuPct": 2.6,
+  "baselineNvPct": 0.0,
+  "nvUtilPct": 0,
+  "rssMB": 2065,
+  "logicalCpus": 22
+}

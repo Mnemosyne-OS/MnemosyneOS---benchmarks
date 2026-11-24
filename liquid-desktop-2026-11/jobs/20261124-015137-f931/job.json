@@ -1,0 +1,28 @@
+{
+  "id": "20261124-015137-f931",
+  "name": "NPU 4.1->5.1 regression hunt: LFM2.5-1.2B on 5.1rc1 [vocab-asym-shared-no]",
+  "command": "<venvs>/openvino-5.1rc1/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov --device NPU --gen 64 --config \"{\\\"NPUW_LLM_VOCAB_ASYM_SHARED\\\":\\\"NO\\\"}\"",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "5.1rc1 stock 1.4 tok/s (c5ac) vs 2026.4.1 24.7 (5cfa); try reverting a default that changed between 4.1 and 5.1",
+  "series": "ov-npu-regression",
+  "tags": {
+    "variant": "vocab-asym-shared-no"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T05:51:37.415Z",
+  "startedAt": "2026-11-24T06:00:16.280Z",
+  "endedAt": "2026-11-24T06:00:54.871Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

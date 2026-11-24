@@ -1,0 +1,28 @@
+{
+  "id": "20261124-040755-bec6",
+  "name": "NPU LFM3 fold-off [int4cw-speed-vocab-default]",
+  "command": "<venvs>/openvino-5.1rc1-liquid/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --device NPU --gen 64 --config \"{\\\"NPUW_LLM_OPTIMIZE_V_TENSORS\\\":\\\"NO\\\",\\\"++NPUW_LLM_GENERATE_CONFIG\\\":{\\\"NPUW_FOLD\\\":\\\"NO\\\"}}\"",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 7,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "NPUW_FOLD=NO in the generate config takes LFM3 int4-cw from 0.5 to 14.2 tok/s (c259); 5.1rc1 + Liquid 5.1 DLL",
+  "series": "ov-npu-regression",
+  "tags": {
+    "variant": "fold-int4cw-speed-vocab-default"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T08:07:55.442Z",
+  "startedAt": "2026-11-24T08:16:38.264Z",
+  "endedAt": "2026-11-24T08:23:58.920Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

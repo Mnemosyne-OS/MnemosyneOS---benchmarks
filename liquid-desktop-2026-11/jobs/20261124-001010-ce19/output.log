@@ -1,0 +1,14 @@
+benchq: job 20261124-001010-ce19 "NPU settings sweep: LFM3-1.7B-int4-cw-ov [vopt-no+no-shared-head]"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-nightly-liquid/Scripts/python.exe -I <bench-queue>/scripts/ov-npu-parity.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --doc <fixtures>/longdoc-165.txt --prompts 2 --gen 32 --max-prompt 512 --config "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_SHARED_HEAD\":\"NO\"}"
+benchq: started 2026-11-24T04:26:45.196Z
+
+LFM3-1.7B-int4-cw-ov on NPU: 0 of 2 prompts token-for-token identical to CPU (32 greedy tokens, prompts 10 to 176 tokens)
+model <models>/ov/LFM3-1.7B-int4-cw-ov; NPU config {"NPUW_LLM_OPTIMIZE_V_TENSORS":"NO","NPUW_LLM_SHARED_HEAD":"NO"}; MAX_PROMPT_LEN 512; load CPU 5.1 s, NPU 35.9 s (compile included)
+| prompt tokens | verdict | NPU tok/s | CPU tok/s | NPU first token ms |
+|---|---|---|---|---|
+| 10 | FAILED |  | 19.1 |  |
+| 176 | FAILED |  | 20.7 |  |
+
+
+benchq: ended 2026-11-24T04:27:51.167Z code=0 signal=null

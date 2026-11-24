@@ -1,0 +1,30 @@
+benchq: job 20261124-015137-8373 "NPU 4.1->5.1 regression hunt: LFM2.5-1.2B on 5.1rc1 [lincache-layout-no]"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-5.1rc1/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov --device NPU --gen 64 --config "{\"NPUW_LLM_OPTIMIZE_LINCACHE_LAYOUT\":\"NO\"}"
+benchq: started 2026-11-24T05:57:17.691Z
+
+ov-speed: measuring the idle machine for 10 s
+LFM2.5-1.2B-Instruct-int4-gq-ov · NPU: 1.4 tok/s, 0.01 CPU cores used, +-0.1 % machine CPU
+{
+  "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+  "device": "NPU",
+  "deviceName": "Intel(R) AI Boost",
+  "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+  "loadMs": 21818,
+  "genTokens": 64,
+  "genTokPerSec": 1.4,
+  "genTokPerSecMin": 1.4,
+  "genTokPerSecMax": 1.4,
+  "firstTokenMs": 1897,
+  "repeat": 3,
+  "procCores": 0.01,
+  "baselineCpuPct": 7.0,
+  "machineCpuPct": 6.9,
+  "addedCpuPct": -0.1,
+  "baselineNvPct": 0.0,
+  "nvUtilPct": 0,
+  "rssMB": 2154,
+  "logicalCpus": 22
+}
+
+benchq: ended 2026-11-24T06:00:15.691Z code=0 signal=null

@@ -1,0 +1,10 @@
+benchq: job 20261124-001009-428d "NPU settings sweep: LFM3-1.7B-int4-cw-ov [vopt-no+best-perf]"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-nightly-liquid/Scripts/python.exe -I <bench-queue>/scripts/ov-npu-parity.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --doc <fixtures>/longdoc-165.txt --prompts 2 --gen 32 --max-prompt 512 --config "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_GENERATE_HINT\":\"BEST_PERF\",\"NPUW_LLM_PREFILL_HINT\":\"BEST_PERF\"}"
+benchq: started 2026-11-24T04:21:58.811Z
+
+LFM3-1.7B-int4-cw-ov on NPU: REFUSED (exit 1:   File "<bench-queue>\scripts\ov-npu-parity.py", line 161, in <module> |     main() |   File "<bench-queue>\scripts\ov-npu-parity.)
+model <models>/ov/LFM3-1.7B-int4-cw-ov; NPU config {"NPUW_LLM_OPTIMIZE_V_TENSORS":"NO","NPUW_LLM_GENERATE_HINT":"BEST_PERF","NPUW_LLM_PREFILL_HINT":"BEST_PERF"}; MAX_PROMPT_LEN 512; load CPU 1.9 s, NPU - s (compile included)
+error: exit 1:   File "<bench-queue>\scripts\ov-npu-parity.py", line 161, in <module> |     main() |   File "<bench-queue>\scripts\ov-npu-parity.py", line 107, in main |     child(a.model, a.child, a.config, a.gen, a.max_prompt, a.doc, a.prompts) |   File "<bench-queue>\scripts\ov-npu-parity.py", line 48, in child |     pipe = ovg.LLMPipeline(model, device, **cfg) |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | RuntimeError: Exception from src\inference\src\cpp\core.cpp:120: | Exception from src\inference\src\dev\plugin.cpp:54: | Exception from openvino\src\plugins\intel_npu\src\al\include\intel_npu/config/config.hpp:423: | Failed to parse 'NPUW_LLM_PREFILL_HINT' option : Exception from openvino\src\plugins\intel_npu\src\al\include\intel_npu/config/npuw.hpp:143: | Unsupported "PREFILL_HINT" provided: BEST_PERF
+
+benchq: ended 2026-11-24T04:22:08.705Z code=0 signal=null

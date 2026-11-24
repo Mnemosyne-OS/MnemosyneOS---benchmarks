@@ -1,0 +1,18 @@
+benchq: job 20261124-020145-8073 "NPU parity: LFM2.5-1.2B, 5.1rc1 stock, vocab-asym-shared NO (does the fix keep answers right)"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-5.1rc1/Scripts/python.exe -I scripts/ov-npu-parity.py --model <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov --doc <fixtures>/longdoc-165.txt --prompts 2 --gen 32 --max-prompt 512 --config "{\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\"}"
+benchq: started 2026-11-24T08:30:42.078Z
+
+LFM2.5-1.2B-Instruct-int4-gq-ov on NPU: 0 of 2 prompts token-for-token identical to CPU (32 greedy tokens, prompts 12 to 180 tokens)
+model <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov; NPU config {"NPUW_LLM_VOCAB_ASYM_SHARED":"NO"}; MAX_PROMPT_LEN 512; load CPU 1.2 s, NPU 7.1 s (compile included)
+| prompt tokens | verdict | NPU tok/s | CPU tok/s | NPU first token ms |
+|---|---|---|---|---|
+| 12 | DIVERGES at token 19 | 29.6 | 66.3 | 871 |
+| 180 | DIVERGES at token 7 | 31.0 | 65.4 | 618 |
+
+**12 tokens:** answers removed (the prompt quotes a private document)
+
+**180 tokens:** answers removed (the prompt quotes a private document)
+
+
+benchq: ended 2026-11-24T08:30:59.606Z code=0 signal=null

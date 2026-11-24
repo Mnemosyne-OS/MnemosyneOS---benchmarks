@@ -1,0 +1,28 @@
+{
+  "id": "20261124-004654-1166",
+  "name": "NPU parity control: LFM2.5-1.2B on stable 2026.4.1",
+  "command": "<venvs>/openvino/Scripts/python.exe -I <bench-queue>/scripts/ov-npu-parity.py --model <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov --doc <fixtures>/longdoc-165.txt --prompts 2 --gen 32 --max-prompt 512",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "is the parity script itself slow on NPU? stable ov-speed gives 24.7 tok/s (5cfa)",
+  "series": "ov-npu-sweep",
+  "tags": {
+    "variant": "parity-stable"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T04:46:54.960Z",
+  "startedAt": "2026-11-24T05:08:21.234Z",
+  "endedAt": "2026-11-24T05:09:04.768Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

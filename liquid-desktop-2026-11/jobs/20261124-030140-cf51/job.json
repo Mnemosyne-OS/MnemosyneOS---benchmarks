@@ -1,0 +1,28 @@
+{
+  "id": "20261124-030140-cf51",
+  "name": "NPU second brake [lfm3-default-512]: LFM3-1.7B-int4-cw-ov",
+  "command": "<venvs>/openvino-5.1rc1-liquid/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --device NPU --gen 64 --config \"{\\\"NPUW_LLM_VOCAB_ASYM_SHARED\\\":\\\"NO\\\",\\\"MAX_PROMPT_LEN\\\":512}\"",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 6,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "isolate LFM3's own brake; base = 5.1rc1 + Liquid 5.1 DLL, VOCAB_ASYM_SHARED=NO",
+  "series": "ov-npu-regression",
+  "tags": {
+    "variant": "lfm3-default-512"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T07:01:40.116Z",
+  "startedAt": "2026-11-24T07:04:07.828Z",
+  "endedAt": "2026-11-24T07:11:45.201Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

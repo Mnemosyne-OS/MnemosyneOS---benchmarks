@@ -33,6 +33,7 @@ p.add_argument("--gen", type=int, default=128)
 p.add_argument("--repeat", type=int, default=3)
 p.add_argument("--name", default=None)
 p.add_argument("--baseline", type=float, default=10.0)
+p.add_argument("--config", default="{}", help="extra NPU plugin properties, JSON (NPU only)")
 a = p.parse_args()
 
 label = a.name or os.path.basename(a.model.rstrip("\\/"))
@@ -116,7 +117,7 @@ base = s.stop()
 #    so the next run does not pay it again (measured: 10 to 50 s per shape).
 cfg = {"CACHE_DIR": os.path.join(a.model, ".ov-cache")}
 if a.device == "NPU":
-    cfg.update({"MAX_PROMPT_LEN": 1024, "MIN_RESPONSE_LEN": a.gen})
+    cfg.update({"MAX_PROMPT_LEN": 1024, "MIN_RESPONSE_LEN": a.gen, **json.loads(a.config)})
 t = time.perf_counter()
 try:
     pipe = ovg.LLMPipeline(a.model, a.device, **cfg)

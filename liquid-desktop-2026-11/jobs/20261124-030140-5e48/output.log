@@ -1,0 +1,30 @@
+benchq: job 20261124-030140-5e48 "NPU second brake [lfm3-vopt-no-256]: LFM3-1.7B-int4-cw-ov"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-5.1rc1-liquid/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --device NPU --gen 64 --config "{\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"MAX_PROMPT_LEN\":256}"
+benchq: started 2026-11-24T07:11:45.542Z
+
+ov-speed: measuring the idle machine for 10 s
+LFM3-1.7B-int4-cw-ov · NPU: 0.5 tok/s, 0.01 CPU cores used, +-4.8 % machine CPU
+{
+  "model": "LFM3-1.7B-int4-cw-ov",
+  "device": "NPU",
+  "deviceName": "Intel(R) AI Boost",
+  "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+  "loadMs": 21873,
+  "genTokens": 64,
+  "genTokPerSec": 0.5,
+  "genTokPerSecMin": 0.4,
+  "genTokPerSecMax": 0.5,
+  "firstTokenMs": 2636,
+  "repeat": 3,
+  "procCores": 0.01,
+  "baselineCpuPct": 20.3,
+  "machineCpuPct": 15.5,
+  "addedCpuPct": -4.8,
+  "baselineNvPct": 0.0,
+  "nvUtilPct": 0,
+  "rssMB": 4091,
+  "logicalCpus": 22
+}
+
+benchq: ended 2026-11-24T07:19:27.450Z code=0 signal=null

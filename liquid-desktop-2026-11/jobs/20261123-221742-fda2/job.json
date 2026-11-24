@@ -1,0 +1,30 @@
+{
+  "id": "20261123-221742-fda2",
+  "name": "NPU parity + speed, long prompts: LFM3-1.7B-int8-ov, nightly 20261119 + Liquid NPU DLL",
+  "command": "<venvs>/openvino-nightly-liquid/Scripts/python.exe -I <bench-queue>/scripts/ov-npu-parity.py --model <models>/ov/LFM3-1.7B-int8-ov --doc <fixtures>/longdoc-165.txt --config \"{\\\"NPUW_LLM_OPTIMIZE_V_TENSORS\\\":\\\"NO\\\"}\"",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "6 prompts 20..~1200 tokens (longdoc-165 cut), 64 greedy tokens, token ids NPU vs CPU; NPUW_LLM_OPTIMIZE_V_TENSORS=NO; follows probe 6700",
+  "series": "ov-npu-parity",
+  "tags": {
+    "openvino": "nightly-20261119+liquid-dll",
+    "driver": "5600",
+    "model": "LFM3-1.7B-int8-ov"
+  },
+  "after": [],
+  "status": "failed",
+  "submittedAt": "2026-11-24T02:17:42.616Z",
+  "startedAt": "2026-11-24T02:17:42.702Z",
+  "endedAt": "2026-11-24T02:17:44.034Z",
+  "exitCode": 1,
+  "error": null,
+  "retryOf": null
+}

@@ -1,0 +1,106 @@
+{
+  "fixed": 0,
+  "models": 1,
+  "rows": [
+    {
+      "config": "default",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": true,
+      "loadS": 2.0,
+      "genS": 49.11,
+      "text": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light"
+    },
+    {
+      "config": "default",
+      "model": "LFM3-1.7B-int8-ov",
+      "canary": false,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "attn STATIC",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": true,
+      "loadS": 2.1,
+      "genS": 49.22,
+      "text": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light"
+    },
+    {
+      "config": "attn STATIC",
+      "model": "LFM3-1.7B-int8-ov",
+      "canary": false,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "attn PYRAMID",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "attn DYNAMIC",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "attn HFA",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": true,
+      "loadS": 1.5,
+      "genS": 49.83,
+      "text": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light"
+    },
+    {
+      "config": "attn HFA",
+      "model": "LFM3-1.7B-int8-ov",
+      "canary": false,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    },
+    {
+      "config": "no V-opt",
+      "model": "LFM2.5-350M-int8-ov",
+      "canary": true,
+      "ok": true,
+      "loadS": 1.9,
+      "genS": 49.35,
+      "text": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light",
+      "agree": 1.0,
+      "overlap": 1.0,
+      "verdict": "OK",
+      "cpuText": "The sky appears blue due to Rayleigh scattering, where sunlight interacts with molecules in the atmosphere. This scattering preferentially scatters shorter wavelengths, such as blue light"
+    },
+    {
+      "config": "no V-opt",
+      "model": "LFM3-1.7B-int8-ov",
+      "canary": false,
+      "ok": false,
+      "error": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:",
+      "verdict": "REFUSED"
+    }
+  ]
+}

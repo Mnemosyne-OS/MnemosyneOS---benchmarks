@@ -1,0 +1,30 @@
+benchq: job 20261124-011117-c5ac "NPU speed: LFM2.5-1.2B on 2026.5.1rc1 stock"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-5.1rc1/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov --device NPU --gen 64
+benchq: started 2026-11-24T05:11:18.017Z
+
+ov-speed: measuring the idle machine for 10 s
+LFM2.5-1.2B-Instruct-int4-gq-ov · NPU: 1.4 tok/s, 0.02 CPU cores used, +-6.3 % machine CPU
+{
+  "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+  "device": "NPU",
+  "deviceName": "Intel(R) AI Boost",
+  "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+  "loadMs": 3203,
+  "genTokens": 64,
+  "genTokPerSec": 1.4,
+  "genTokPerSecMin": 1.4,
+  "genTokPerSecMax": 1.4,
+  "firstTokenMs": 1898,
+  "repeat": 3,
+  "procCores": 0.02,
+  "baselineCpuPct": 13.4,
+  "machineCpuPct": 7.1,
+  "addedCpuPct": -6.3,
+  "baselineNvPct": 0.0,
+  "nvUtilPct": 0,
+  "rssMB": 2153,
+  "logicalCpus": 22
+}
+
+benchq: ended 2026-11-24T05:14:00.151Z code=0 signal=null

@@ -1,0 +1,25 @@
+{
+ "head": "LFM2.5-1.2B-Instruct-int4-gq-ov on NPU: 0 of 2 prompts token-for-token identical to CPU (32 greedy tokens, prompts 12 to 180 tokens)",
+ "identical": 0,
+ "rows": [
+  {
+   "promptTokens": 12,
+   "cpuTokPerSec": 66.3,
+   "verdict": "DIVERGES at token 19",
+   "npuTokPerSec": 29.6,
+   "npuFirstTokenMs": 871,
+   "cpuFirstTokenMs": 1392
+  },
+  {
+   "promptTokens": 180,
+   "cpuTokPerSec": 65.4,
+   "verdict": "DIVERGES at token 7",
+   "npuTokPerSec": 31,
+   "npuFirstTokenMs": 618,
+   "cpuFirstTokenMs": 447
+  }
+ ],
+ "npuLoadS": 7.1,
+ "cpuLoadS": 1.2,
+ "npuError": null
+}

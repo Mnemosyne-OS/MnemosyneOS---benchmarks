@@ -1,0 +1,30 @@
+benchq: job 20261124-040755-bec6 "NPU LFM3 fold-off [int4cw-speed-vocab-default]"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-5.1rc1-liquid/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --device NPU --gen 64 --config "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_FOLD\":\"NO\"}}"
+benchq: started 2026-11-24T08:16:38.312Z
+
+ov-speed: measuring the idle machine for 10 s
+LFM3-1.7B-int4-cw-ov · NPU: 0.6 tok/s, 0.01 CPU cores used, +0.4 % machine CPU
+{
+  "model": "LFM3-1.7B-int4-cw-ov",
+  "device": "NPU",
+  "deviceName": "Intel(R) AI Boost",
+  "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+  "loadMs": 69952,
+  "genTokens": 64,
+  "genTokPerSec": 0.6,
+  "genTokPerSecMin": 0.6,
+  "genTokPerSecMax": 0.6,
+  "firstTokenMs": 4752,
+  "repeat": 3,
+  "procCores": 0.01,
+  "baselineCpuPct": 6.3,
+  "machineCpuPct": 6.7,
+  "addedCpuPct": 0.4,
+  "baselineNvPct": 0.0,
+  "nvUtilPct": 0,
+  "rssMB": 9384,
+  "logicalCpus": 22
+}
+
+benchq: ended 2026-11-24T08:23:58.920Z code=0 signal=null

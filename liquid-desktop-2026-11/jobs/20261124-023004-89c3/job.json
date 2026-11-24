@@ -1,0 +1,28 @@
+{
+  "id": "20261124-023004-89c3",
+  "name": "NPU LFM3 second brake hunt [pyramid-no]",
+  "command": "<venvs>/openvino-5.1rc1-liquid/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --device NPU --gen 64 --config \"{\\\"NPUW_LLM_OPTIMIZE_V_TENSORS\\\":\\\"NO\\\",\\\"NPUW_LLM_VOCAB_ASYM_SHARED\\\":\\\"NO\\\",\\\"NPUW_LLM_GENERATE_PYRAMID\\\":\\\"NO\\\"}\"",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 5,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "LFM3 int4-cw still 0.4 tok/s with VOCAB_ASYM_SHARED=NO (b0f9) while LFM2.5 goes 1.4 -> 31.4",
+  "series": "ov-npu-regression",
+  "tags": {
+    "variant": "lfm3-pyramid-no"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T06:30:04.262Z",
+  "startedAt": "2026-11-24T06:55:35.726Z",
+  "endedAt": "2026-11-24T07:03:16.269Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

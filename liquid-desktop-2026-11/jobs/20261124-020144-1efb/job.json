@@ -1,0 +1,28 @@
+{
+  "id": "20261124-020144-1efb",
+  "name": "NPU speed: LFM3 int8, 5.1rc1 + Liquid DLL, V-opt NO + vocab-asym-shared NO",
+  "command": "<venvs>/openvino-5.1rc1-liquid/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM3-1.7B-int8-ov --device NPU --gen 64 --config \"{\\\"NPUW_LLM_OPTIMIZE_V_TENSORS\\\":\\\"NO\\\",\\\"NPUW_LLM_VOCAB_ASYM_SHARED\\\":\\\"NO\\\"}\"",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "VOCAB_ASYM_SHARED=NO restores LFM2.5 to 31.4 tok/s on 5.1rc1 (f931); now LFM3 with 5.1rc1 + Liquid 5.1 DLL",
+  "series": "ov-npu-regression",
+  "tags": {
+    "variant": "lfm3-int8-speed"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T06:01:44.982Z",
+  "startedAt": "2026-11-24T06:11:26.304Z",
+  "endedAt": "2026-11-24T06:39:34.897Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

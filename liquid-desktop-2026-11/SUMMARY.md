@@ -69,3 +69,44 @@ All kept in `jobs/`, never deleted:
 - The Qwen3-1.7B export made for the NPU ran with no error and got 0 of 140
   right on the NPU (61 of 140 on the CPU). We report it as measured; we do not
   know yet whether the export or the NPU path is at fault.
+
+## Added November 24, 2026: LFM3 on the Intel NPU
+
+On November 12, LFM3-1.7B did not compile on the Intel NPU. On November 23
+and 24 we tried again with newer OpenVINO builds, NPU driver 32.0.100.5600,
+and an NPU plugin built by Liquid AI's fork of OpenVINO. That plugin carries
+two fixes from the OpenVINO team: PR #39793 (LFM3's sliding-window attention)
+and PR #39939 (low-precision tensors).
+
+Results, all on the NPU, 64 tokens, median of 3:
+
+| Model | OpenVINO build | tok/s | Prompts identical to the CPU | Jobs |
+|---|---|---|---|---|
+| LFM3-1.7B int8 | 2026.5.1rc1 + Liquid AI plugin | 22.2 | 4 of 6 | `9073`, `640a` |
+| LFM3-1.7B int8 | 2026.5.1rc1 | 20.9 | 0 of 6 | `e3c2`, `4291` |
+| LFM2.5-1.2B int4 | 2026.4.1, defaults | 24.7 | | `5cfa` |
+| LFM2.5-1.2B int4 | 2026.5.1rc1, defaults | 1.4 | | `c5ac` |
+| LFM2.5-1.2B int4 | 2026.5.1rc1, `VOCAB_ASYM_SHARED=NO` | 31.4 | | `f931` |
+
+The LFM3 rows use three NPU settings:
+`{"NPUW_LLM_OPTIMIZE_V_TENSORS": "NO", "NPUW_LLM_VOCAB_ASYM_SHARED": "NO",
+"++NPUW_LLM_GENERATE_CONFIG": {"NPUW_FOLD": "NO"}}`. The first one lets LFM3
+compile. `NPUW_LLM_VOCAB_ASYM_SHARED` is on by default since PR #38233, and
+on this NPU it makes writing about 20 times slower. `NPUW_FOLD=NO` stops the
+compiler from folding LFM3's repeated layers into one function; with folding
+on, LFM3 writes under 1 token per second.
+
+The same-answer test gives each model six prompts, from 10 to 1,480 tokens,
+and 64 greedy tokens per prompt. It compares the NPU's tokens with the CPU's.
+With the Liquid AI plugin, the two other prompts depart from the CPU at
+tokens 45 and 50. With Intel's plugin, the answer loops on the question.
+
+`verify.js` recomputes every NPU row (`npuSpeed`, `npuParity`) from the logs
+in `jobs/`, with the build, model and settings read from each job's command
+line. The scripts are `scripts/ov-speed.py`, `scripts/ov-npu-parity.py` and
+`scripts/ov-npu-probe.py`.
+
+Not published: the five long prompts are cut from the same internal document
+as the long-document test. Their NPU and CPU answers quote it, so they are
+removed from the logs. The answers to the short question stay. The NPU
+plugin build is not in this repo: it comes from the CI of Liquid AI's fork.

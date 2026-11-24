@@ -1,0 +1,28 @@
+{
+  "id": "20261124-023003-2396",
+  "name": "NPU LFM3 second brake hunt [lincache-no]",
+  "command": "<venvs>/openvino-5.1rc1-liquid/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM3-1.7B-int4-cw-ov --device NPU --gen 64 --config \"{\\\"NPUW_LLM_OPTIMIZE_V_TENSORS\\\":\\\"NO\\\",\\\"NPUW_LLM_VOCAB_ASYM_SHARED\\\":\\\"NO\\\",\\\"NPUW_LLM_OPTIMIZE_LINCACHE_LAYOUT\\\":\\\"NO\\\"}\"",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 5,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "LFM3 int4-cw still 0.4 tok/s with VOCAB_ASYM_SHARED=NO (b0f9) while LFM2.5 goes 1.4 -> 31.4",
+  "series": "ov-npu-regression",
+  "tags": {
+    "variant": "lfm3-lincache-no"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T06:30:03.848Z",
+  "startedAt": "2026-11-24T06:39:36.122Z",
+  "endedAt": "2026-11-24T06:48:02.592Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

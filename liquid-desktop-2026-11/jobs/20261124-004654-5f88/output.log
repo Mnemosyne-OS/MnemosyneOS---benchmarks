@@ -1,0 +1,7 @@
+benchq: job 20261124-004654-5f88 "NPU speed control: LFM2.5-1.2B on openvino-nightly (stock DLL)"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-nightly/Scripts/python.exe -I scripts/ov-speed.py --model <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov --device NPU --gen 64
+benchq: started 2026-11-24T05:08:05.206Z
+
+
+benchq: ended 2026-11-24T05:08:20.277Z code=2816 signal=null

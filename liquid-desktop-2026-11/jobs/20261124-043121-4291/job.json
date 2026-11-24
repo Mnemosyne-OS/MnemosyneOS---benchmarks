@@ -1,0 +1,28 @@
+{
+  "id": "20261124-043121-4291",
+  "name": "NPU LFM3 fold-off [int8-parity-stock-rc1]",
+  "command": "<venvs>/openvino-5.1rc1/Scripts/python.exe -I scripts/ov-npu-parity.py --model <models>/ov/LFM3-1.7B-int8-ov --doc <fixtures>/longdoc-165.txt --config \"{\\\"NPUW_LLM_OPTIMIZE_V_TENSORS\\\":\\\"NO\\\",\\\"NPUW_LLM_VOCAB_ASYM_SHARED\\\":\\\"NO\\\",\\\"++NPUW_LLM_GENERATE_CONFIG\\\":{\\\"NPUW_FOLD\\\":\\\"NO\\\"}}\"",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 7,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "fold-off: int8 22.2 tok/s (9073), int4-cw 14.3 (362b); prefill fold-off cut first token 4.2 -> 2.6 s on int4",
+  "series": "ov-npu-regression",
+  "tags": {
+    "variant": "fold-int8-parity-stock-rc1"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T08:31:21.677Z",
+  "startedAt": "2026-11-24T11:40:20.283Z",
+  "endedAt": "2026-11-24T11:44:04.845Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

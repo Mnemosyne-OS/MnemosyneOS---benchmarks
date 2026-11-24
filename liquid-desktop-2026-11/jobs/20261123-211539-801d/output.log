@@ -1,0 +1,22 @@
+benchq: job 20261123-211539-801d "NPU probe: LFM3-1.7B int8 (OpenVINO official export), OpenVINO nightly-20261119"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-nightly/Scripts/python.exe -I <bench-queue>/scripts/ov-npu-probe.py --canary <models>/ov/LFM2.5-350M-int8-ov --models <models>/ov/LFM3-1.7B-int8-ov
+benchq: started 2026-11-24T01:21:19.251Z
+
+reference on CPU, LFM2.5-350M-int8-ov: ok
+reference on CPU, LFM3-1.7B-int8-ov: ok
+default        LFM2.5-350M-int8-ov                OK       1.0 
+default        LFM3-1.7B-int8-ov                  REFUSED   RuntimeError: Exception from src\inference\src\cpp\core.cpp:120:
+attn STATIC    LFM2.5-350M-int8-ov                OK       1.0 
+attn STATIC    LFM3-1.7B-int8-ov                  REFUSED   RuntimeError: Exception from src\inference\src\cpp\core.cpp:120:
+attn PYRAMID   LFM2.5-350M-int8-ov                OK       1.0 
+attn PYRAMID   LFM3-1.7B-int8-ov                  REFUSED   RuntimeError: Exception from src\inference\src\cpp\core.cpp:120:
+attn DYNAMIC   LFM2.5-350M-int8-ov                REFUSED   RuntimeError: Exception from src\inference\src\cpp\core.cpp:120:
+attn DYNAMIC: canary not OK, the other models are not tried with it
+attn HFA       LFM2.5-350M-int8-ov                REFUSED   RuntimeError: Exception from src\inference\src\cpp\infer_request.cpp:246:
+attn HFA: canary not OK, the other models are not tried with it
+no V-opt       LFM2.5-350M-int8-ov                OK       1.0 
+no V-opt       LFM3-1.7B-int8-ov                  OK       0.14 
+NPU probe: 1 of 1 models answer right on the NPU (LFM3-1.7B-int8-ov)
+
+benchq: ended 2026-11-24T01:31:17.044Z code=0 signal=null

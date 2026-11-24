@@ -1,0 +1,59 @@
+{
+ "head": "LFM3-1.7B-int4-cw-ov on NPU: 5 of 6 prompts token-for-token identical to CPU (64 greedy tokens, prompts 10 to 1480 tokens)",
+ "identical": 5,
+ "rows": [
+  {
+   "promptTokens": 10,
+   "cpuTokPerSec": 14.2,
+   "verdict": "IDENTICAL",
+   "npuTokPerSec": 0.3,
+   "npuFirstTokenMs": 6599,
+   "cpuFirstTokenMs": 5139,
+   "npuText": "We need to explain in three sentences why the sky is blue. The user asks: \"Explain in three sentences why the sky is blue.\" So we need to give a concise explanation in exactly three sentences. The typical explanation: Rayleigh scattering: sunlight contains all colors; blue light scattered more by molecules, making sky appear",
+   "cpuText": "We need to explain in three sentences why the sky is blue. The user asks: \"Explain in three sentences why the sky is blue.\" So we need to give a concise explanation in exactly three sentences. The typical explanation: Rayleigh scattering: sunlight contains all colors; blue light scattered more by molecules, making sky appear"
+  },
+  {
+   "promptTokens": 176,
+   "cpuTokPerSec": 19.7,
+   "verdict": "IDENTICAL",
+   "npuTokPerSec": 0.3,
+   "npuFirstTokenMs": 6561,
+   "cpuFirstTokenMs": 1757
+  },
+  {
+   "promptTokens": 366,
+   "cpuTokPerSec": 18.3,
+   "verdict": "IDENTICAL",
+   "npuTokPerSec": 0.3,
+   "npuFirstTokenMs": 6024,
+   "cpuFirstTokenMs": 3816
+  },
+  {
+   "promptTokens": 639,
+   "cpuTokPerSec": 22,
+   "verdict": "IDENTICAL",
+   "npuTokPerSec": 0.3,
+   "npuFirstTokenMs": 5947,
+   "cpuFirstTokenMs": 1871
+  },
+  {
+   "promptTokens": 1066,
+   "cpuTokPerSec": 19.3,
+   "verdict": "IDENTICAL",
+   "npuTokPerSec": 0.3,
+   "npuFirstTokenMs": 10720,
+   "cpuFirstTokenMs": 8205
+  },
+  {
+   "promptTokens": 1480,
+   "cpuTokPerSec": 22.4,
+   "verdict": "DIVERGES at token 27",
+   "npuTokPerSec": 0.3,
+   "npuFirstTokenMs": 12244,
+   "cpuFirstTokenMs": 3938
+  }
+ ],
+ "npuLoadS": 129.8,
+ "cpuLoadS": 4,
+ "npuError": null
+}

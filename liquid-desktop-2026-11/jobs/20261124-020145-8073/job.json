@@ -1,0 +1,28 @@
+{
+  "id": "20261124-020145-8073",
+  "name": "NPU parity: LFM2.5-1.2B, 5.1rc1 stock, vocab-asym-shared NO (does the fix keep answers right)",
+  "command": "<venvs>/openvino-5.1rc1/Scripts/python.exe -I scripts/ov-npu-parity.py --model <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov --doc <fixtures>/longdoc-165.txt --prompts 2 --gen 32 --max-prompt 512 --config \"{\\\"NPUW_LLM_VOCAB_ASYM_SHARED\\\":\\\"NO\\\"}\"",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "VOCAB_ASYM_SHARED=NO restores LFM2.5 to 31.4 tok/s on 5.1rc1 (f931); now LFM3 with 5.1rc1 + Liquid 5.1 DLL",
+  "series": "ov-npu-regression",
+  "tags": {
+    "variant": "lfm25-parity"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T06:01:45.596Z",
+  "startedAt": "2026-11-24T08:30:42.036Z",
+  "endedAt": "2026-11-24T08:30:59.606Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

@@ -1,0 +1,11 @@
+benchq: job 20261124-002818-4bf1 "NPU speed control: LFM2.5-1.2B-Instruct-int4-gq-ov on openvino-nightly-liquid"
+benchq: cwd <bench-queue>
+benchq: $ <venvs>/openvino-nightly-liquid/Scripts/python.exe -I <bench-queue>/scripts/ov-speed.py --model <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov --device NPU --gen 64
+benchq: started 2026-11-24T04:46:12.615Z
+
+Traceback (most recent call last):
+  File "<bench-queue>\scripts\ov-speed.py", line 22, in <module>
+    import psutil
+ModuleNotFoundError: No module named 'psutil'
+
+benchq: ended 2026-11-24T04:46:12.868Z code=1 signal=null

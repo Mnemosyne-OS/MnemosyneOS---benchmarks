@@ -1,0 +1,30 @@
+{
+  "id": "20261123-214213-6700",
+  "name": "NPU probe: LFM3 int8 on nightly 20261119 + Liquid NPU DLL (#39939 + #39793)",
+  "command": "<venvs>/openvino-nightly-liquid/Scripts/python.exe -I <bench-queue>/scripts/ov-npu-probe.py --canary <models>/ov/LFM2.5-350M-int8-ov --models <models>/ov/LFM3-1.7B-int8-ov <models>/ov/LFM3-1.7B-int4-cw-ov <models>/ov/LFM2.5-1.2B-Instruct-int4-gq-ov",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "DLL from Liquid4All/openvino CI run 44778353204, commit 8b33752ee0 (base 46d2833b3d0 = this nightly), sha256 d945b3fb; venv copy openvino-nightly-liquid; compare with job 801d (stock DLL: int8 loads only with no V-opt, loops)",
+  "series": "ov-npu-probe",
+  "tags": {
+    "openvino": "nightly-20261119+liquid-dll",
+    "driver": "5600",
+    "model": "LFM3-int8"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T01:42:13.405Z",
+  "startedAt": "2026-11-24T01:42:14.197Z",
+  "endedAt": "2026-11-24T01:58:14.589Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

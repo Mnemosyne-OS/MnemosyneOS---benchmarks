@@ -1,0 +1,28 @@
+{
+  "id": "20261124-040755-640a",
+  "name": "NPU LFM3 fold-off [int8-parity]",
+  "command": "<venvs>/openvino-5.1rc1-liquid/Scripts/python.exe -I scripts/ov-npu-parity.py --model <models>/ov/LFM3-1.7B-int8-ov --doc <fixtures>/longdoc-165.txt --config \"{\\\"NPUW_LLM_OPTIMIZE_V_TENSORS\\\":\\\"NO\\\",\\\"NPUW_LLM_VOCAB_ASYM_SHARED\\\":\\\"NO\\\",\\\"++NPUW_LLM_GENERATE_CONFIG\\\":{\\\"NPUW_FOLD\\\":\\\"NO\\\"}}\"",
+  "shell": "auto",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 7,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "night 2026-11-23/24",
+  "note": "NPUW_FOLD=NO in the generate config takes LFM3 int4-cw from 0.5 to 14.2 tok/s (c259); 5.1rc1 + Liquid 5.1 DLL",
+  "series": "ov-npu-regression",
+  "tags": {
+    "variant": "fold-int8-parity"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T08:07:55.237Z",
+  "startedAt": "2026-11-24T08:13:05.403Z",
+  "endedAt": "2026-11-24T08:16:36.560Z",
+  "exitCode": 0,
+  "error": null,
+  "retryOf": null
+}

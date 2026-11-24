@@ -2919,7 +2919,920 @@
   }
  ],
  "meta": {
-  "machine": "HP laptop \u00b7 Intel Core Ultra 7 155H (Arc iGPU, AI Boost NPU) \u00b7 RTX 4050 Laptop 6 GB at 25 W \u00b7 32 GB RAM",
+  "machine": "HP laptop · Intel Core Ultra 7 155H (Arc iGPU, AI Boost NPU) · RTX 4050 Laptop 6 GB at 25 W · 32 GB RAM",
   "date": "2026-11-12"
- }
+ },
+ "npuSpeed": [
+  {
+   "build": "2026.4.1",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{}",
+   "engine": "openvino-genai 2026.4.1.0-3408-ab01d1771e4",
+   "gen": 24.7,
+   "genMin": 21.6,
+   "genMax": 25.6,
+   "firstTokenMs": 1327,
+   "loadMs": 20960,
+   "cores": 0.15,
+   "rssMB": 2105,
+   "job": "20261124-002818-5cfa"
+  },
+  {
+   "build": "nightly 20261119 + Liquid AI NPU plugin",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{}",
+   "engine": "openvino-genai 2027.0.0.0-3689-459f251b487",
+   "gen": 1.4,
+   "genMin": 1.4,
+   "genMax": 1.4,
+   "firstTokenMs": 1902,
+   "loadMs": 39659,
+   "cores": 0.01,
+   "rssMB": 2179,
+   "job": "20261124-004653-6e12"
+  },
+  {
+   "build": "nightly 20261119 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{}",
+   "engine": "openvino-genai 2027.0.0.0-3689-459f251b487",
+   "gen": 0.3,
+   "genMin": 0.3,
+   "genMax": 0.3,
+   "firstTokenMs": 4753,
+   "loadMs": 52275,
+   "cores": 0.01,
+   "rssMB": 4364,
+   "job": "20261124-004654-59ab"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 1.4,
+   "genMin": 1.4,
+   "genMax": 1.4,
+   "firstTokenMs": 1900,
+   "loadMs": 1075,
+   "cores": 0.02,
+   "rssMB": 2065,
+   "job": "20261124-011117-2b24"
+  },
+  {
+   "build": "2026.5.1rc1",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 1.4,
+   "genMin": 1.4,
+   "genMax": 1.4,
+   "firstTokenMs": 1898,
+   "loadMs": 3203,
+   "cores": 0.02,
+   "rssMB": 2153,
+   "job": "20261124-011117-c5ac"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\"}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.3,
+   "genMin": 0.3,
+   "genMax": 0.3,
+   "firstTokenMs": 4783,
+   "loadMs": 29816,
+   "cores": 0.01,
+   "rssMB": 4401,
+   "job": "20261124-011118-0b49"
+  },
+  {
+   "build": "2026.5.1rc1",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{\"NPUW_LLM_MAX_CONTEXT_LEN\":1088}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 1.3,
+   "genMin": 1.3,
+   "genMax": 1.4,
+   "firstTokenMs": 2088,
+   "loadMs": 3625,
+   "cores": 0.01,
+   "rssMB": 2144,
+   "job": "20261124-015136-2bbe"
+  },
+  {
+   "build": "2026.5.1rc1",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{\"NPUW_LLM_MAX_CONTEXT_LEN\":1088,\"NPUW_LLM_ENABLE_CONTINUOUS_PREFILL\":\"NO\",\"NPUW_LLM_OPTIMIZE_LINCACHE_LAYOUT\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\"}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 30.7,
+   "genMin": 29.6,
+   "genMax": 31.2,
+   "firstTokenMs": 1285,
+   "loadMs": 3701,
+   "cores": 0.08,
+   "rssMB": 2139,
+   "job": "20261124-015137-220b"
+  },
+  {
+   "build": "2026.5.1rc1",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{\"NPUW_LLM_ENABLE_CONTINUOUS_PREFILL\":\"NO\"}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 1.4,
+   "genMin": 1.4,
+   "genMax": 1.4,
+   "firstTokenMs": 1921,
+   "loadMs": 3380,
+   "cores": 0.01,
+   "rssMB": 2103,
+   "job": "20261124-015137-36de"
+  },
+  {
+   "build": "2026.5.1rc1",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_LINCACHE_LAYOUT\":\"NO\"}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 1.4,
+   "genMin": 1.4,
+   "genMax": 1.4,
+   "firstTokenMs": 1897,
+   "loadMs": 21818,
+   "cores": 0.01,
+   "rssMB": 2154,
+   "job": "20261124-015137-8373"
+  },
+  {
+   "build": "2026.5.1rc1",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\"}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 31.4,
+   "genMin": 31.3,
+   "genMax": 31.5,
+   "firstTokenMs": 1243,
+   "loadMs": 14338,
+   "cores": 0.13,
+   "rssMB": 2153,
+   "job": "20261124-015137-f931"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int8-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\"}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.1,
+   "genMin": 0.1,
+   "genMax": 0.1,
+   "firstTokenMs": 9991,
+   "loadMs": 61097,
+   "cores": 0.01,
+   "rssMB": 4392,
+   "job": "20261124-020144-1efb"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\"}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.4,
+   "genMin": 0.4,
+   "genMax": 0.5,
+   "firstTokenMs": 3911,
+   "loadMs": 77836,
+   "cores": 0.01,
+   "rssMB": 2038,
+   "job": "20261124-020144-b0f9"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"NPUW_LLM_OPTIMIZE_LINCACHE_LAYOUT\":\"NO\"}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.5,
+   "genMin": 0.5,
+   "genMax": 0.5,
+   "firstTokenMs": 3505,
+   "loadMs": 70412,
+   "cores": 0.01,
+   "rssMB": 4280,
+   "job": "20261124-023003-2396"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"NPUW_LLM_OPTIMIZE_LINCACHE_LAYOUT\":\"NO\",\"NPUW_LLM_ENABLE_CONTINUOUS_PREFILL\":\"NO\",\"NPUW_LLM_GENERATE_PYRAMID\":\"NO\",\"NPUW_LLM_SHARED_HEAD\":\"YES\"}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.5,
+   "genMin": 0.5,
+   "genMax": 0.5,
+   "firstTokenMs": 3653,
+   "loadMs": 11741,
+   "cores": 0.01,
+   "rssMB": 4331,
+   "job": "20261124-023004-00b4"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"NPUW_LLM_ENABLE_SWA_KV_CACHE_SHRINK\":\"YES\"}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.5,
+   "genMin": 0.5,
+   "genMax": 0.5,
+   "firstTokenMs": 3428,
+   "loadMs": 56114,
+   "cores": 0.01,
+   "rssMB": 3869,
+   "job": "20261124-023004-7913"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"NPUW_LLM_GENERATE_PYRAMID\":\"NO\"}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.5,
+   "genMin": 0.5,
+   "genMax": 0.5,
+   "firstTokenMs": 3959,
+   "loadMs": 5842,
+   "cores": 0.01,
+   "rssMB": 4336,
+   "job": "20261124-023004-89c3"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"NPUW_LLM_ENABLE_CONTINUOUS_PREFILL\":\"NO\"}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.5,
+   "genMin": 0.4,
+   "genMax": 0.5,
+   "firstTokenMs": 3541,
+   "loadMs": 4929,
+   "cores": 0.01,
+   "rssMB": 4340,
+   "job": "20261124-023004-9047"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\"}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 28.5,
+   "genMin": 28.5,
+   "genMax": 28.6,
+   "firstTokenMs": 1318,
+   "loadMs": 24461,
+   "cores": 0.13,
+   "rssMB": 2175,
+   "job": "20261124-030139-2d84"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"MAX_PROMPT_LEN\":256}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.5,
+   "genMin": 0.4,
+   "genMax": 0.5,
+   "firstTokenMs": 2636,
+   "loadMs": 21873,
+   "cores": 0.01,
+   "rssMB": 4091,
+   "job": "20261124-030140-5e48"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"MAX_PROMPT_LEN\":2048}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.5,
+   "genMin": 0.5,
+   "genMax": 0.5,
+   "firstTokenMs": 4116,
+   "loadMs": 45470,
+   "cores": 0.01,
+   "rssMB": 4383,
+   "job": "20261124-030140-acf0"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"MAX_PROMPT_LEN\":512}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.5,
+   "genMin": 0.4,
+   "genMax": 0.5,
+   "firstTokenMs": 2512,
+   "loadMs": 17393,
+   "cores": 0.01,
+   "rssMB": 4255,
+   "job": "20261124-030140-cf51"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_ONLINE_DUMP_PLAN\":\"<npu-plan>/lfm3-generate.xml\"}}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.5,
+   "genMin": 0.5,
+   "genMax": 0.5,
+   "firstTokenMs": 3400,
+   "loadMs": 3840,
+   "cores": 0.01,
+   "rssMB": 4338,
+   "job": "20261124-034340-23d5"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_UNFOLD_IREQS\":\"YES\"}}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.5,
+   "genMin": 0.5,
+   "genMax": 0.5,
+   "firstTokenMs": 3405,
+   "loadMs": 3655,
+   "cores": 0.01,
+   "rssMB": 4339,
+   "job": "20261124-034340-9738"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_ONLINE_PIPELINE\":\"NONE\"}}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.5,
+   "genMin": 0.5,
+   "genMax": 0.5,
+   "firstTokenMs": 3405,
+   "loadMs": 57992,
+   "cores": 0.01,
+   "rssMB": 2868,
+   "job": "20261124-034340-991c"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_FOLD\":\"NO\"}}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 14.2,
+   "genMin": 14.2,
+   "genMax": 14.2,
+   "firstTokenMs": 3419,
+   "loadMs": 59387,
+   "cores": 0.03,
+   "rssMB": 8363,
+   "job": "20261124-034340-c259"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_FUNCALL_ASYNC\":\"YES\"}}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.5,
+   "genMin": 0.5,
+   "genMax": 0.5,
+   "firstTokenMs": 3406,
+   "loadMs": 3645,
+   "cores": 0.01,
+   "rssMB": 4339,
+   "job": "20261124-034340-d356"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_DQ\":\"NO\"}}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.5,
+   "genMin": 0.5,
+   "genMax": 0.5,
+   "firstTokenMs": 3414,
+   "loadMs": 3616,
+   "cores": 0.01,
+   "rssMB": 4340,
+   "job": "20261124-034341-0c68"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_ONLINE_DUMP_PLAN\":\"<npu-plan>/lfm25-generate.xml\"}}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 31.3,
+   "genMin": 31.3,
+   "genMax": 31.3,
+   "firstTokenMs": 1242,
+   "loadMs": 2830,
+   "cores": 0.03,
+   "rssMB": 2104,
+   "job": "20261124-034341-8d9b"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_FOLD\":\"NO\"}}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 36.8,
+   "genMin": 35.9,
+   "genMax": 36.9,
+   "firstTokenMs": 1247,
+   "loadMs": 24720,
+   "cores": 0.16,
+   "rssMB": 3905,
+   "job": "20261124-040755-19a3"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_FOLD\":\"NO\"},\"++NPUW_LLM_PREFILL_CONFIG\":{\"NPUW_FOLD\":\"NO\"}}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 14.3,
+   "genMin": 14.2,
+   "genMax": 14.3,
+   "firstTokenMs": 2637,
+   "loadMs": 308950,
+   "cores": 0.08,
+   "rssMB": 13808,
+   "job": "20261124-040755-362b"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int8-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_FOLD\":\"NO\"}}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 22.2,
+   "genMin": 21.8,
+   "genMax": 22.2,
+   "firstTokenMs": 8715,
+   "loadMs": 31055,
+   "cores": 0.04,
+   "rssMB": 7031,
+   "job": "20261124-040755-9073"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_FOLD\":\"NO\"}}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 0.6,
+   "genMin": 0.6,
+   "genMax": 0.6,
+   "firstTokenMs": 4752,
+   "loadMs": 69952,
+   "cores": 0.01,
+   "rssMB": 9384,
+   "job": "20261124-040755-bec6"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int8-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_FOLD\":\"NO\"},\"++NPUW_LLM_PREFILL_CONFIG\":{\"NPUW_FOLD\":\"NO\"}}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 20.7,
+   "genMin": 19.3,
+   "genMax": 20.7,
+   "firstTokenMs": 1582,
+   "loadMs": 236208,
+   "cores": 0.07,
+   "rssMB": 12608,
+   "job": "20261124-043121-85b6"
+  },
+  {
+   "build": "2026.5.1rc1",
+   "model": "LFM3-1.7B-int8-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_FOLD\":\"NO\"}}",
+   "engine": "openvino-genai 2026.5.1.0-3671-442ffd46d9b",
+   "gen": 20.9,
+   "genMin": 20.9,
+   "genMax": 21.1,
+   "firstTokenMs": 9218,
+   "loadMs": 7970,
+   "cores": 0.03,
+   "rssMB": 4751,
+   "job": "20261124-043121-e3c2"
+  }
+ ],
+ "npuParity": [
+  {
+   "build": "nightly 20261119 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\"}",
+   "identical": 5,
+   "of": 6,
+   "verdicts": [
+    [
+     10,
+     "IDENTICAL"
+    ],
+    [
+     176,
+     "IDENTICAL"
+    ],
+    [
+     366,
+     "IDENTICAL"
+    ],
+    [
+     639,
+     "IDENTICAL"
+    ],
+    [
+     1066,
+     "IDENTICAL"
+    ],
+    [
+     1480,
+     "DIVERGES at token 27"
+    ]
+   ],
+   "npuLoadS": 129.8,
+   "job": "20261123-221805-2b56"
+  },
+  {
+   "build": "nightly 20261119 + Liquid AI NPU plugin",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{}",
+   "identical": 0,
+   "of": 2,
+   "verdicts": [
+    [
+     12,
+     "DIVERGES at token 19"
+    ],
+    [
+     180,
+     "DIVERGES at token 7"
+    ]
+   ],
+   "npuLoadS": 40.5,
+   "job": "20261124-001009-4ac9"
+  },
+  {
+   "build": "nightly 20261119 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{}",
+   "identical": 1,
+   "of": 2,
+   "verdicts": [
+    [
+     10,
+     "IDENTICAL"
+    ],
+    [
+     176,
+     "DIVERGES at token 29"
+    ]
+   ],
+   "npuLoadS": 90,
+   "job": "20261124-001009-5031"
+  },
+  {
+   "build": "nightly 20261119 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\"}",
+   "identical": 2,
+   "of": 2,
+   "verdicts": [
+    [
+     10,
+     "IDENTICAL"
+    ],
+    [
+     176,
+     "IDENTICAL"
+    ]
+   ],
+   "npuLoadS": 40.5,
+   "job": "20261124-001009-5040"
+  },
+  {
+   "build": "nightly 20261119 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_PREFILL_ATTENTION_HINT\":\"STATIC\",\"NPUW_LLM_GENERATE_ATTENTION_HINT\":\"STATIC\"}",
+   "identical": 2,
+   "of": 2,
+   "verdicts": [
+    [
+     10,
+     "IDENTICAL"
+    ],
+    [
+     176,
+     "IDENTICAL"
+    ]
+   ],
+   "npuLoadS": 16.3,
+   "job": "20261124-001010-5fda"
+  },
+  {
+   "build": "nightly 20261119 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_SHARED_HEAD\":\"NO\"}",
+   "identical": 0,
+   "of": 2,
+   "verdicts": [
+    [
+     10,
+     "FAILED"
+    ],
+    [
+     176,
+     "FAILED"
+    ]
+   ],
+   "npuLoadS": 35.9,
+   "job": "20261124-001010-ce19"
+  },
+  {
+   "build": "nightly 20261119 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_ENABLE_SWA_KV_CACHE_SHRINK\":\"YES\"}",
+   "identical": 2,
+   "of": 2,
+   "verdicts": [
+    [
+     10,
+     "IDENTICAL"
+    ],
+    [
+     176,
+     "IDENTICAL"
+    ]
+   ],
+   "npuLoadS": 41.3,
+   "job": "20261124-001137-d012"
+  },
+  {
+   "build": "nightly 20261119 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"LOG_LEVEL\":\"LOG_INFO\"}",
+   "identical": 2,
+   "of": 2,
+   "verdicts": [
+    [
+     10,
+     "IDENTICAL"
+    ],
+    [
+     176,
+     "IDENTICAL"
+    ]
+   ],
+   "npuLoadS": 84.3,
+   "job": "20261124-001138-9ded"
+  },
+  {
+   "build": "nightly 20261119 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_DEVICES\":\"NPU\",\"NPUW_FALLBACK_EXEC\":\"NO\"}",
+   "identical": 1,
+   "of": 2,
+   "verdicts": [
+    [
+     10,
+     "IDENTICAL"
+    ],
+    [
+     176,
+     "FAILED"
+    ]
+   ],
+   "npuLoadS": 3.6,
+   "job": "20261124-001138-a2f1"
+  },
+  {
+   "build": "nightly 20261119 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_GENERATE_PYRAMID\":\"NO\"}",
+   "identical": 2,
+   "of": 2,
+   "verdicts": [
+    [
+     10,
+     "IDENTICAL"
+    ],
+    [
+     176,
+     "IDENTICAL"
+    ]
+   ],
+   "npuLoadS": 3.2,
+   "job": "20261124-001138-aa4d"
+  },
+  {
+   "build": "2026.4.1",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{}",
+   "identical": 0,
+   "of": 2,
+   "verdicts": [
+    [
+     12,
+     "DIVERGES at token 19"
+    ],
+    [
+     180,
+     "DIVERGES at token 7"
+    ]
+   ],
+   "npuLoadS": 31.8,
+   "job": "20261124-004654-1166"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\"}",
+   "identical": 5,
+   "of": 6,
+   "verdicts": [
+    [
+     10,
+     "IDENTICAL"
+    ],
+    [
+     176,
+     "IDENTICAL"
+    ],
+    [
+     366,
+     "IDENTICAL"
+    ],
+    [
+     639,
+     "IDENTICAL"
+    ],
+    [
+     1066,
+     "IDENTICAL"
+    ],
+    [
+     1480,
+     "DIVERGES at token 27"
+    ]
+   ],
+   "npuLoadS": 8,
+   "job": "20261124-011118-8bef"
+  },
+  {
+   "build": "2026.5.1rc1",
+   "model": "LFM2.5-1.2B-Instruct-int4-gq-ov",
+   "config": "{\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\"}",
+   "identical": 0,
+   "of": 2,
+   "verdicts": [
+    [
+     12,
+     "DIVERGES at token 19"
+    ],
+    [
+     180,
+     "DIVERGES at token 7"
+    ]
+   ],
+   "npuLoadS": 7.1,
+   "job": "20261124-020145-8073"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\"}",
+   "identical": 5,
+   "of": 6,
+   "verdicts": [
+    [
+     10,
+     "IDENTICAL"
+    ],
+    [
+     176,
+     "IDENTICAL"
+    ],
+    [
+     366,
+     "IDENTICAL"
+    ],
+    [
+     639,
+     "IDENTICAL"
+    ],
+    [
+     1066,
+     "IDENTICAL"
+    ],
+    [
+     1480,
+     "DIVERGES at token 27"
+    ]
+   ],
+   "npuLoadS": 3.7,
+   "job": "20261124-020145-973e"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int4-cw-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_FOLD\":\"NO\"}}",
+   "identical": 4,
+   "of": 6,
+   "verdicts": [
+    [
+     10,
+     "IDENTICAL"
+    ],
+    [
+     176,
+     "DIVERGES at token 29"
+    ],
+    [
+     366,
+     "IDENTICAL"
+    ],
+    [
+     639,
+     "IDENTICAL"
+    ],
+    [
+     1066,
+     "IDENTICAL"
+    ],
+    [
+     1480,
+     "DIVERGES at token 27"
+    ]
+   ],
+   "npuLoadS": 127.1,
+   "job": "20261124-040754-2a6d"
+  },
+  {
+   "build": "2026.5.1rc1 + Liquid AI NPU plugin",
+   "model": "LFM3-1.7B-int8-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_FOLD\":\"NO\"}}",
+   "identical": 4,
+   "of": 6,
+   "verdicts": [
+    [
+     10,
+     "DIVERGES at token 45"
+    ],
+    [
+     176,
+     "IDENTICAL"
+    ],
+    [
+     366,
+     "IDENTICAL"
+    ],
+    [
+     639,
+     "DIVERGES at token 50"
+    ],
+    [
+     1066,
+     "IDENTICAL"
+    ],
+    [
+     1480,
+     "IDENTICAL"
+    ]
+   ],
+   "npuLoadS": 89.8,
+   "job": "20261124-040755-640a"
+  },
+  {
+   "build": "2026.5.1rc1",
+   "model": "LFM3-1.7B-int8-ov",
+   "config": "{\"NPUW_LLM_OPTIMIZE_V_TENSORS\":\"NO\",\"NPUW_LLM_VOCAB_ASYM_SHARED\":\"NO\",\"++NPUW_LLM_GENERATE_CONFIG\":{\"NPUW_FOLD\":\"NO\"}}",
+   "identical": 0,
+   "of": 6,
+   "verdicts": [
+    [
+     10,
+     "DIVERGES at token 4"
+    ],
+    [
+     176,
+     "DIVERGES at token 12"
+    ],
+    [
+     366,
+     "DIVERGES at token 12"
+    ],
+    [
+     639,
+     "DIVERGES at token 3"
+    ],
+    [
+     1066,
+     "DIVERGES at token 12"
+    ],
+    [
+     1480,
+     "DIVERGES at token 12"
+    ]
+   ],
+   "npuLoadS": 92.7,
+   "job": "20261124-043121-4291"
+  }
+ ]
 }
