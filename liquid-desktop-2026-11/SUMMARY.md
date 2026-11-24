@@ -74,9 +74,10 @@ All kept in `jobs/`, never deleted:
 
 On November 12, LFM3-1.7B did not compile on the Intel NPU. On November 23
 and 24 we tried again with newer OpenVINO builds, NPU driver 32.0.100.5600,
-and an NPU plugin built by Liquid AI's fork of OpenVINO. That plugin carries
-two fixes from the OpenVINO team: PR #39793 (LFM3's sliding-window attention)
-and PR #39939 (low-precision tensors).
+and NPU plugins built by Liquid AI's fork of OpenVINO. The 2026.5.1rc1
+plugin carries one fix from the OpenVINO team, PR #39793 (LFM3's
+sliding-window attention), through Liquid AI's backport PR #40095. The
+nightly plugin also carries PR #39939, which is not needed on 2026.5.1.
 
 Results, all on the NPU, 64 tokens, median of 3:
 
