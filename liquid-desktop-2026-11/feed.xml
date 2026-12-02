@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Liquid Desktop Bench: Liquid AI models on one laptop</title>
+  <link>https://mnemosyne-os.github.io/MnemosyneOS---benchmarks/liquid-desktop-2026-11/</link>
+  <atom:link href="https://mnemosyne-os.github.io/MnemosyneOS---benchmarks/liquid-desktop-2026-11/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Measured runs of Liquid AI models (LFM2.5, LFM3, d1) on one laptop: NVIDIA RTX, Intel Arc iGPU, CPU and Intel NPU. Every number is recomputable from the raw jobs with verify.js.</description>
+  <language>en</language>
+  <lastBuildDate>Wed, 02 Dec 2026 00:34:53 GMT</lastBuildDate>
+  <item>
+    <title>Splitting one model across chips loses speed; LFM3-Audio speaks faster than real time on the RTX</title>
+    <link>https://mnemosyne-os.github.io/MnemosyneOS---benchmarks/liquid-desktop-2026-11/#s-split</link>
+    <guid isPermaLink="false">liquid-desktop-2026-11/2026-12-01</guid>
+    <pubDate>Wed, 02 Dec 2026 00:34:53 GMT</pubDate>
+    <description>LFM3-1.7B with one kind of layer moved off the RTX writes 65 to 83 % slower than with every layer on the RTX (70.9 tok/s in the same run). Reading the prompt on the Intel NPU and writing on the CPU gives 1.7 to 8.9 tok/s, against 22.2 with everything on the NPU. LFM3-Audio-2B through llama-tts needs 0.74 to 0.86 s per second of speech on the RTX, 1.29 on the Arc iGPU and 1.61 on the CPU. LiquidCodec on one CPU thread encodes 60 to 67 times and decodes 7.6 times faster than real time. Also a correction: the unintelligible LFM3-Audio speech in our November 6 lab notes came from the /v1/realtime endpoint, not from the model. Raw jobs and scripts: https://github.com/Mnemosyne-OS/MnemosyneOS---benchmarks/tree/main/liquid-desktop-2026-11</description>
+  </item>
+  <item>
+    <title>LFM3-1.7B runs on the Intel NPU: 22.2 tok/s, 4 of 6 prompts identical to the CPU</title>
+    <link>https://mnemosyne-os.github.io/MnemosyneOS---benchmarks/liquid-desktop-2026-11/#s-npu-lfm3</link>
+    <guid isPermaLink="false">liquid-desktop-2026-11/2026-11-24</guid>
+    <pubDate>Tue, 24 Nov 2026 15:32:50 GMT</pubDate>
+    <description>LFM3-1.7B int8 writes 22.2 tok/s on the Meteor Lake NPU with 0.04 CPU core busy, using an OpenVINO NPU plugin built by Liquid AI's fork with PR #39793 and three NPU settings. 4 of 6 prompts give the same tokens as the CPU. Intel's 2026.5.1rc1 plugin reaches 20.9 tok/s with 0 of 6: the answer loops. Raw jobs and scripts: https://github.com/Mnemosyne-OS/MnemosyneOS---benchmarks/tree/main/liquid-desktop-2026-11</description>
+  </item>
+  <item>
+    <title>Speed of 20 small models on one laptop: RTX, Arc iGPU, CPU and NPU</title>
+    <link>https://mnemosyne-os.github.io/MnemosyneOS---benchmarks/liquid-desktop-2026-11/#s-speed</link>
+    <guid isPermaLink="false">liquid-desktop-2026-11/2026-11-13</guid>
+    <pubDate>Fri, 13 Nov 2026 04:35:23 GMT</pubDate>
+    <description>20 small language models, Liquid AI's and others, timed with llama.cpp in 4 ways (CUDA and Vulkan on the NVIDIA RTX, Vulkan on the Intel Arc iGPU, the CPU): 80 generation runs, each a median of 3, plus OpenVINO runs on the Intel NPU. LFM3-1.7B writes 86.0 tok/s on CUDA, 34.5 on the Arc and 30.4 on the CPU. LFM2.5-1.2B writes 26.2 tok/s on the NPU. Raw jobs and scripts: https://github.com/Mnemosyne-OS/MnemosyneOS---benchmarks/tree/main/liquid-desktop-2026-11</description>
+  </item>
+</channel>
+</rss>

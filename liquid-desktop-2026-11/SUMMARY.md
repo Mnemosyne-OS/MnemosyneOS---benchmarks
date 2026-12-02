@@ -166,3 +166,9 @@ of the codec's speed clip and of its round-trip test. Its round-trip row is
 removed and the round-trip median is computed on the 8 English lines. The
 phase-split answers to the five long prompts are removed for the same reason
 as above.
+
+## RSS feed
+
+Updates to this page are in [`feed.xml`](feed.xml), one item per update. `feed.js`
+builds it from `data.json`, so its numbers are the page's, and `verify.js` checks
+that `feed.xml` is exactly what `feed.js` builds.

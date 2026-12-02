@@ -145,6 +145,18 @@ if (!inline) {
   console.log('ok index.html carries the same data as data.json');
 }
 
+// The RSS feed quotes numbers too: it must be what feed.js builds from data.json.
+const feedPath = path.join(here, 'feed.xml');
+if (!fs.existsSync(feedPath)) {
+  bad++;
+  console.log('MISMATCH feed.xml: missing (node feed.js writes it)');
+} else if (fs.readFileSync(feedPath, 'utf8').replace(/\r\n/g, '\n') !== require('./feed.js').build(published)) {
+  bad++;
+  console.log('MISMATCH feed.xml: differs from what feed.js builds from data.json');
+} else {
+  console.log('ok feed.xml is what feed.js builds from data.json');
+}
+
 console.log('\njobs by series and status (failed and cancelled runs are kept):');
 for (const [k, n] of Object.entries(status).sort()) console.log(`  ${String(n).padStart(3)}  ${k}`);
 process.exit(bad ? 1 : 0);
