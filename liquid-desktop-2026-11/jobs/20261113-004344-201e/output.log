@@ -1,0 +1,348 @@
+benchq: job 20261113-004344-201e "LFM3-Audio-2B llama-tts (RTX/Arc/CPU, 2 builds, 2 mmproj) + LiquidCodec alone"
+benchq: cwd <liquidcodec>
+benchq: $ sh run-night.sh
+benchq: started 2026-11-13T05:07:21.616Z
+
+device: Vulkan1: NVIDIA GeForce RTX 4050 Laptop GPU (5920 MiB, 5152 MiB free)
+[rtx-b12340-q8] en 0 female run1 rc=0 wall 17.5s audio 0.96s rtf 18.218
+[rtx-b12340-q8] en 0 female run2 rc=0 wall 4.2s audio 0.64s rtf 6.487
+[rtx-b12340-q8] en 0 female run3 rc=0 wall 4.1s audio 0.8s rtf 5.16
+[rtx-b12340-q8] en 1 female run1 rc=0 wall 8.1s audio 8.32s rtf 0.968
+[rtx-b12340-q8] en 1 female run2 rc=0 wall 6.7s audio 7.84s rtf 0.854
+[rtx-b12340-q8] en 1 female run3 rc=0 wall 6.8s audio 8.48s rtf 0.797
+[rtx-b12340-q8] en 2 female run1 rc=0 wall 14.9s audio 11.52s rtf 1.297
+[rtx-b12340-q8] en 2 female run2 rc=0 wall 7.8s audio 12.16s rtf 0.642
+[rtx-b12340-q8] en 2 female run3 rc=0 wall 14.3s audio 12.24s rtf 1.168
+[rtx-b12340-q8] fr 0 female run1 rc=0 wall 4.6s audio 0.96s rtf 4.831
+[rtx-b12340-q8] fr 0 female run2 rc=0 wall 4.6s audio 1.12s rtf 4.112
+[rtx-b12340-q8] fr 0 female run3 rc=0 wall 5.0s audio 1.12s rtf 4.472
+[rtx-b12340-q8] fr 1 female run1 rc=0 wall 7.9s audio 7.04s rtf 1.119
+[rtx-b12340-q8] fr 1 female run2 rc=0 wall 6.2s audio 7.04s rtf 0.887
+[rtx-b12340-q8] fr 1 female run3 rc=0 wall 6.3s audio 6.88s rtf 0.909
+[rtx-b12340-q8] fr 2 female run1 rc=0 wall 8.2s audio 12.64s rtf 0.646
+[rtx-b12340-q8] fr 2 female run2 rc=0 wall 8.6s audio 12.8s rtf 0.672
+[rtx-b12340-q8] fr 2 female run3 rc=0 wall 8.9s audio 12.48s rtf 0.716
+[rtx-b12340-q8] es 0 female run1 rc=0 wall 4.4s audio 0.56s rtf 7.936
+[rtx-b12340-q8] es 0 female run2 rc=0 wall 4.4s audio 0.96s rtf 4.603
+[rtx-b12340-q8] es 0 female run3 rc=0 wall 4.3s audio 0.8s rtf 5.368
+[rtx-b12340-q8] es 1 female run1 rc=0 wall 8.2s audio 8.24s rtf 0.989
+[rtx-b12340-q8] es 1 female run2 rc=0 wall 8.3s audio 8.0s rtf 1.04
+[rtx-b12340-q8] es 1 female run3 rc=0 wall 7.1s audio 8.16s rtf 0.866
+[rtx-b12340-q8] es 2 female run1 rc=0 wall 9.1s audio 13.6s rtf 0.669
+[rtx-b12340-q8] es 2 female run2 rc=0 wall 8.7s audio 13.76s rtf 0.636
+[rtx-b12340-q8] es 2 female run3 rc=0 wall 9.7s audio 14.56s rtf 0.666
+SUMMARY rtx-b12340-q8 ok 27/27 rtf median 0.86 (min 0.636 max 1.297) fixed cost 4.44s
+device: Vulkan1: NVIDIA GeForce RTX 4050 Laptop GPU (5920 MiB, 5152 MiB free)
+[rtx-b12340-q4] en 0 female run1 rc=0 wall 5.7s audio 0.8s rtf 7.137
+[rtx-b12340-q4] en 0 female run2 rc=0 wall 4.1s audio 0.8s rtf 5.094
+[rtx-b12340-q4] en 0 female run3 rc=0 wall 4.5s audio 0.96s rtf 4.667
+[rtx-b12340-q4] en 1 female run1 rc=0 wall 9.2s audio 8.32s rtf 1.11
+[rtx-b12340-q4] en 1 female run2 rc=0 wall 8.1s audio 8.8s rtf 0.921
+[rtx-b12340-q4] en 1 female run3 rc=0 wall 7.6s audio 8.96s rtf 0.848
+[rtx-b12340-q4] en 2 female run1 rc=0 wall 9.0s audio 12.0s rtf 0.749
+[rtx-b12340-q4] en 2 female run2 rc=0 wall 9.1s audio 12.16s rtf 0.75
+[rtx-b12340-q4] en 2 female run3 rc=0 wall 8.8s audio 12.32s rtf 0.712
+[rtx-b12340-q4] fr 0 female run1 rc=0 wall 3.4s audio 0.24s rtf 14.301
+[rtx-b12340-q4] fr 0 female run2 rc=0 wall 3.5s audio 0.4s rtf 8.817
+[rtx-b12340-q4] fr 0 female run3 rc=0 wall 3.5s audio 0.88s rtf 3.976
+[rtx-b12340-q4] fr 1 female run1 rc=0 wall 5.6s audio 7.04s rtf 0.792
+[rtx-b12340-q4] fr 1 female run2 rc=0 wall 5.9s audio 6.88s rtf 0.858
+[rtx-b12340-q4] fr 1 female run3 rc=0 wall 6.9s audio 7.04s rtf 0.974
+[rtx-b12340-q4] fr 2 female run1 rc=0 wall 7.4s audio 12.24s rtf 0.603
+[rtx-b12340-q4] fr 2 female run2 rc=0 wall 7.6s audio 12.4s rtf 0.61
+[rtx-b12340-q4] fr 2 female run3 rc=0 wall 7.6s audio 12.24s rtf 0.624
+[rtx-b12340-q4] es 0 female run1 rc=0 wall 6.1s audio 0.64s rtf 9.514
+[rtx-b12340-q4] es 0 female run2 rc=0 wall 3.9s audio 0.72s rtf 5.414
+[rtx-b12340-q4] es 0 female run3 rc=0 wall 3.5s audio 0.72s rtf 4.838
+[rtx-b12340-q4] es 1 female run1 rc=0 wall 5.9s audio 7.68s rtf 0.772
+[rtx-b12340-q4] es 1 female run2 rc=0 wall 5.9s audio 7.84s rtf 0.758
+[rtx-b12340-q4] es 1 female run3 rc=0 wall 6.0s audio 8.64s rtf 0.694
+[rtx-b12340-q4] es 2 female run1 rc=0 wall 8.1s audio 14.88s rtf 0.542
+[rtx-b12340-q4] es 2 female run2 rc=0 wall 8.1s audio 14.08s rtf 0.573
+[rtx-b12340-q4] es 2 female run3 rc=0 wall 7.9s audio 13.92s rtf 0.568
+SUMMARY rtx-b12340-q4 ok 27/27 rtf median 0.75 (min 0.542 max 1.11) fixed cost 3.9s
+device: Vulkan1: NVIDIA GeForce RTX 4050 Laptop GPU (5920 MiB, 5152 MiB free)
+[rtx-b12080-q8] en 0 female run1 rc=0 wall 5.5s audio 0.96s rtf 5.718
+[rtx-b12080-q8] en 0 female run2 rc=0 wall 3.8s audio 0.96s rtf 3.957
+[rtx-b12080-q8] en 0 female run3 rc=0 wall 4.0s audio 0.72s rtf 5.498
+[rtx-b12080-q8] en 1 female run1 rc=0 wall 8.2s audio 7.68s rtf 1.062
+[rtx-b12080-q8] en 1 female run2 rc=0 wall 6.6s audio 8.96s rtf 0.736
+[rtx-b12080-q8] en 1 female run3 rc=0 wall 6.4s audio 8.48s rtf 0.754
+[rtx-b12080-q8] en 2 female run1 rc=0 wall 15.9s audio 12.32s rtf 1.294
+[rtx-b12080-q8] en 2 female run2 rc=0 wall 8.1s audio 13.04s rtf 0.619
+[rtx-b12080-q8] en 2 female run3 rc=0 wall 8.1s audio 12.24s rtf 0.662
+[rtx-b12080-q8] fr 0 female run1 rc=0 wall 3.8s audio 0.64s rtf 5.997
+[rtx-b12080-q8] fr 0 female run2 rc=0 wall 4.1s audio 0.64s rtf 6.411
+[rtx-b12080-q8] fr 0 female run3 rc=0 wall 3.9s audio 0.56s rtf 6.929
+[rtx-b12080-q8] fr 1 female run1 rc=0 wall 7.9s audio 6.88s rtf 1.154
+[rtx-b12080-q8] fr 1 female run2 rc=0 wall 6.6s audio 7.04s rtf 0.935
+[rtx-b12080-q8] fr 1 female run3 rc=0 wall 6.3s audio 6.88s rtf 0.917
+[rtx-b12080-q8] fr 2 female run1 rc=0 wall 8.3s audio 12.48s rtf 0.664
+[rtx-b12080-q8] fr 2 female run2 rc=0 wall 8.0s audio 12.32s rtf 0.653
+[rtx-b12080-q8] fr 2 female run3 rc=0 wall 8.0s audio 12.32s rtf 0.648
+[rtx-b12080-q8] es 0 female run1 rc=0 wall 3.9s audio 0.56s rtf 6.943
+[rtx-b12080-q8] es 0 female run2 rc=0 wall 3.8s audio 0.48s rtf 7.959
+[rtx-b12080-q8] es 0 female run3 rc=0 wall 3.8s audio 0.4s rtf 9.553
+[rtx-b12080-q8] es 1 female run1 rc=0 wall 6.1s audio 7.68s rtf 0.796
+[rtx-b12080-q8] es 1 female run2 rc=0 wall 6.2s audio 7.84s rtf 0.797
+[rtx-b12080-q8] es 1 female run3 rc=0 wall 6.3s audio 8.48s rtf 0.743
+[rtx-b12080-q8] es 2 female run1 rc=0 wall 8.0s audio 13.68s rtf 0.587
+[rtx-b12080-q8] es 2 female run2 rc=0 wall 8.3s audio 14.48s rtf 0.572
+[rtx-b12080-q8] es 2 female run3 rc=0 wall 7.9s audio 13.44s rtf 0.591
+SUMMARY rtx-b12080-q8 ok 27/27 rtf median 0.74 (min 0.572 max 1.294) fixed cost 3.88s
+device: Vulkan1: NVIDIA GeForce RTX 4050 Laptop GPU (5920 MiB, 5152 MiB free)
+[rtx-b12340-q8-male] en 0 male run1 rc=0 wall 3.9s audio 0.8s rtf 4.937
+[rtx-b12340-q8-male] en 1 male run1 rc=0 wall 6.5s audio 8.32s rtf 0.786
+[rtx-b12340-q8-male] en 2 male run1 rc=0 wall 8.1s audio 12.32s rtf 0.657
+[rtx-b12340-q8-male] fr 0 male run1 rc=0 wall 4.7s audio 0.88s rtf 5.39
+[rtx-b12340-q8-male] fr 1 male run1 rc=0 wall 6.4s audio 6.88s rtf 0.927
+[rtx-b12340-q8-male] fr 2 male run1 rc=0 wall 7.9s audio 12.48s rtf 0.63
+[rtx-b12340-q8-male] es 0 male run1 rc=0 wall 4.0s audio 0.96s rtf 4.204
+[rtx-b12340-q8-male] es 1 male run1 rc=0 wall 6.2s audio 6.88s rtf 0.903
+[rtx-b12340-q8-male] es 2 male run1 rc=0 wall 7.8s audio 12.48s rtf 0.628
+SUMMARY rtx-b12340-q8-male ok 9/9 rtf median 0.722 (min 0.628 max 0.927) fixed cost 4.04s
+device: Vulkan0: Intel(R) Arc(TM) Graphics (18308 MiB, 17540 MiB free)
+[arc-b12340-q8] en 0 female run1 rc=0 wall 23.8s audio 0.8s rtf 29.769
+[arc-b12340-q8] en 0 female run2 rc=0 wall 3.9s audio 0.8s rtf 4.915
+[arc-b12340-q8] en 0 female run3 rc=0 wall 4.1s audio 0.72s rtf 5.689
+[arc-b12340-q8] en 1 female run1 rc=0 wall 12.8s audio 8.32s rtf 1.541
+[arc-b12340-q8] en 1 female run2 rc=0 wall 11.8s audio 8.64s rtf 1.369
+[arc-b12340-q8] en 1 female run3 rc=0 wall 12.0s audio 8.8s rtf 1.362
+[arc-b12340-q8] en 2 female run1 rc=0 wall 16.5s audio 12.32s rtf 1.34
+[arc-b12340-q8] en 2 female run2 rc=0 wall 17.4s audio 12.96s rtf 1.343
+[arc-b12340-q8] en 2 female run3 rc=0 wall 15.4s audio 11.92s rtf 1.294
+[arc-b12340-q8] fr 0 female run1 rc=0 wall 3.8s audio 0.96s rtf 3.966
+[arc-b12340-q8] fr 0 female run2 rc=0 wall 3.4s audio 0.72s rtf 4.745
+[arc-b12340-q8] fr 0 female run3 rc=0 wall 3.5s audio 0.64s rtf 5.515
+[arc-b12340-q8] fr 1 female run1 rc=0 wall 9.9s audio 7.04s rtf 1.405
+[arc-b12340-q8] fr 1 female run2 rc=0 wall 9.8s audio 7.04s rtf 1.391
+[arc-b12340-q8] fr 1 female run3 rc=0 wall 10.0s audio 6.88s rtf 1.447
+[arc-b12340-q8] fr 2 female run1 rc=0 wall 16.0s audio 12.96s rtf 1.234
+[arc-b12340-q8] fr 2 female run2 rc=0 wall 15.2s audio 12.48s rtf 1.217
+[arc-b12340-q8] fr 2 female run3 rc=0 wall 14.8s audio 12.0s rtf 1.23
+[arc-b12340-q8] es 0 female run1 rc=0 wall 5.3s audio 1.12s rtf 4.718
+[arc-b12340-q8] es 0 female run2 rc=0 wall 4.2s audio 0.8s rtf 5.233
+[arc-b12340-q8] es 0 female run3 rc=0 wall 3.8s audio 1.28s rtf 2.994
+[arc-b12340-q8] es 1 female run1 rc=0 wall 10.5s audio 8.16s rtf 1.281
+[arc-b12340-q8] es 1 female run2 rc=0 wall 10.6s audio 8.48s rtf 1.255
+[arc-b12340-q8] es 1 female run3 rc=0 wall 11.1s audio 8.96s rtf 1.244
+[arc-b12340-q8] es 2 female run1 rc=0 wall 16.8s audio 14.8s rtf 1.137
+[arc-b12340-q8] es 2 female run2 rc=0 wall 17.3s audio 14.88s rtf 1.159
+[arc-b12340-q8] es 2 female run3 rc=0 wall 16.1s audio 13.76s rtf 1.173
+SUMMARY arc-b12340-q8 ok 27/27 rtf median 1.288 (min 1.137 max 1.541) fixed cost 3.93s
+[cpu-b12340-q8] en 0 female run1 rc=0 wall 4.2s audio 0.8s rtf 5.198
+[cpu-b12340-q8] en 0 female run2 rc=0 wall 3.7s audio 0.96s rtf 3.805
+[cpu-b12340-q8] en 0 female run3 rc=0 wall 3.2s audio 0.8s rtf 4.059
+[cpu-b12340-q8] en 1 female run1 rc=0 wall 11.7s audio 7.92s rtf 1.483
+[cpu-b12340-q8] en 1 female run2 rc=0 wall 14.2s audio 8.8s rtf 1.613
+[cpu-b12340-q8] en 1 female run3 rc=0 wall 12.3s audio 7.68s rtf 1.607
+[cpu-b12340-q8] en 2 female run1 rc=0 wall 15.1s audio 12.0s rtf 1.261
+[cpu-b12340-q8] en 2 female run2 rc=0 wall 16.0s audio 12.72s rtf 1.255
+[cpu-b12340-q8] en 2 female run3 rc=0 wall 13.7s audio 12.0s rtf 1.139
+[cpu-b12340-q8] fr 0 female run1 rc=0 wall 3.3s audio 0.8s rtf 4.073
+[cpu-b12340-q8] fr 0 female run2 rc=0 wall 3.3s audio 0.88s rtf 3.777
+[cpu-b12340-q8] fr 0 female run3 rc=0 wall 3.1s audio 0.48s rtf 6.42
+[cpu-b12340-q8] fr 1 female run1 rc=0 wall 8.5s audio 6.88s rtf 1.229
+[cpu-b12340-q8] fr 1 female run2 rc=0 wall 8.9s audio 6.88s rtf 1.294
+[cpu-b12340-q8] fr 1 female run3 rc=0 wall 9.4s audio 7.04s rtf 1.338
+[cpu-b12340-q8] fr 2 female run1 rc=0 wall 20.7s audio 12.64s rtf 1.636
+[cpu-b12340-q8] fr 2 female run2 rc=0 wall 19.5s audio 11.92s rtf 1.634
+[cpu-b12340-q8] fr 2 female run3 rc=0 wall 19.8s audio 12.64s rtf 1.564
+[cpu-b12340-q8] es 0 female run1 rc=0 wall 4.2s audio 0.48s rtf 8.809
+[cpu-b12340-q8] es 0 female run2 rc=0 wall 3.2s audio 0.48s rtf 6.66
+[cpu-b12340-q8] es 0 female run3 rc=0 wall 4.5s audio 0.64s rtf 7.098
+[cpu-b12340-q8] es 1 female run1 rc=0 wall 17.6s audio 8.32s rtf 2.111
+[cpu-b12340-q8] es 1 female run2 rc=0 wall 12.1s audio 7.52s rtf 1.612
+[cpu-b12340-q8] es 1 female run3 rc=0 wall 13.7s audio 7.52s rtf 1.826
+[cpu-b12340-q8] es 2 female run1 rc=0 wall 24.2s audio 14.56s rtf 1.665
+[cpu-b12340-q8] es 2 female run2 rc=0 wall 15.7s audio 9.12s rtf 1.721
+[cpu-b12340-q8] es 2 female run3 rc=0 wall 24.1s audio 14.0s rtf 1.724
+SUMMARY cpu-b12340-q8 ok 27/27 rtf median 1.61 (min 1.139 max 2.111) fixed cost 3.32s
+
+Loading weights:   0%|          | 0/203 [00:00<?, ?it/s]
+Loading weights:  70%|███████   | 143/203 [00:00<00:00, 1419.83it/s]
+Loading weights: 100%|██████████| 203/203 [00:00<00:00, 1457.62it/s]
+params 73.6M
+SPEED {"device": "cpu", "threads": 1, "clip_s": 44.85, "codes_shape": [1, 12, 561], "enc_rtf": 0.01491, "enc_rtf_min": 0.0134, "enc_rtf_max": 0.02497, "dec_rtf": 0.13111, "dec_rtf_min": 0.1246, "dec_rtf_max": 0.14663}
+SPEED {"device": "cpu", "threads": 1, "clip_s": 44.85, "codes_shape": [1, 12, 561], "enc_rtf": 0.0168, "enc_rtf_min": 0.01283, "enc_rtf_max": 0.02764, "dec_rtf": 0.13173, "dec_rtf_min": 0.12145, "dec_rtf_max": 0.15452}
+RT 01-hello [1, 12, 33] log-mel L1 0.4208
+RT 02-weather [1, 12, 43] log-mel L1 0.6052
+RT 03-timer [1, 12, 43] log-mel L1 0.65
+RT 04-capital [1, 12, 30] log-mel L1 0.5296
+RT 05-math [1, 12, 32] log-mel L1 0.5525
+RT 06-joke [1, 12, 37] log-mel L1 0.496
+RT 07-explain [1, 12, 46] log-mel L1 0.6727
+RT 08-goodbye [1, 12, 51] log-mel L1 0.3946
+removed: a private voice sample
+Traceback (most recent call last):
+  File "<liquidcodec>\score.py", line 59, in <module>
+    main()
+  File "<liquidcodec>\score.py", line 50, in main
+    it["heard"] = " ".join(s.text.strip() for s in segs)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<liquidcodec>\score.py", line 50, in <genexpr>
+    it["heard"] = " ".join(s.text.strip() for s in segs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<app-data>\whisper-gpu\venv\Lib\site-packages\faster_whisper\transcribe.py", line 1190, in generate_segments
+    encoder_output = self.encode(segment)
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "<app-data>\whisper-gpu\venv\Lib\site-packages\faster_whisper\transcribe.py", line 1400, in encode
+    return self.model.encode(features, to_cpu=to_cpu)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Library cublas64_12.dll is not found or cannot be loaded
+arc-b12340-q8.json en en-0-female-run1.wav cer 0.0 | Yes.
+arc-b12340-q8.json en en-0-female-run2.wav cer 0.0 | Yes.
+arc-b12340-q8.json en en-0-female-run3.wav cer 0.0 | Yes.
+arc-b12340-q8.json en en-1-female-run1.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+arc-b12340-q8.json en en-1-female-run2.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+arc-b12340-q8.json en en-1-female-run3.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+arc-b12340-q8.json en en-2-female-run1.wav cer 0.0335 | Your 2 o'clock meeting has been moved to 4. I told the other two participants, a
+arc-b12340-q8.json en en-2-female-run2.wav cer 0.0335 | Your 2 o'clock meeting has been moved to 4. I told the other two participants, a
+arc-b12340-q8.json en en-2-female-run3.wav cer 0.0335 | Your 2 o'clock meeting has been moved to 4. I told the other two participants, a
+arc-b12340-q8.json fr fr-0-female-run1.wav cer 1.3333 | Oui, oui.
+arc-b12340-q8.json fr fr-0-female-run2.wav cer 0.0 | Oui.
+arc-b12340-q8.json fr fr-0-female-run3.wav cer 0.0 | Oui.
+arc-b12340-q8.json fr fr-1-female-run1.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre, la plus récente date d
+arc-b12340-q8.json fr fr-1-female-run2.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre. La plus récente date d
+arc-b12340-q8.json fr fr-1-female-run3.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre. La plus récente date d
+arc-b12340-q8.json fr fr-2-female-run1.wav cer 0.052 | Votre réunion de 14 heures a été déplacée à 16 heures. J'ai prévenu les deux aut
+arc-b12340-q8.json fr fr-2-female-run2.wav cer 0.052 | Votre réunion de 14 heures a été déplacée à 16 heures. J'ai prévenu les deux aut
+arc-b12340-q8.json fr fr-2-female-run3.wav cer 0.1 | Votre réunion de 14h a été déplacée à 16h. J'ai prévenu les deux autres particip
+arc-b12340-q8.json es es-0-female-run1.wav cer 0.0 | Sí.
+arc-b12340-q8.json es es-0-female-run2.wav cer 0.0 | Sí.
+arc-b12340-q8.json es es-0-female-run3.wav cer 0.0 | Sí.
+arc-b12340-q8.json es es-1-female-run1.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+arc-b12340-q8.json es es-1-female-run2.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+arc-b12340-q8.json es es-1-female-run3.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+arc-b12340-q8.json es es-2-female-run1.wav cer 0.0 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+arc-b12340-q8.json es es-2-female-run2.wav cer 0.0 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+arc-b12340-q8.json es es-2-female-run3.wav cer 0.0 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+codec.json en 01-hello-recon.wav cer 0.0 | Hello, how are you today?
+codec.json en 02-weather-recon.wav cer 0.0 | What should I wear if it is cold and raining outside?
+codec.json en 03-timer-recon.wav cer 0.0 | Can you tell me a quick tip to remember my keys?
+codec.json en 04-capital-recon.wav cer 0.0 | What is the capital of Spain?
+codec.json en 05-math-recon.wav cer 0.4 | How much is 12 plus 30?
+codec.json en 06-joke-recon.wav cer 0.0 | Tell me a short joke, please.
+codec.json en 07-explain-recon.wav cer 0.0 | Explain in one sentence what a computer memory is
+codec.json en 08-goodbye-recon.wav cer 0.0 | Thank you, that is all for now. Goodbye.
+removed: a private voice sample
+cpu-b12340-q8.json en en-0-female-run1.wav cer 0.0 | Yes.
+cpu-b12340-q8.json en en-0-female-run2.wav cer 0.0 | Yes.
+cpu-b12340-q8.json en en-0-female-run3.wav cer 0.0 | Yes.
+cpu-b12340-q8.json en en-1-female-run1.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+cpu-b12340-q8.json en en-1-female-run2.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+cpu-b12340-q8.json en en-1-female-run3.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+cpu-b12340-q8.json en en-2-female-run1.wav cer 0.0 | your two o'clock meeting has been moved to four i told the other two participant
+cpu-b12340-q8.json en en-2-female-run2.wav cer 0.0335 | Your 2 o'clock meeting has been moved to 4. I told the other two participants, a
+cpu-b12340-q8.json en en-2-female-run3.wav cer 0.0 | your two o'clock meeting has been moved to four i told the other two participant
+cpu-b12340-q8.json fr fr-0-female-run1.wav cer 0.0 | Oui ?
+cpu-b12340-q8.json fr fr-0-female-run2.wav cer 0.0 | Oui.
+cpu-b12340-q8.json fr fr-0-female-run3.wav cer 0.0 | Oui.
+cpu-b12340-q8.json fr fr-1-female-run1.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre. La plus récente date d
+cpu-b12340-q8.json fr fr-1-female-run2.wav cer 0.0373 | Je vais retrouver trois notes sur le sujet dans votre coffre, la plus récente da
+cpu-b12340-q8.json fr fr-1-female-run3.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre. La plus récente date d
+cpu-b12340-q8.json fr fr-2-female-run1.wav cer 0.052 | Votre réunion de 14 heures a été déplacée à 16 heures. J'ai prévenu les deux aut
+cpu-b12340-q8.json fr fr-2-female-run2.wav cer 0.052 | Votre réunion de 14 heures a été déplacée à 16 heures. J'ai prévenu les deux aut
+cpu-b12340-q8.json fr fr-2-female-run3.wav cer 0.1 | Votre réunion de 14h a été déplacée à 16h. J'ai prévenu les deux autres particip
+cpu-b12340-q8.json es es-0-female-run1.wav cer 0.0 | Sí.
+cpu-b12340-q8.json es es-0-female-run2.wav cer 0.0 | Sí.
+cpu-b12340-q8.json es es-0-female-run3.wav cer 0.0 | Sí.
+cpu-b12340-q8.json es es-1-female-run1.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+cpu-b12340-q8.json es es-1-female-run2.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+cpu-b12340-q8.json es es-1-female-run3.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+cpu-b12340-q8.json es es-2-female-run1.wav cer 0.0 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+cpu-b12340-q8.json es es-2-female-run2.wav cer 0.3889 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+cpu-b12340-q8.json es es-2-female-run3.wav cer 0.0 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+rtx-b12080-q8.json en en-0-female-run1.wav cer 0.0 | Yes.
+rtx-b12080-q8.json en en-0-female-run2.wav cer 0.0 | Yes.
+rtx-b12080-q8.json en en-0-female-run3.wav cer 0.0 | Yes.
+rtx-b12080-q8.json en en-1-female-run1.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+rtx-b12080-q8.json en en-1-female-run2.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+rtx-b12080-q8.json en en-1-female-run3.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+rtx-b12080-q8.json en en-2-female-run1.wav cer 0.0335 | Your 2 o'clock meeting has been moved to 4. I told the other two participants, a
+rtx-b12080-q8.json en en-2-female-run2.wav cer 0.0 | Your two o'clock meeting has been moved to four. I told the other two participan
+rtx-b12080-q8.json en en-2-female-run3.wav cer 0.0335 | Your 2 o'clock meeting has been moved to 4. I told the other two participants, a
+rtx-b12080-q8.json fr fr-0-female-run1.wav cer 0.0 | Oui.
+rtx-b12080-q8.json fr fr-0-female-run2.wav cer 0.0 | Oui.
+rtx-b12080-q8.json fr fr-0-female-run3.wav cer 0.0 | Oui.
+rtx-b12080-q8.json fr fr-1-female-run1.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre. La plus récente date d
+rtx-b12080-q8.json fr fr-1-female-run2.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre. La plus récente date d
+rtx-b12080-q8.json fr fr-1-female-run3.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre, la plus récente date d
+rtx-b12080-q8.json fr fr-2-female-run1.wav cer 0.052 | Votre réunion de 14 heures a été déplacée à 16 heures. J'ai prévenu les deux aut
+rtx-b12080-q8.json fr fr-2-female-run2.wav cer 0.06 | Votre réunion de 14 heures a été déplacée à 16 heures. J'ai prévenu les deux aut
+rtx-b12080-q8.json fr fr-2-female-run3.wav cer 0.1 | Votre réunion de 14h a été déplacée à 16h. J'ai prévenu les deux autres particip
+rtx-b12080-q8.json es es-0-female-run1.wav cer 0.0 | Sí.
+rtx-b12080-q8.json es es-0-female-run2.wav cer 0.0 | Sí.
+rtx-b12080-q8.json es es-0-female-run3.wav cer 0.0 | Sí.
+rtx-b12080-q8.json es es-1-female-run1.wav cer 0.0081 | He encontrado tres notas sobre el tema en tu góveda. La más reciente es del juev
+rtx-b12080-q8.json es es-1-female-run2.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+rtx-b12080-q8.json es es-1-female-run3.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+rtx-b12080-q8.json es es-2-female-run1.wav cer 0.0 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+rtx-b12080-q8.json es es-2-female-run2.wav cer 0.0 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+rtx-b12080-q8.json es es-2-female-run3.wav cer 0.0 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+rtx-b12340-q4.json en en-0-female-run1.wav cer 0.0 | Yes.
+rtx-b12340-q4.json en en-0-female-run2.wav cer 0.0 | Yes.
+rtx-b12340-q4.json en en-0-female-run3.wav cer 0.0 | Yes.
+rtx-b12340-q4.json en en-1-female-run1.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+rtx-b12340-q4.json en en-1-female-run2.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+rtx-b12340-q4.json en en-1-female-run3.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+rtx-b12340-q4.json en en-2-female-run1.wav cer 0.0335 | Your 2 o'clock meeting has been moved to 4. I told the other two participants, a
+rtx-b12340-q4.json en en-2-female-run2.wav cer 0.0335 | Your 2 o'clock meeting has been moved to 4. I told the other two participants, a
+rtx-b12340-q4.json en en-2-female-run3.wav cer 0.0335 | Your 2 o'clock meeting has been moved to 4. I told the other two participants, a
+rtx-b12340-q4.json fr fr-0-female-run1.wav cer 0.0 | Oui.
+rtx-b12340-q4.json fr fr-0-female-run2.wav cer 0.0 | Oui.
+rtx-b12340-q4.json fr fr-0-female-run3.wav cer 0.0 | Oui.
+rtx-b12340-q4.json fr fr-1-female-run1.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre. La plus récente date d
+rtx-b12340-q4.json fr fr-1-female-run2.wav cer 0.0448 | J'ai retrouvé trois notes sur le sujet dans votre coffre. La plus récente date d
+rtx-b12340-q4.json fr fr-1-female-run3.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre. La plus récente date d
+rtx-b12340-q4.json fr fr-2-female-run1.wav cer 0.1 | Votre réunion de 14h a été déplacée à 16h. J'ai prévenu les deux autres particip
+rtx-b12340-q4.json fr fr-2-female-run2.wav cer 0.128 | Votre réunion de 14h a été déplacée à 16h. J'ai prévenu les deux autres particip
+rtx-b12340-q4.json fr fr-2-female-run3.wav cer 0.052 | Votre réunion de 14 heures a été déplacée à 16 heures. J'ai prévenu les deux aut
+rtx-b12340-q4.json es es-0-female-run1.wav cer 0.0 | Sí.
+rtx-b12340-q4.json es es-0-female-run2.wav cer 0.0 | Sí.
+rtx-b12340-q4.json es es-0-female-run3.wav cer 0.0 | Sí.
+rtx-b12340-q4.json es es-1-female-run1.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+rtx-b12340-q4.json es es-1-female-run2.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+rtx-b12340-q4.json es es-1-female-run3.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+rtx-b12340-q4.json es es-2-female-run1.wav cer 0.0 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+rtx-b12340-q4.json es es-2-female-run2.wav cer 0.0 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+rtx-b12340-q4.json es es-2-female-run3.wav cer 0.0513 | Tu reunión de las 12 ha movido a las 4. He avisado a los otros dos participantes
+rtx-b12340-q8-male.json en en-0-male-run1.wav cer 0.0 | Yes.
+rtx-b12340-q8-male.json en en-1-male-run1.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+rtx-b12340-q8-male.json en en-2-male-run1.wav cer 0.0335 | Your 2 o'clock meeting has been moved to 4. I told the other two participants, a
+rtx-b12340-q8-male.json fr fr-0-male-run1.wav cer 0.0 | Oui.
+rtx-b12340-q8-male.json fr fr-1-male-run1.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre. La plus récente date d
+rtx-b12340-q8-male.json fr fr-2-male-run1.wav cer 0.1 | Votre réunion de 14h a été déplacée à 16h. J'ai prévenu les deux autres particip
+rtx-b12340-q8-male.json es es-0-male-run1.wav cer 0.0 | Sí.
+rtx-b12340-q8-male.json es es-1-male-run1.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+rtx-b12340-q8-male.json es es-2-male-run1.wav cer 0.0 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+rtx-b12340-q8.json en en-0-female-run1.wav cer 0.0 | Yes.
+rtx-b12340-q8.json en en-0-female-run2.wav cer 0.0 | Yes.
+rtx-b12340-q8.json en en-0-female-run3.wav cer 0.0 | Yes.
+rtx-b12340-q8.json en en-1-female-run1.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+rtx-b12340-q8.json en en-1-female-run2.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+rtx-b12340-q8.json en en-1-female-run3.wav cer 0.0 | I found three notes on the subject in your vault. The most recent one is from la
+rtx-b12340-q8.json en en-2-female-run1.wav cer 0.0335 | Your 2 o'clock meeting has been moved to 4. I told the other two participants, a
+rtx-b12340-q8.json en en-2-female-run2.wav cer 0.0 | Your two o'clock meeting has been moved to four. I told the other two participan
+rtx-b12340-q8.json en en-2-female-run3.wav cer 0.0 | Your two o'clock meeting has been moved to four. I told the other two participan
+rtx-b12340-q8.json fr fr-0-female-run1.wav cer 0.0 | Oui.
+rtx-b12340-q8.json fr fr-0-female-run2.wav cer 0.0 | Oui.
+rtx-b12340-q8.json fr fr-0-female-run3.wav cer 1.3333 | Oui, oui.
+rtx-b12340-q8.json fr fr-1-female-run1.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre, la plus récente date d
+rtx-b12340-q8.json fr fr-1-female-run2.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre, la plus récente date d
+rtx-b12340-q8.json fr fr-1-female-run3.wav cer 0.0 | J'ai retrouvé trois notes sur le sujet dans votre coffre. La plus récente date d
+rtx-b12340-q8.json fr fr-2-female-run1.wav cer 0.052 | Votre réunion de 14 heures a été déplacée à 16 heures. J'ai prévenu les deux aut
+rtx-b12340-q8.json fr fr-2-female-run2.wav cer 0.052 | Votre réunion de 14 heures a été déplacée à 16 heures. J'ai prévenu les deux aut
+rtx-b12340-q8.json fr fr-2-female-run3.wav cer 0.1 | Votre réunion de 14h a été déplacée à 16h. J'ai prévenu les deux autres particip
+rtx-b12340-q8.json es es-0-female-run1.wav cer 0.0 | ¿Sí?
+rtx-b12340-q8.json es es-0-female-run2.wav cer 0.0 | ¿Sí?
+rtx-b12340-q8.json es es-0-female-run3.wav cer 1.5 | Seed.
+rtx-b12340-q8.json es es-1-female-run1.wav cer 0.0163 | Y he encontrado tres notas sobre el tema en tu bóveda. La más reciente es del ju
+rtx-b12340-q8.json es es-1-female-run2.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+rtx-b12340-q8.json es es-1-female-run3.wav cer 0.0 | He encontrado tres notas sobre el tema en tu bóveda. La más reciente es del juev
+rtx-b12340-q8.json es es-2-female-run1.wav cer 0.0 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+rtx-b12340-q8.json es es-2-female-run2.wav cer 0.0085 | Tu reunión de las dos le ha movido a las cuatro. He avisado a los otros dos part
+rtx-b12340-q8.json es es-2-female-run3.wav cer 0.0 | Tu reunión de las dos se ha movido a las cuatro. He avisado a los otros dos part
+LFM3-Audio-2B speaks: 18/18 sentences intelligible on arc-b12340-q8, RTF 1.288 (llama-tts, Q4_K_M)
+
+benchq: ended 2026-11-13T05:50:27.217Z code=0 signal=null

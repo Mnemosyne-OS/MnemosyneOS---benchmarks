@@ -1,0 +1,113 @@
+benchq: job 20261118-144744-0767 "layer-split blocks LFM2.5-8B-A1B"
+benchq: cwd <app>
+benchq: $ python -I <bench-queue>/scripts/layer-split.py --bench <liquidcodec>/bin/vk12340/llama-bench.exe --model <models>/LiquidAI__LFM2.5-8B-A1B-GGUF/49c148317070/LFM2.5-8B-A1B-Q4_K_M.gguf --name "LFM2.5-8B-A1B Q4_K_M, blocks" --layers 24 --only rtx,arc,block-1-1,block-3-1,block-1-2,block-cpu
+benchq: started 2026-11-18T18:50:14.041Z
+
+
+### rtx: everything on the RTX
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-8B-A1B-GGUF/49c148317070/LFM2.5-8B-A1B-Q4_K_M.gguf -p 512 -n 128 -r 3 -o json -dev Vulkan1 -ngl 99
+  pp512 3000.1 ± 13.4 tok/s · tg128 110.9 ± 0.7 tok/s
+
+### arc: everything on the Arc iGPU
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-8B-A1B-GGUF/49c148317070/LFM2.5-8B-A1B-Q4_K_M.gguf -p 512 -n 128 -r 3 -o json -dev Vulkan0 -ngl 99
+  pp512 147.0 ± 5.2 tok/s · tg128 33.8 ± 0.7 tok/s
+
+### block-1-1: first half of the layers on the RTX, second half on the Arc
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-8B-A1B-GGUF/49c148317070/LFM2.5-8B-A1B-Q4_K_M.gguf -p 512 -n 128 -r 3 -o json -dev Vulkan1/Vulkan0 -ts 1/1 -ngl 99
+  pp512 283.4 ± 19.9 tok/s · tg128 34.0 ± 0.7 tok/s
+
+### block-3-1: three quarters on the RTX, last quarter on the Arc
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-8B-A1B-GGUF/49c148317070/LFM2.5-8B-A1B-Q4_K_M.gguf -p 512 -n 128 -r 3 -o json -dev Vulkan1/Vulkan0 -ts 3/1 -ngl 99
+  pp512 633.6 ± 6.5 tok/s · tg128 54.6 ± 4.4 tok/s
+
+### block-1-2: one third on the RTX, two thirds on the Arc
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-8B-A1B-GGUF/49c148317070/LFM2.5-8B-A1B-Q4_K_M.gguf -p 512 -n 128 -r 3 -o json -dev Vulkan1/Vulkan0 -ts 1/2 -ngl 99
+  pp512 201.6 ± 5.9 tok/s · tg128 28.4 ± 0.2 tok/s
+
+### block-cpu: first half on the RTX, second half on the CPU
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-8B-A1B-GGUF/49c148317070/LFM2.5-8B-A1B-Q4_K_M.gguf -p 512 -n 128 -r 3 -o json -dev Vulkan1 -ngl 12
+  pp512 738.6 ± 10.6 tok/s · tg128 35.1 ± 2.1 tok/s
+
+{
+  "model": "LFM2.5-8B-A1B Q4_K_M, blocks",
+  "pp": 512,
+  "tg": 128,
+  "repeat": 3,
+  "smoke": false,
+  "rows": [
+    {
+      "key": "rtx",
+      "what": "everything on the RTX",
+      "ok": true,
+      "pp": 3000.1,
+      "ppStd": 13.4,
+      "tg": 110.9,
+      "tgStd": 0.7,
+      "wallS": 13.1,
+      "backends": "Vulkan",
+      "devices": "Vulkan1"
+    },
+    {
+      "key": "arc",
+      "what": "everything on the Arc iGPU",
+      "ok": true,
+      "pp": 147.0,
+      "ppStd": 5.2,
+      "tg": 33.8,
+      "tgStd": 0.7,
+      "wallS": 33.8,
+      "backends": "Vulkan",
+      "devices": "Vulkan0"
+    },
+    {
+      "key": "block-1-1",
+      "what": "first half of the layers on the RTX, second half on the Arc",
+      "ok": true,
+      "pp": 283.4,
+      "ppStd": 19.9,
+      "tg": 34.0,
+      "tgStd": 0.7,
+      "wallS": 25.1,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "block-3-1",
+      "what": "three quarters on the RTX, last quarter on the Arc",
+      "ok": true,
+      "pp": 633.6,
+      "ppStd": 6.5,
+      "tg": 54.6,
+      "tgStd": 4.4,
+      "wallS": 16.7,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "block-1-2",
+      "what": "one third on the RTX, two thirds on the Arc",
+      "ok": true,
+      "pp": 201.6,
+      "ppStd": 5.9,
+      "tg": 28.4,
+      "tgStd": 0.2,
+      "wallS": 29.9,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "block-cpu",
+      "what": "first half on the RTX, second half on the CPU",
+      "ok": true,
+      "pp": 738.6,
+      "ppStd": 10.6,
+      "tg": 35.1,
+      "tgStd": 2.1,
+      "wallS": 19.6,
+      "backends": "Vulkan",
+      "devices": "Vulkan1"
+    }
+  ]
+}
+
+benchq: ended 2026-11-18T18:52:32.476Z code=0 signal=null

@@ -4,6 +4,9 @@
 // The NPU runs of November 23-24 (series ov-npu-*) are the exception: each one tries
 // a different OpenVINO build or setting, so every successful run is its own row.
 // Their build, model and NPU settings are read from the job's command line.
+// Added December 2026 from runs already on disk: layer-kind and block splits across
+// chips (November 18), prefill on the NPU with decoding on the CPU (November 24),
+// LFM3-Audio speech and LiquidCodec alone (November 13).
 // Exit 0 when every published figure matches the logs, 1 otherwise.
 'use strict';
 const fs = require('node:fs');
@@ -28,12 +31,42 @@ function npuRun(command) {
   return { build: BUILDS[venv] || venv, model, config: cfg ? cfg.replace(/\\"/g, '"') : '{}' };
 }
 
-const out = { speed: new Map(), prompt4k: new Map(), ov: new Map(), router: new Map(), longdoc: new Map(), npuSpeed: new Map(), npuParity: new Map() };
+const out = { speed: new Map(), prompt4k: new Map(), ov: new Map(), router: new Map(), longdoc: new Map(), npuSpeed: new Map(), npuParity: new Map(), layerSplit: new Map(), phaseSplit: new Map(), lfm3Audio: new Map(), codec: new Map() };
 const status = {};
 for (const id of fs.readdirSync(jobsDir).sort()) {
   const job = read(path.join(jobsDir, id, 'job.json'));
   const key0 = `${job.series} ${job.status}`;
   status[key0] = (status[key0] || 0) + 1;
+  // LFM3-Audio speech and LiquidCodec (November 13): the raw rows are the per-run files
+  // under artifacts/runs/, one per device and build, plus codec.json.
+  const runsDir = path.join(jobsDir, id, 'artifacts', 'runs');
+  if (job.status === 'done' && job.series === 'lfm3-audio-tts' && fs.existsSync(runsDir)) {
+    const median = (xs) => { const a = [...xs].sort((x, y) => x - y); const n = a.length; return n ? (n % 2 ? a[(n - 1) / 2] : (a[n / 2 - 1] + a[n / 2]) / 2) : null; };
+    const round = (x, d) => (x == null ? null : Math.round(x * 10 ** d) / 10 ** d);
+    for (const f of fs.readdirSync(runsDir).sort()) {
+      const r = read(path.join(runsDir, f));
+      if (f === 'codec.json') {
+        const rt = r.items.filter((i) => i.cer != null);
+        out.codec.set(id, {
+          paramsM: r.params_m, torch: r.torch,
+          speed: r.speed.map((x) => ({ device: x.device, threads: x.threads, clipS: x.clip_s, encRtf: x.enc_rtf, encMin: x.enc_rtf_min, encMax: x.enc_rtf_max, decRtf: x.dec_rtf, decMin: x.dec_rtf_min, decMax: x.dec_rtf_max })),
+          roundTrip: rt.length, roundTripExact: rt.filter((i) => i.cer === 0).length, job: id,
+        });
+        continue;
+      }
+      // Sentence 0 is one word: its time is the process's fixed cost, not speech speed.
+      const ok = r.items.filter((x) => x.rtf);
+      const sentences = ok.filter((x) => x.i > 0).map((x) => x.rtf);
+      const scored = r.items.filter((x) => x.cer != null && x.i > 0);
+      out.lfm3Audio.set(`${id}|${r.tag}`, {
+        tag: r.tag, device: r.device, mmproj: r.mmproj, runs: r.items.length, ok: ok.length,
+        rtf: round(median(sentences), 3), rtfMin: Math.min(...sentences), rtfMax: Math.max(...sentences),
+        fixedCostS: round(median(ok.filter((x) => x.i === 0).map((x) => x.wall_s)), 2),
+        intelligible: scored.filter((x) => x.cer <= 0.10).length, scored: scored.length, job: id,
+      });
+    }
+    continue;
+  }
   const mp = path.join(jobsDir, id, 'metrics.json');
   if (job.status !== 'done' || !fs.existsSync(mp)) continue;
   const m = read(mp);
@@ -53,6 +86,20 @@ for (const id of fs.readdirSync(jobsDir).sort()) {
     out.ov.set(`${t.model}|${t.chip}`, { model: t.model, chip: t.chip, device: m.deviceName, gen: m.genTokPerSec, cores: m.procCores, rssMB: m.rssMB, job: id });
   } else if (s === 'ov-router') {
     out.router.set(`${t.model}|${t.chip}`, { model: t.model, chip: t.chip, score: m.score, of: m.of, medianMs: m.medianMs, cores: m.procCores, perLang: m.perLang, job: id });
+  } else if (/scripts\/layer-split\.py/.test(job.command)) {
+    if (m.smoke) continue;
+    out.layerSplit.set(id, {
+      model: m.model, pp: m.pp, tg: m.tg, repeat: m.repeat,
+      rows: m.rows.map((r) => ({ key: r.key, what: r.what, ok: r.ok, pp: r.pp, ppStd: r.ppStd, tg: r.tg, tgStd: r.tgStd, devices: r.devices })),
+      job: id,
+    });
+  } else if (s === 'ov-npu-phase-split') {
+    if (!(m.rows || []).length) continue;
+    out.phaseSplit.set(id, {
+      ...npuRun(job.command), identical: m.identical, of: m.rows.length,
+      rows: m.rows.map((r) => [r.promptTokens, r.npuTokPerSec, r.cpuTokPerSec, r.npuFirstTokenMs, r.verdict]),
+      npuLoadS: m.npuLoadS, job: id,
+    });
   } else if (/^ov-npu-/.test(s) && /scripts\/ov-speed\.py/.test(job.command)) {
     if (!((m.genTokPerSec || 0) > 0)) continue;
     out.npuSpeed.set(id, { ...npuRun(job.command), engine: m.engine, gen: m.genTokPerSec, genMin: m.genTokPerSecMin, genMax: m.genTokPerSecMax, firstTokenMs: m.firstTokenMs, loadMs: m.loadMs, cores: m.procCores, rssMB: m.rssMB, job: id });

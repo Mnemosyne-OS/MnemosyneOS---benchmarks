@@ -1,0 +1,105 @@
+{
+  "model": "LFM2.5-1.2B Q4_K_M",
+  "pp": 64,
+  "tg": 16,
+  "repeat": 1,
+  "smoke": true,
+  "rows": [
+    {
+      "key": "rtx",
+      "what": "everything on the RTX",
+      "ok": true,
+      "pp": 3458.3,
+      "ppStd": 0.0,
+      "tg": 118.9,
+      "tgStd": 0.0,
+      "wallS": 6.7,
+      "backends": "Vulkan",
+      "devices": "Vulkan1"
+    },
+    {
+      "key": "arc",
+      "what": "everything on the Arc iGPU",
+      "ok": true,
+      "pp": 696.7,
+      "ppStd": 0.0,
+      "tg": 44.6,
+      "tgStd": 0.0,
+      "wallS": 4.1,
+      "backends": "Vulkan",
+      "devices": "Vulkan0"
+    },
+    {
+      "key": "cpu",
+      "what": "everything on the CPU",
+      "ok": true,
+      "pp": 383.1,
+      "ppStd": 0.0,
+      "tg": 20.1,
+      "tgStd": 0.0,
+      "wallS": 3.6,
+      "backends": "Vulkan",
+      "devices": "auto"
+    },
+    {
+      "key": "conv-arc",
+      "what": "convolution on the Arc, the rest on the RTX",
+      "ok": true,
+      "pp": 1044.2,
+      "ppStd": 0.0,
+      "tg": 29.1,
+      "tgStd": 0.0,
+      "wallS": 3.4,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "attn-arc",
+      "what": "attention on the Arc, the rest on the RTX",
+      "ok": true,
+      "pp": 1300.6,
+      "ppStd": 0.0,
+      "tg": 35.3,
+      "tgStd": 0.0,
+      "wallS": 3.0,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "ffn-arc",
+      "what": "feed-forward on the Arc, the rest on the RTX",
+      "ok": true,
+      "pp": 532.4,
+      "ppStd": 0.0,
+      "tg": 30.2,
+      "tgStd": 0.0,
+      "wallS": 2.7,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "conv-cpu",
+      "what": "convolution on the CPU, the rest on the RTX",
+      "ok": true,
+      "pp": 1666.7,
+      "ppStd": 0.0,
+      "tg": 63.2,
+      "tgStd": 0.0,
+      "wallS": 2.0,
+      "backends": "Vulkan",
+      "devices": "Vulkan1"
+    },
+    {
+      "key": "attn-cpu",
+      "what": "attention on the CPU, the rest on the RTX",
+      "ok": true,
+      "pp": 2064.4,
+      "ppStd": 0.0,
+      "tg": 61.8,
+      "tgStd": 0.0,
+      "wallS": 1.9,
+      "backends": "Vulkan",
+      "devices": "Vulkan1"
+    }
+  ]
+}

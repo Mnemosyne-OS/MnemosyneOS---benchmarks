@@ -1,0 +1,32 @@
+{
+  "id": "20261124-195304-4aec",
+  "name": "LFM3 int8: prefill NPU, decode CPU [v2]",
+  "command": "<venvs>/openvino-5.1rc1-liquid/Scripts/python.exe -I scripts/ov-npu-parity.py --model <models>/ov/LFM3-1.7B-int8-ov --doc <fixtures>/longdoc-165.txt --config \"{\\\"NPUW_LLM_OPTIMIZE_V_TENSORS\\\":\\\"NO\\\",\\\"NPUW_LLM_VOCAB_ASYM_SHARED\\\":\\\"NO\\\",\\\"++NPUW_LLM_GENERATE_CONFIG\\\":{\\\"NPUW_DEVICES\\\":\\\"CPU\\\",\\\"NPUW_FOLD\\\":\\\"NO\\\"}}\"",
+  "shell": "auto",
+  "cwd": "<bench-queue>",
+  "needs": [
+    "npu",
+    "cpu"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "claude b0dc2ae4 @ bench-queue",
+  "session": "b0dc2ae4-f919-45ef-89a8-bbd591892e47",
+  "note": "Yuri (Liquid): prefill on GPU/NPU, decode on CPU; NPUW generate model sent to CPU via NPUW_DEVICES",
+  "series": "ov-npu-phase-split",
+  "tags": {
+    "variant": "gen-cpu-v2"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-24T23:53:04.674Z",
+  "startedAt": "2026-11-24T23:58:18.192Z",
+  "endedAt": "2026-11-25T00:03:12.029Z",
+  "exitCode": 0,
+  "runnerPid": 57024,
+  "error": null,
+  "notified": true,
+  "retryOf": null
+}

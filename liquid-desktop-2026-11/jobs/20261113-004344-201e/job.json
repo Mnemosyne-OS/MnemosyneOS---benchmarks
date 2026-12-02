@@ -1,0 +1,45 @@
+{
+  "id": "20261113-004344-201e",
+  "name": "LFM3-Audio-2B llama-tts (RTX/Arc/CPU, 2 builds, 2 mmproj) + LiquidCodec alone",
+  "command": "sh run-night.sh",
+  "shell": "bash",
+  "cwd": "<liquidcodec>",
+  "needs": [
+    "cpu",
+    "nvidia",
+    "arc"
+  ],
+  "priority": 0,
+  "timeoutMs": 10800000,
+  "collect": [
+    "REPORT.md",
+    "metrics.json",
+    "runs/*.json"
+  ],
+  "envNames": [],
+  "submittedBy": "claude 33c69c69 @ liquidcodec",
+  "note": "LiquidCodec out 12/11; smoke 13/11: llama-tts speech intelligible EN+FR on CPU (CER 0 on 4/4), unlike /v1/realtime on 05/11. Speed, VRAM, 3 langs, codec RTF vs Liquid's M4 Max claim",
+  "series": "lfm3-audio-tts",
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-13T04:43:44.328Z",
+  "startedAt": "2026-11-13T05:07:21.517Z",
+  "endedAt": "2026-11-13T05:50:27.217Z",
+  "exitCode": 0,
+  "runnerPid": 40884,
+  "error": null,
+  "notified": true,
+  "retryOf": null,
+  "artifacts": [
+    "REPORT.md",
+    "metrics.json",
+    "runs\\arc-b12340-q8.json",
+    "runs\\codec.json",
+    "runs\\cpu-b12340-q8.json",
+    "runs\\rtx-b12080-q8.json",
+    "runs\\rtx-b12340-q4.json",
+    "runs\\rtx-b12340-q8-male.json",
+    "runs\\rtx-b12340-q8.json"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "20261118-144744-6699",
+  "name": "layer-split blocks LFM3-1.7B",
+  "command": "python -I <bench-queue>/scripts/layer-split.py --bench <liquidcodec>/bin/vk12340/llama-bench.exe --model <models>/LiquidAI__LFM3-1.7B-GGUF/cd0c74c575b5/LFM3-1.7B-Q4_K_M.gguf --name \"LFM3-1.7B Q4_K_M, blocks\" --layers 24 --only rtx,arc,block-1-1,block-3-1,block-1-2,block-cpu",
+  "shell": "auto",
+  "cwd": "<app>",
+  "needs": [
+    "cpu",
+    "nvidia",
+    "arc"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "claude 670c6752 @ _MNEMOSYNE OS",
+  "session": "670c6752-6d69-4816-ba82-a86a3b68ff89",
+  "note": "contiguous layer blocks: one handoff per token",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-18T18:47:44.276Z",
+  "startedAt": "2026-11-18T18:48:55.711Z",
+  "endedAt": "2026-11-18T18:50:13.463Z",
+  "exitCode": 0,
+  "runnerPid": 53092,
+  "error": null,
+  "notified": true,
+  "retryOf": null
+}

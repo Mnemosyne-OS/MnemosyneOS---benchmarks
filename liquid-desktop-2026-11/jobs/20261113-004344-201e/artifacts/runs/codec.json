@@ -1,0 +1,153 @@
+{
+ "tag": "codec",
+ "params_m": 73.6,
+ "torch": "2.6.0+cpu",
+ "speed": [
+  {
+   "device": "cpu",
+   "threads": 1,
+   "clip_s": 44.85,
+   "codes_shape": [
+    1,
+    12,
+    561
+   ],
+   "enc_rtf": 0.01491,
+   "enc_rtf_min": 0.0134,
+   "enc_rtf_max": 0.02497,
+   "dec_rtf": 0.13111,
+   "dec_rtf_min": 0.1246,
+   "dec_rtf_max": 0.14663
+  },
+  {
+   "device": "cpu",
+   "threads": 1,
+   "clip_s": 44.85,
+   "codes_shape": [
+    1,
+    12,
+    561
+   ],
+   "enc_rtf": 0.0168,
+   "enc_rtf_min": 0.01283,
+   "enc_rtf_max": 0.02764,
+   "dec_rtf": 0.13173,
+   "dec_rtf_min": 0.12145,
+   "dec_rtf_max": 0.15452
+  }
+ ],
+ "items": [
+  {
+   "lang": "en",
+   "text": "Hello, how are you today?",
+   "orig_wav": "<liquidcodec>\\out\\codec\\01-hello-orig24k.wav",
+   "wav": "<liquidcodec>\\out\\codec\\01-hello-recon.wav",
+   "codes_shape": [
+    1,
+    12,
+    33
+   ],
+   "log_mel_l1": 0.4208,
+   "heard": "Hello, how are you today?",
+   "cer": 0.0
+  },
+  {
+   "lang": "en",
+   "text": "What should I wear if it is cold and raining outside?",
+   "orig_wav": "<liquidcodec>\\out\\codec\\02-weather-orig24k.wav",
+   "wav": "<liquidcodec>\\out\\codec\\02-weather-recon.wav",
+   "codes_shape": [
+    1,
+    12,
+    43
+   ],
+   "log_mel_l1": 0.6052,
+   "heard": "What should I wear if it is cold and raining outside?",
+   "cer": 0.0
+  },
+  {
+   "lang": "en",
+   "text": "Can you tell me a quick tip to remember my keys?",
+   "orig_wav": "<liquidcodec>\\out\\codec\\03-timer-orig24k.wav",
+   "wav": "<liquidcodec>\\out\\codec\\03-timer-recon.wav",
+   "codes_shape": [
+    1,
+    12,
+    43
+   ],
+   "log_mel_l1": 0.65,
+   "heard": "Can you tell me a quick tip to remember my keys?",
+   "cer": 0.0
+  },
+  {
+   "lang": "en",
+   "text": "What is the capital of Spain?",
+   "orig_wav": "<liquidcodec>\\out\\codec\\04-capital-orig24k.wav",
+   "wav": "<liquidcodec>\\out\\codec\\04-capital-recon.wav",
+   "codes_shape": [
+    1,
+    12,
+    30
+   ],
+   "log_mel_l1": 0.5296,
+   "heard": "What is the capital of Spain?",
+   "cer": 0.0
+  },
+  {
+   "lang": "en",
+   "text": "How much is twelve plus thirty?",
+   "orig_wav": "<liquidcodec>\\out\\codec\\05-math-orig24k.wav",
+   "wav": "<liquidcodec>\\out\\codec\\05-math-recon.wav",
+   "codes_shape": [
+    1,
+    12,
+    32
+   ],
+   "log_mel_l1": 0.5525,
+   "heard": "How much is 12 plus 30?",
+   "cer": 0.4
+  },
+  {
+   "lang": "en",
+   "text": "Tell me a short joke, please.",
+   "orig_wav": "<liquidcodec>\\out\\codec\\06-joke-orig24k.wav",
+   "wav": "<liquidcodec>\\out\\codec\\06-joke-recon.wav",
+   "codes_shape": [
+    1,
+    12,
+    37
+   ],
+   "log_mel_l1": 0.496,
+   "heard": "Tell me a short joke, please.",
+   "cer": 0.0
+  },
+  {
+   "lang": "en",
+   "text": "Explain in one sentence what a computer memory is.",
+   "orig_wav": "<liquidcodec>\\out\\codec\\07-explain-orig24k.wav",
+   "wav": "<liquidcodec>\\out\\codec\\07-explain-recon.wav",
+   "codes_shape": [
+    1,
+    12,
+    46
+   ],
+   "log_mel_l1": 0.6727,
+   "heard": "Explain in one sentence what a computer memory is",
+   "cer": 0.0
+  },
+  {
+   "lang": "en",
+   "text": "Thank you, that is all for now. Goodbye.",
+   "orig_wav": "<liquidcodec>\\out\\codec\\08-goodbye-orig24k.wav",
+   "wav": "<liquidcodec>\\out\\codec\\08-goodbye-recon.wav",
+   "codes_shape": [
+    1,
+    12,
+    51
+   ],
+   "log_mel_l1": 0.3946,
+   "heard": "Thank you, that is all for now. Goodbye.",
+   "cer": 0.0
+  }
+ ]
+}

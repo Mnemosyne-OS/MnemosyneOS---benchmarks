@@ -111,3 +111,58 @@ Not published: the five long prompts are cut from the same internal document
 as the long-document test. Their NPU and CPU answers quote it, so they are
 removed from the logs. The answers to the short question stay. The NPU
 plugin build is not in this repo: it comes from the CI of Liquid AI's fork.
+
+## Added December 1, 2026: splitting one model across chips, and speech
+
+These runs were made on November 13, 18 and 24 on the same machine and were
+not on this page yet. Nothing was rerun for this update.
+
+**Splitting by layer kind** (November 18, `scripts/layer-split.py`, llama-bench
+b12340 on Vulkan, pp512 / tg128, mean of 3). LFM2 and LFM3 mix short
+convolutions and attention. We gave one kind of layer to another chip with
+`--override-tensor` and kept the rest on the RTX. Writing speed always drops:
+-70 to -77 % for LFM2.5-1.2B and -65 to -83 % for LFM3-1.7B, against the same
+model with every layer on the RTX in the same run. The handoff between chips
+is paid on every token. In this first run the app kept part of the RTX busy,
+so its numbers compare within a model only. In the same run LFM2.5-8B-A1B did
+not fit the RTX (6.4 tok/s), and the whole model on the Arc iGPU wrote 29.0.
+
+**Contiguous blocks** (November 18, same script, RTX free). One handoff per
+token instead of one per alternating layer loses less, and still loses:
+three quarters on the RTX and one quarter on the Arc is -15 % for LFM2.5-1.2B,
+-49 % for LFM3-1.7B and -51 % for LFM2.5-8B-A1B. On a free RTX, LFM2.5-8B-A1B
+writes 110.9 tok/s with every layer on the card.
+
+**Prefill on the NPU, decoding on the CPU** (November 24, series
+`ov-npu-phase-split`, the setup of the NPU section above with
+`"++NPUW_LLM_GENERATE_CONFIG": {"NPUW_DEVICES": "CPU"}`). LFM3-1.7B int8
+writes 1.7 to 8.9 tok/s, against 22.2 with everything on the NPU and 13 to 24
+on the CPU alone. On this NPU the split by phase does not pay either.
+
+**LFM3-Audio-2B speech** (November 13, series `lfm3-audio-tts`,
+`scripts/liquidcodec/`). `llama-tts` with LFM3-Audio-2B Q4_K_M speaks 3
+sentences in English, French and Spanish, 3 runs each. Real-time factor on the
+two longer sentences: 0.74 to 0.86 on the RTX, 1.29 on the Arc, 1.61 on the
+CPU. Whisper large-v3-turbo reads back 17 or 18 of 18 sentences per row (6 of 6
+for the one male-voice row) with a character error rate of 10 % or less. About 4 s per call are the process
+loading the model.
+
+**LiquidCodec alone** (same job). FP32, PyTorch 2.6, one thread of the Core
+Ultra 7 155H, one 44.85 s clip, two passes: encoding 60 to 67 times real
+time, decoding 7.6 times. The LiquidCodec model card gives 361 and 87 times
+on one thread of an Apple M4 Max.
+
+**A correction.** Our lab notes of November 6 said the speech we got back
+from LFM3-Audio was not intelligible. That came from the `/v1/realtime`
+endpoint we used, not from the model.
+
+`verify.js` recomputes these rows (`layerSplit`, `phaseSplit`, `lfm3Audio`,
+`codec`) from `jobs/`. The speech rows come from the per-run files in
+`jobs/20261113-004344-201e/artifacts/runs/`. The layer-split smoke run
+(`20261118-142657-c211`) is kept in `jobs/` and not published as a row.
+
+Not published: the audio files, and a private French voice sample that is part
+of the codec's speed clip and of its round-trip test. Its round-trip row is
+removed and the round-trip median is computed on the 8 English lines. The
+phase-split answers to the five long prompts are removed for the same reason
+as above.

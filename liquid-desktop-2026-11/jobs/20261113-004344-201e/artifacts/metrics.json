@@ -1,0 +1,17 @@
+{
+ "arc-b12340-q8.rtf": 1.288,
+ "arc-b12340-q8.intelligible": "18/18",
+ "cpu-b12340-q8.rtf": 1.61,
+ "cpu-b12340-q8.intelligible": "17/18",
+ "rtx-b12080-q8.rtf": 0.74,
+ "rtx-b12080-q8.intelligible": "18/18",
+ "rtx-b12340-q4.rtf": 0.75,
+ "rtx-b12340-q4.intelligible": "17/18",
+ "rtx-b12340-q8-male.rtf": 0.722,
+ "rtx-b12340-q8-male.intelligible": "6/6",
+ "rtx-b12340-q8.rtf": 0.86,
+ "rtx-b12340-q8.intelligible": "18/18",
+ "codec.cpu.t1.enc_rtf": 0.0168,
+ "codec.cpu.t1.dec_rtf": 0.13173,
+ "codec.roundtrip_cer_median": 0.0
+}

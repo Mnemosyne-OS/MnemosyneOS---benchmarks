@@ -1,0 +1,93 @@
+{
+  "model": "LFM2.5-8B-A1B Q4_K_M",
+  "pp": 512,
+  "tg": 128,
+  "repeat": 3,
+  "smoke": false,
+  "rows": [
+    {
+      "key": "rtx",
+      "what": "everything on the RTX",
+      "ok": true,
+      "pp": 373.6,
+      "ppStd": 9.9,
+      "tg": 6.4,
+      "tgStd": 0.1,
+      "wallS": 98.1,
+      "backends": "Vulkan",
+      "devices": "Vulkan1"
+    },
+    {
+      "key": "arc",
+      "what": "everything on the Arc iGPU",
+      "ok": true,
+      "pp": 130.9,
+      "ppStd": 3.7,
+      "tg": 29.0,
+      "tgStd": 0.6,
+      "wallS": 39.1,
+      "backends": "Vulkan",
+      "devices": "Vulkan0"
+    },
+    {
+      "key": "cpu",
+      "what": "everything on the CPU",
+      "ok": true,
+      "pp": 312.9,
+      "ppStd": 2.2,
+      "tg": 13.8,
+      "tgStd": 3.1,
+      "wallS": 45.0,
+      "backends": "Vulkan",
+      "devices": "auto"
+    },
+    {
+      "key": "conv-arc",
+      "what": "convolution on the Arc, the rest on the RTX",
+      "ok": true,
+      "pp": 352.4,
+      "ppStd": 7.5,
+      "tg": 5.1,
+      "tgStd": 0.4,
+      "wallS": 91.4,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "attn-arc",
+      "what": "attention on the Arc, the rest on the RTX",
+      "ok": true,
+      "pp": 347.7,
+      "ppStd": 9.1,
+      "tg": 7.7,
+      "tgStd": 1.6,
+      "wallS": 66.0,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "exps-arc",
+      "what": "experts on the Arc, the rest on the RTX",
+      "ok": true,
+      "pp": 126.1,
+      "ppStd": 3.0,
+      "tg": 17.5,
+      "tgStd": 1.9,
+      "wallS": 50.0,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "exps-cpu",
+      "what": "experts on the CPU, the rest on the RTX",
+      "ok": true,
+      "pp": 304.5,
+      "ppStd": 46.5,
+      "tg": 10.8,
+      "tgStd": 2.1,
+      "wallS": 53.1,
+      "backends": "Vulkan",
+      "devices": "Vulkan1"
+    }
+  ]
+}

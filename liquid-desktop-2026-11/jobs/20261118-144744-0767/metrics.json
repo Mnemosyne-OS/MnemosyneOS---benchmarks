@@ -1,0 +1,81 @@
+{
+  "model": "LFM2.5-8B-A1B Q4_K_M, blocks",
+  "pp": 512,
+  "tg": 128,
+  "repeat": 3,
+  "smoke": false,
+  "rows": [
+    {
+      "key": "rtx",
+      "what": "everything on the RTX",
+      "ok": true,
+      "pp": 3000.1,
+      "ppStd": 13.4,
+      "tg": 110.9,
+      "tgStd": 0.7,
+      "wallS": 13.1,
+      "backends": "Vulkan",
+      "devices": "Vulkan1"
+    },
+    {
+      "key": "arc",
+      "what": "everything on the Arc iGPU",
+      "ok": true,
+      "pp": 147.0,
+      "ppStd": 5.2,
+      "tg": 33.8,
+      "tgStd": 0.7,
+      "wallS": 33.8,
+      "backends": "Vulkan",
+      "devices": "Vulkan0"
+    },
+    {
+      "key": "block-1-1",
+      "what": "first half of the layers on the RTX, second half on the Arc",
+      "ok": true,
+      "pp": 283.4,
+      "ppStd": 19.9,
+      "tg": 34.0,
+      "tgStd": 0.7,
+      "wallS": 25.1,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "block-3-1",
+      "what": "three quarters on the RTX, last quarter on the Arc",
+      "ok": true,
+      "pp": 633.6,
+      "ppStd": 6.5,
+      "tg": 54.6,
+      "tgStd": 4.4,
+      "wallS": 16.7,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "block-1-2",
+      "what": "one third on the RTX, two thirds on the Arc",
+      "ok": true,
+      "pp": 201.6,
+      "ppStd": 5.9,
+      "tg": 28.4,
+      "tgStd": 0.2,
+      "wallS": 29.9,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "block-cpu",
+      "what": "first half on the RTX, second half on the CPU",
+      "ok": true,
+      "pp": 738.6,
+      "ppStd": 10.6,
+      "tg": 35.1,
+      "tgStd": 2.1,
+      "wallS": 19.6,
+      "backends": "Vulkan",
+      "devices": "Vulkan1"
+    }
+  ]
+}

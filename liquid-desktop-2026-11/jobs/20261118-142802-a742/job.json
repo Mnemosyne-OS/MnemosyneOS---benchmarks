@@ -1,0 +1,32 @@
+{
+  "id": "20261118-142802-a742",
+  "name": "layer-split LFM2.5-8B-A1B",
+  "command": "python -I <bench-queue>/scripts/layer-split.py --bench <liquidcodec>/bin/vk12340/llama-bench.exe --model <models>/LiquidAI__LFM2.5-8B-A1B-GGUF/49c148317070/LFM2.5-8B-A1B-Q4_K_M.gguf --name \"LFM2.5-8B-A1B Q4_K_M\" --only rtx,arc,cpu,exps-arc,exps-cpu,attn-arc,conv-arc",
+  "shell": "auto",
+  "cwd": "<app>",
+  "needs": [
+    "cpu",
+    "nvidia",
+    "arc",
+    "ram"
+  ],
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "claude 670c6752 @ _MNEMOSYNE OS",
+  "session": "670c6752-6d69-4816-ba82-a86a3b68ff89",
+  "note": "MoE: experts on the Arc (shared 18 GB) against experts on the CPU, when the model does not fit the 6 GB RTX",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-11-18T18:28:02.765Z",
+  "startedAt": "2026-11-18T18:33:44.148Z",
+  "endedAt": "2026-11-18T18:41:07.296Z",
+  "exitCode": 0,
+  "runnerPid": 47172,
+  "error": null,
+  "notified": true,
+  "retryOf": null
+}

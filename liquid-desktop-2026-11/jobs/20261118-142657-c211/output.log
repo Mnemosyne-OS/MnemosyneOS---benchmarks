@@ -1,0 +1,145 @@
+benchq: job 20261118-142657-c211 "layer-split smoke LFM2.5-1.2B"
+benchq: cwd <app>
+benchq: $ python -I <bench-queue>/scripts/layer-split.py --bench <liquidcodec>/bin/vk12340/llama-bench.exe --model <models>/LiquidAI__LFM2.5-1.2B-Instruct-GGUF/8ed288026e23/LFM2.5-1.2B-Instruct-Q4_K_M.gguf --name "LFM2.5-1.2B Q4_K_M" --smoke
+benchq: started 2026-11-18T18:26:59.105Z
+
+
+### rtx: everything on the RTX
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-1.2B-Instruct-GGUF/8ed288026e23/LFM2.5-1.2B-Instruct-Q4_K_M.gguf -p 64 -n 16 -r 1 -o json -dev Vulkan1 -ngl 99
+  pp64 3458.3 ± 0.0 tok/s · tg16 118.9 ± 0.0 tok/s
+
+### arc: everything on the Arc iGPU
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-1.2B-Instruct-GGUF/8ed288026e23/LFM2.5-1.2B-Instruct-Q4_K_M.gguf -p 64 -n 16 -r 1 -o json -dev Vulkan0 -ngl 99
+  pp64 696.7 ± 0.0 tok/s · tg16 44.6 ± 0.0 tok/s
+
+### cpu: everything on the CPU
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-1.2B-Instruct-GGUF/8ed288026e23/LFM2.5-1.2B-Instruct-Q4_K_M.gguf -p 64 -n 16 -r 1 -o json -ngl 0
+  pp64 383.1 ± 0.0 tok/s · tg16 20.1 ± 0.0 tok/s
+
+### conv-arc: convolution on the Arc, the rest on the RTX
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-1.2B-Instruct-GGUF/8ed288026e23/LFM2.5-1.2B-Instruct-Q4_K_M.gguf -p 64 -n 16 -r 1 -o json -dev Vulkan1/Vulkan0 -ts 1/0 -ngl 99 -ot \.shortconv\.=Vulkan0
+  pp64 1044.2 ± 0.0 tok/s · tg16 29.1 ± 0.0 tok/s
+
+### attn-arc: attention on the Arc, the rest on the RTX
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-1.2B-Instruct-GGUF/8ed288026e23/LFM2.5-1.2B-Instruct-Q4_K_M.gguf -p 64 -n 16 -r 1 -o json -dev Vulkan1/Vulkan0 -ts 1/0 -ngl 99 -ot \.attn_(q|k|v|output|gate|q_norm|k_norm)\.=Vulkan0
+  pp64 1300.6 ± 0.0 tok/s · tg16 35.3 ± 0.0 tok/s
+
+### ffn-arc: feed-forward on the Arc, the rest on the RTX
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-1.2B-Instruct-GGUF/8ed288026e23/LFM2.5-1.2B-Instruct-Q4_K_M.gguf -p 64 -n 16 -r 1 -o json -dev Vulkan1/Vulkan0 -ts 1/0 -ngl 99 -ot \.ffn_=Vulkan0
+  pp64 532.4 ± 0.0 tok/s · tg16 30.2 ± 0.0 tok/s
+
+### conv-cpu: convolution on the CPU, the rest on the RTX
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-1.2B-Instruct-GGUF/8ed288026e23/LFM2.5-1.2B-Instruct-Q4_K_M.gguf -p 64 -n 16 -r 1 -o json -dev Vulkan1 -ngl 99 -ot \.shortconv\.=CPU
+  pp64 1666.7 ± 0.0 tok/s · tg16 63.2 ± 0.0 tok/s
+
+### attn-cpu: attention on the CPU, the rest on the RTX
+$ <liquidcodec>/bin/vk12340/llama-bench.exe -m <models>/LiquidAI__LFM2.5-1.2B-Instruct-GGUF/8ed288026e23/LFM2.5-1.2B-Instruct-Q4_K_M.gguf -p 64 -n 16 -r 1 -o json -dev Vulkan1 -ngl 99 -ot \.attn_(q|k|v|output|gate|q_norm|k_norm)\.=CPU
+  pp64 2064.4 ± 0.0 tok/s · tg16 61.8 ± 0.0 tok/s
+
+{
+  "model": "LFM2.5-1.2B Q4_K_M",
+  "pp": 64,
+  "tg": 16,
+  "repeat": 1,
+  "smoke": true,
+  "rows": [
+    {
+      "key": "rtx",
+      "what": "everything on the RTX",
+      "ok": true,
+      "pp": 3458.3,
+      "ppStd": 0.0,
+      "tg": 118.9,
+      "tgStd": 0.0,
+      "wallS": 6.7,
+      "backends": "Vulkan",
+      "devices": "Vulkan1"
+    },
+    {
+      "key": "arc",
+      "what": "everything on the Arc iGPU",
+      "ok": true,
+      "pp": 696.7,
+      "ppStd": 0.0,
+      "tg": 44.6,
+      "tgStd": 0.0,
+      "wallS": 4.1,
+      "backends": "Vulkan",
+      "devices": "Vulkan0"
+    },
+    {
+      "key": "cpu",
+      "what": "everything on the CPU",
+      "ok": true,
+      "pp": 383.1,
+      "ppStd": 0.0,
+      "tg": 20.1,
+      "tgStd": 0.0,
+      "wallS": 3.6,
+      "backends": "Vulkan",
+      "devices": "auto"
+    },
+    {
+      "key": "conv-arc",
+      "what": "convolution on the Arc, the rest on the RTX",
+      "ok": true,
+      "pp": 1044.2,
+      "ppStd": 0.0,
+      "tg": 29.1,
+      "tgStd": 0.0,
+      "wallS": 3.4,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "attn-arc",
+      "what": "attention on the Arc, the rest on the RTX",
+      "ok": true,
+      "pp": 1300.6,
+      "ppStd": 0.0,
+      "tg": 35.3,
+      "tgStd": 0.0,
+      "wallS": 3.0,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "ffn-arc",
+      "what": "feed-forward on the Arc, the rest on the RTX",
+      "ok": true,
+      "pp": 532.4,
+      "ppStd": 0.0,
+      "tg": 30.2,
+      "tgStd": 0.0,
+      "wallS": 2.7,
+      "backends": "Vulkan",
+      "devices": "Vulkan1/Vulkan0"
+    },
+    {
+      "key": "conv-cpu",
+      "what": "convolution on the CPU, the rest on the RTX",
+      "ok": true,
+      "pp": 1666.7,
+      "ppStd": 0.0,
+      "tg": 63.2,
+      "tgStd": 0.0,
+      "wallS": 2.0,
+      "backends": "Vulkan",
+      "devices": "Vulkan1"
+    },
+    {
+      "key": "attn-cpu",
+      "what": "attention on the CPU, the rest on the RTX",
+      "ok": true,
+      "pp": 2064.4,
+      "ppStd": 0.0,
+      "tg": 61.8,
+      "tgStd": 0.0,
+      "wallS": 1.9,
+      "backends": "Vulkan",
+      "devices": "Vulkan1"
+    }
+  ]
+}
+
+benchq: ended 2026-11-18T18:27:26.793Z code=0 signal=null
