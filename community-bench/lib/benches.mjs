@@ -27,6 +27,21 @@ export const BENCHES = {
   },
 };
 
+/**
+ * Token budget of one recall or tool answer. A reasoning model thinks before it
+ * answers, and the thinking counts: at 1 024 tokens LFM2.5-8B-A1B once spent the
+ * whole budget thinking on a 10 000-token notebook and returned an empty answer
+ * (2026-12-03). 4 096 leaves room for that, and a cut is said on screen.
+ */
+export const ANSWER_MAX_TOKENS = 4096;
+
+/** A line saying the answer was cut by the budget, or '' when it was not. */
+function cutNote(body) {
+  return body.choices?.[0]?.finish_reason === 'length'
+    ? ` [stopped at the ${ANSWER_MAX_TOKENS}-token budget before answering]`
+    : '';
+}
+
 const round = (n, d = 1) => (n === null || n === undefined || !Number.isFinite(n) ? null : Math.round(n * 10 ** d) / 10 ** d);
 
 function opts(ctx, timeoutMs) {
@@ -106,7 +121,7 @@ export async function runRecall(ctx) {
       { role: 'user', content: `My notes:\n${notes}\n\nQuestion: ${q.question}` },
     ];
     try {
-      const { body, ms } = await chat(ctx.baseUrl, { model: ctx.model, messages, max_tokens: 1024, temperature: 0 }, opts(ctx, 600000));
+      const { body, ms } = await chat(ctx.baseUrl, { model: ctx.model, messages, max_tokens: ANSWER_MAX_TOKENS, temperature: 0 }, opts(ctx, 600000));
       const answer = body.choices?.[0]?.message?.content ?? '';
       const promptTokens = body.usage?.prompt_tokens ?? null;
       // A server that silently cut the prompt to its context window reports far
@@ -114,7 +129,7 @@ export async function runRecall(ctx) {
       if (promptTokens !== null && promptTokens < notes.length / 4 / 2) truncatedSuspected = true;
       const ok = scoreRecall(answer, q);
       cases.push({ id: q.id, size: step.size, ok, ms: round(ms, 0), promptTokens });
-      ctx.log(`  ${q.id} (${step.size}): ${ok ? 'right' : 'wrong'} — ${stripThinking(answer).slice(0, 80).replace(/\s+/g, ' ')}`);
+      ctx.log(`  ${q.id} (${step.size}): ${ok ? 'right' : 'wrong'} — ${stripThinking(answer).slice(0, 80).replace(/\s+/g, ' ')}${cutNote(body)}`);
     } catch (err) {
       // A context-window refusal is a wrong answer for this machine's setup, and
       // says so on the screen; the run goes on.
@@ -142,24 +157,24 @@ async function oneToolCase(ctx, c, mode) {
         messages: [{ role: 'system', content: t.system }, { role: 'user', content: c.request }],
         tools: t.tools,
         tool_choice: 'auto',
-        max_tokens: 1024,
+        max_tokens: ANSWER_MAX_TOKENS,
         temperature: 0,
       },
       opts(ctx, 300000),
     );
-    return { call: callFromNative(body.choices?.[0]?.message), ms };
+    return { call: callFromNative(body.choices?.[0]?.message), ms, cut: cutNote(body) };
   }
   const { body, ms } = await chat(
     ctx.baseUrl,
     {
       model: ctx.model,
       messages: [{ role: 'system', content: promptedSystem(t) }, { role: 'user', content: c.request }],
-      max_tokens: 1024,
+      max_tokens: ANSWER_MAX_TOKENS,
       temperature: 0,
     },
     opts(ctx, 300000),
   );
-  return { call: callFromPrompted(body.choices?.[0]?.message?.content ?? ''), ms };
+  return { call: callFromPrompted(body.choices?.[0]?.message?.content ?? ''), ms, cut: cutNote(body) };
 }
 
 export async function runTools(ctx) {
@@ -169,10 +184,10 @@ export async function runTools(ctx) {
   for (let i = 0; i < t.cases.length; i++) {
     const c = t.cases[i];
     try {
-      const { call, ms } = await oneToolCase(ctx, c, mode);
+      const { call, ms, cut } = await oneToolCase(ctx, c, mode);
       const s = scoreToolCall(call, c);
       cases.push({ id: c.id, ...s, ms: round(ms, 0) });
-      ctx.log(`  ${c.id}: ${s.ok ? 'right' : 'wrong'} — called ${call.name ?? 'nothing'}`);
+      ctx.log(`  ${c.id}: ${s.ok ? 'right' : 'wrong'} — called ${call.name ?? 'nothing'}${cut}`);
     } catch (err) {
       // A server without the `tools` field refuses the very first case: start
       // over in prompted mode, once, and say which mode the numbers are from.

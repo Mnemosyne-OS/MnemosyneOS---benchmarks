@@ -33,7 +33,7 @@ function recallAnswer(userText) {
 }
 
 /** A fake server. `nativeTools: false` makes it refuse the tools field, like an old server. */
-function fakeModelServer({ nativeTools = true } = {}) {
+function fakeModelServer({ nativeTools = true, cutRecall = false } = {}) {
   const seen = [];
   const server = http.createServer(async (req, res) => {
     let raw = '';
@@ -73,7 +73,12 @@ function fakeModelServer({ nativeTools = true } = {}) {
     } else {
       message = { role: 'assistant', content: user === 'Say OK.' ? 'OK' : recallAnswer(user) };
     }
-    res.end(JSON.stringify({ choices: [{ message }], usage: { prompt_tokens: Math.round(user.length / 4), completion_tokens: 5 } }));
+    // A reasoning model that thought until the budget ran out: no visible answer.
+    if (cutRecall && user.startsWith('My notes:')) {
+      res.end(JSON.stringify({ choices: [{ message: { role: 'assistant', content: '', reasoning_content: 'We need to find…' }, finish_reason: 'length' }], usage: { prompt_tokens: Math.round(user.length / 4), completion_tokens: body.max_tokens } }));
+      return;
+    }
+    res.end(JSON.stringify({ choices: [{ message, finish_reason: 'stop' }], usage: { prompt_tokens: Math.round(user.length / 4), completion_tokens: 5 } }));
   });
   return new Promise((ok) => server.listen(0, '127.0.0.1', () => ok({ server, seen, url: `http://127.0.0.1:${server.address().port}` })));
 }
@@ -238,6 +243,20 @@ test('interactive: a bench refused is not run, and the default is to keep the fi
     assert.equal(r.result.engine.model, 'fake-7b');
     assert.ok(model.seen.every((b) => !b.tools), 'tools bench ran although refused');
     assert.ok(t.lines.some((l) => l.includes('exactly as it would be sent')), 'the JSON was not shown before the choice');
+  } finally {
+    model.server.close();
+  }
+});
+
+test('an answer cut by the token budget is said on screen, and the budget leaves room to think', async () => {
+  const model = await fakeModelServer({ cutRecall: true });
+  try {
+    const t = io();
+    const r = await main({ baseUrl: model.url, model: 'fake-7b', quant: '', gpu: 'x', benches: 'recall', send: 'file', out: outDir, datasetUrl: '' }, t);
+    assert.equal(r.result.benches.recall.correct, 0);
+    assert.ok(t.lines.some((l) => /stopped at the 4096-token budget/.test(l)), 'the cut was not said');
+    // 1 024 was too small for a reasoning model on the long notebook (2026-12-03).
+    assert.ok(model.seen.every((b) => b.max_tokens >= 4096));
   } finally {
     model.server.close();
   }

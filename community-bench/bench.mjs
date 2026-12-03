@@ -24,7 +24,7 @@ import { normalizeBaseUrl, listModels, probeLocalServers } from './lib/client.mj
 import { BENCHES, RUNNERS } from './lib/benches.mjs';
 import { sendToGate, githubIssueUrl, openInBrowser, headline, GATE_URL } from './lib/send.mjs';
 
-export const RUNNER_VERSION = '0.1.0';
+export const RUNNER_VERSION = '0.1.1';
 export const SCHEMA_VERSION = 1;
 
 const HELP = `Mnemosyne community bench ${RUNNER_VERSION}
