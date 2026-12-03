@@ -126,7 +126,7 @@ if (process.argv.includes('--write')) {
   console.log('data.json written');
   process.exit(0);
 }
-const published = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+const published = fs.existsSync(file) ? fs.readFileSync(file, 'utf8').split(String.fromCharCode(13)).join('') : ''; // a Windows checkout may hold CRLF
 if (published === text) {
   console.log('OK: every figure in data.json is recomputed from jobs/');
   process.exit(0);
