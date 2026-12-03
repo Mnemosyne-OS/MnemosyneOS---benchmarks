@@ -1,0 +1,32 @@
+{
+  "id": "20261203-034454-7fe6",
+  "name": "d1-infer CLI ticket on CPU/Arc/NPU (PR #114)",
+  "command": "for d in CPU GPU NPU; do echo \"== $d\"; <venvs>/d1-pr114/Scripts/d1-infer.exe --model <work>/onnx-export-pr114-bench/exports/d1-2B-OpenVINO --request samples/d1/ticket.json --device $d 2>&1 | grep -v \"warnings generated\"; done",
+  "shell": "bash",
+  "cwd": "<work>\\onnx-export-pr114",
+  "needs": [
+    "cpu",
+    "arc",
+    "npu"
+  ],
+  "measures": true,
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "claude (agent session)",
+  "note": "The PR quotes ticket 118 ms on CPU through d1-infer; what does the CLI itself print here?",
+  "series": "d1-openvino",
+  "tags": {},
+  "after": [
+    "20261203-034418-aeb8"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-03T07:44:54.254Z",
+  "startedAt": "2026-12-03T09:32:11.936Z",
+  "endedAt": "2026-12-03T09:33:10.978Z",
+  "exitCode": 0,
+  "error": null,
+  "notified": true,
+  "retryOf": null
+}

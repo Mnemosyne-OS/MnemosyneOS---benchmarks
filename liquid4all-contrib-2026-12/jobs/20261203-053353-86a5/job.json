@@ -1,0 +1,30 @@
+{
+  "id": "20261203-053353-86a5",
+  "name": "d1-infer CLI ticket --repeat 10 on CPU/Arc/NPU (PR #114)",
+  "command": "for d in CPU GPU NPU; do echo \"== $d\"; <venvs>/d1-pr114/Scripts/d1-infer.exe --model <work>/onnx-export-pr114-bench/exports/d1-2B-OpenVINO --request samples/d1/ticket.json --device $d --repeat 10 2>&1 | grep -E \"^(INFO|Trace|.*Error)\"; done",
+  "shell": "bash",
+  "cwd": "<work>\\onnx-export-pr114",
+  "needs": [
+    "cpu",
+    "npu",
+    "arc"
+  ],
+  "measures": true,
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "claude (agent session)",
+  "note": null,
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-03T09:33:53.200Z",
+  "startedAt": "2026-12-03T09:37:08.898Z",
+  "endedAt": "2026-12-03T09:38:12.296Z",
+  "exitCode": 0,
+  "error": null,
+  "notified": true,
+  "retryOf": null
+}

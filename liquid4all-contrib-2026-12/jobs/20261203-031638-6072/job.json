@@ -1,0 +1,29 @@
+{
+  "id": "20261203-031638-6072",
+  "name": "d1-2B OpenVINO export (PR #114)",
+  "command": "<venvs>/d1-pr114/Scripts/d1-openvino-export.exe -m LiquidAI/d1-2B <work>/onnx-export-pr114-bench/exports/d1-2B-OpenVINO",
+  "shell": "auto",
+  "cwd": "<app>",
+  "needs": [
+    "cpu",
+    "ram"
+  ],
+  "measures": false,
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "claude (agent session)",
+  "note": "Does onnx-export#114's d1-openvino-export build d1-2B int8 on Windows?",
+  "series": "d1-openvino",
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-03T07:16:38.081Z",
+  "startedAt": "2026-12-03T07:27:27.031Z",
+  "endedAt": "2026-12-03T07:36:10.112Z",
+  "exitCode": 0,
+  "error": null,
+  "notified": true,
+  "retryOf": null
+}

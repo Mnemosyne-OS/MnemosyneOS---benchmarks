@@ -1,0 +1,288 @@
+{
+ "toolCallFormat": {
+  "model": "LFM2.5-8B-A1B-Q4_K_M.gguf",
+  "temperature": 0.8,
+  "samplesPerCell": 20,
+  "maxTokens": 2048,
+  "variants": {
+   "stock": {
+    "wellFormed": "98/100",
+    "withoutSentinels": 0,
+    "json": 0,
+    "cutAtMaxTokens": 2,
+    "wellFormedExcludingCut": "98/98",
+    "proseWhenNoToolNeeded": "20/20",
+    "quoting": {
+     "double": 98,
+     "single": 0,
+     "mixedOrNone": 0
+    },
+    "perScenario": {
+     "repo-explore": {
+      "pythonic": 18,
+      "prose": 2
+     },
+     "weather": {
+      "pythonic": 20
+     },
+     "message-apostrophe": {
+      "pythonic": 20
+     },
+     "search": {
+      "pythonic": 20
+     },
+     "calendar-list-arg": {
+      "pythonic": 20
+     },
+     "no-tool-needed": {
+      "prose": 20
+     }
+    }
+   },
+   "directive": {
+    "wellFormed": "85/100",
+    "withoutSentinels": 7,
+    "json": 3,
+    "cutAtMaxTokens": 5,
+    "wellFormedExcludingCut": "85/95",
+    "proseWhenNoToolNeeded": "20/20",
+    "quoting": {
+     "double": 55,
+     "single": 15,
+     "mixedOrNone": 15
+    },
+    "perScenario": {
+     "repo-explore": {
+      "pythonic": 15,
+      "json": 1,
+      "prose": 4
+     },
+     "weather": {
+      "pythonic": 19,
+      "bare-pythonic": 1
+     },
+     "message-apostrophe": {
+      "pythonic": 13,
+      "bare-pythonic": 6,
+      "prose": 1
+     },
+     "search": {
+      "pythonic": 19,
+      "json": 1
+     },
+     "calendar-list-arg": {
+      "pythonic": 19,
+      "json": 1
+     },
+     "no-tool-needed": {
+      "prose": 20
+     }
+    }
+   }
+  },
+  "fisherOneSidedP": 0.00065
+ },
+ "formatArgValue": {
+  "stock": {
+   "roundTrip": "10/17",
+   "fails": [
+    "apostrophe: syntax error",
+    "windows path: syntax error",
+    "trailing backslash: syntax error",
+    "escaped quote: changed",
+    "newline: syntax error",
+    "carriage return: syntax error",
+    "mapping with bool and null: syntax error"
+   ]
+  },
+  "issue": {
+   "roundTrip": "14/17",
+   "fails": [
+    "newline: syntax error",
+    "carriage return: syntax error",
+    "mapping with bool and null: syntax error"
+   ]
+  },
+  "tojson": {
+   "roundTrip": "16/17",
+   "fails": [
+    "mapping with bool and null: syntax error"
+   ]
+  }
+ },
+ "openvinoD1": {
+  "model": "LiquidAI/d1-2B",
+  "revision": "97c57047d5852d77e02dfac211f8768aff77a8b2",
+  "openvino": "2027.0.0-23992-9b48a30867e",
+  "devices": {
+   "CPU": "Intel(R) Core(TM) Ultra 7 155H",
+   "GPU.0": "Intel(R) Arc(TM) Graphics (iGPU)",
+   "GPU.1": "NVIDIA GeForce RTX 4050 Laptop GPU (dGPU)",
+   "NPU": "Intel(R) AI Boost"
+  },
+  "referenceTicketMsFloat32": 1746,
+  "coldProcess": {
+   "CPU": {
+    "ticket": {
+     "within": "4/4",
+     "firstMs": 4088.8,
+     "medianMs": 816
+    },
+    "invoice": {
+     "within": "4/4",
+     "firstMs": 697.8,
+     "medianMs": 639
+    },
+    "parcels": {
+     "within": "2/2",
+     "firstMs": 620.2,
+     "medianMs": 603.2
+    },
+    "picture": {
+     "within": "3/3",
+     "firstMs": 5154.6,
+     "medianMs": 2635.1
+    }
+   },
+   "GPU.0": {
+    "ticket": {
+     "within": "4/4",
+     "firstMs": 17606.3,
+     "medianMs": 458.4
+    },
+    "invoice": {
+     "within": "4/4",
+     "firstMs": 433.6,
+     "medianMs": 455.9
+    },
+    "parcels": {
+     "within": "2/2",
+     "firstMs": 330.8,
+     "medianMs": 320
+    },
+    "picture": {
+     "within": "3/3",
+     "firstMs": 9418.4,
+     "medianMs": 2351.7
+    }
+   },
+   "NPU": {
+    "ticket": {
+     "within": "4/4",
+     "firstMs": 64906.7,
+     "medianMs": 455.5
+    },
+    "invoice": {
+     "within": "4/4",
+     "firstMs": 470.5,
+     "medianMs": 488.3
+    },
+    "parcels": {
+     "within": "2/2",
+     "firstMs": 1001.5,
+     "medianMs": 925.2
+    },
+    "picture": {
+     "within": "3/3",
+     "firstMs": 67365.8,
+     "medianMs": 3746.1
+    }
+   },
+   "GPU.1": {
+    "ticket": {
+     "within": "4/4",
+     "firstMs": 14373.8,
+     "medianMs": 2530.2
+    },
+    "invoice": {
+     "within": "4/4",
+     "firstMs": 3221.3,
+     "medianMs": 2523.9
+    },
+    "parcels": {
+     "within": "2/2",
+     "firstMs": 4563.2,
+     "medianMs": 4113.4
+    },
+    "picture": {
+     "within": "3/3",
+     "firstMs": 19105.7,
+     "medianMs": 11234.4
+    }
+   }
+  },
+  "warmCacheNpu": {
+   "NPU": {
+    "ticket": {
+     "within": "4/4",
+     "firstMs": 7221.4,
+     "medianMs": 443.5
+    },
+    "invoice": {
+     "within": "4/4",
+     "firstMs": 511.9,
+     "medianMs": 490.7
+    },
+    "parcels": {
+     "within": "2/2",
+     "firstMs": 939.9,
+     "medianMs": 871.7
+    },
+    "picture": {
+     "within": "3/3",
+     "firstMs": 10654.6,
+     "medianMs": 3585
+    }
+   }
+  },
+  "cliTicket": {
+   "CPU": {
+    "firstMs": 2771,
+    "repeats": 10,
+    "meanAfterFirstMs": 933.7
+   },
+   "GPU": {
+    "firstMs": 3995.3,
+    "repeats": 10,
+    "meanAfterFirstMs": 391.1
+   },
+   "NPU": {
+    "firstMs": 4040.4,
+    "repeats": 10,
+    "meanAfterFirstMs": 423.4
+   }
+  }
+ },
+ "batchingD1": {
+  "cudaQ4f16": {
+   "requestsPerSecond": {
+    "batch 1": 12.72,
+    "batch 8": 19.71,
+    "batch 16": 20.17,
+    "budget 2048 (28 forwards)": 21.85,
+    "budget 8192 (7 forwards)": 22.42
+   },
+   "batchedVsOneRow": {
+    "q4f16 cuda": {
+     "requests": 7,
+     "largest": 0.00203
+    },
+    "sameChoices": "7/7"
+   }
+  },
+  "cpuQ4": {
+   "requestsPerSecond": {
+    "batch 1": 0.42,
+    "batch 8": 0.39,
+    "budget 2048 (2 forwards)": 0.42
+   },
+   "batchedVsOneRow": {
+    "q4 cpu": {
+     "requests": 7,
+     "largest": 0
+    },
+    "sameChoices": "7/7"
+   }
+  }
+ }
+}

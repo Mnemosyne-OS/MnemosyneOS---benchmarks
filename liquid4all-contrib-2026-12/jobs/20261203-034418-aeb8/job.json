@@ -1,0 +1,34 @@
+{
+  "id": "20261203-034418-aeb8",
+  "name": "d1-2B OpenVINO NPU, second process (compile cache warm, PR #114)",
+  "command": "<venvs>/d1-pr114/Scripts/python.exe -I <work>/onnx-export-pr114-bench/d1_ov_compare.py --repo <work>/onnx-export-pr114 --export <work>/onnx-export-pr114-bench/exports/d1-2B-OpenVINO --devices NPU --repeat 3 --out metrics.json",
+  "shell": "auto",
+  "cwd": "<work>\\onnx-export-pr114-bench\\run-npu-warm",
+  "needs": [
+    "cpu",
+    "npu"
+  ],
+  "measures": true,
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [
+    "metrics.json"
+  ],
+  "envNames": [],
+  "submittedBy": "claude (agent session)",
+  "note": "Does the PR's NPU compile cache remove the 65 s first call in a new process?",
+  "series": "d1-openvino",
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-03T07:44:18.094Z",
+  "startedAt": "2026-12-03T09:30:19.602Z",
+  "endedAt": "2026-12-03T09:32:10.739Z",
+  "exitCode": 0,
+  "error": null,
+  "notified": true,
+  "retryOf": null,
+  "artifacts": [
+    "metrics.json"
+  ]
+}

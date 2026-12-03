@@ -1,0 +1,29 @@
+{
+  "id": "20261203-054919-5e68",
+  "name": "d1-2B batched rows on RTX 4050 CUDA q4f16: check + d1-bench (PR #113)",
+  "command": "echo '== check q4f16 cuda'; <venvs>/d1-pr113/Scripts/python.exe <work>/onnx-export-pr113-bench/batch_check.py <work>/onnx-export-pr113-bench/exports/d1-2B-ONNX <work>/onnx-export-pr113/samples/d1 q4f16 2>&1 | grep -aE 'difference|Error|Traceback|providers'; echo '== bench q4f16 cuda'; <venvs>/d1-pr113/Scripts/python.exe <work>/onnx-export-pr113-bench/run_bench.py --model <work>/onnx-export-pr113-bench/exports/d1-2B-ONNX --request samples/d1/ticket.json --precision q4f16 --requests 256 --batch-sizes 1 8 16 --token-budgets 2048 8192 2>&1 | grep -aE 'benchmark|Error|Traceback'",
+  "shell": "bash",
+  "cwd": "<work>\\onnx-export-pr113",
+  "needs": [
+    "cpu",
+    "nvidia"
+  ],
+  "measures": true,
+  "priority": 0,
+  "timeoutMs": 10800000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "claude (agent session)",
+  "note": null,
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-03T09:49:19.749Z",
+  "startedAt": "2026-12-03T10:46:07.161Z",
+  "endedAt": "2026-12-03T10:51:16.856Z",
+  "exitCode": 0,
+  "error": null,
+  "notified": true,
+  "retryOf": null
+}

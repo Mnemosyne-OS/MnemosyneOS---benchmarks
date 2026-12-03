@@ -1,0 +1,28 @@
+benchq: job 20261203-112043-1d73 "chat_template format_arg_value round trip (docs#130)"
+benchq: cwd <work>\docs130\run-escape
+benchq: $ python -I <work>/docs130/escape_roundtrip.py <work>/docs130/dl/chat_template.jinja --json escape.json
+benchq: started 2026-12-03T15:20:43.931Z
+
+case                        stock         issue         tojson      
+plain                       ok            ok            ok          
+apostrophe                  syntax error  ok            ok          
+double quote                ok            ok            ok          
+windows path                syntax error  ok            ok          
+trailing backslash          syntax error  ok            ok          
+escaped quote               changed       ok            ok          
+newline                     syntax error  syntax error  ok          
+carriage return             syntax error  syntax error  ok          
+tab                         ok            ok            ok          
+unicode                     ok            ok            ok          
+empty                       ok            ok            ok          
+brackets and parens         ok            ok            ok          
+sentinel lookalike          ok            ok            ok          
+mapping with bool and null  syntax error  syntax error  syntax error
+list of strings             ok            ok            ok          
+integer                     ok            ok            ok          
+boolean                     ok            ok            ok          
+stock: 10/17 round-trip
+issue: 14/17 round-trip
+tojson: 16/17 round-trip
+
+benchq: ended 2026-12-03T15:20:48.251Z code=0 signal=null

@@ -1,0 +1,28 @@
+{
+  "id": "20261203-032415-d51a",
+  "name": "d1 batching setup (PR #113): venv ORT-GPU + d1-2B-ONNX q4/q4f16",
+  "command": "sh <work>/onnx-export-pr113-bench/setup.sh",
+  "shell": "bash",
+  "cwd": "<app>",
+  "needs": [
+    "cpu"
+  ],
+  "measures": false,
+  "priority": 0,
+  "timeoutMs": 7200000,
+  "collect": [],
+  "envNames": [],
+  "submittedBy": "claude (agent session)",
+  "note": "Setup for reviewing onnx-export#113 on a laptop RTX 4050 + 155H",
+  "series": "d1-batching",
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-03T07:24:15.267Z",
+  "startedAt": "2026-12-03T07:47:58.400Z",
+  "endedAt": "2026-12-03T08:04:36.722Z",
+  "exitCode": 0,
+  "error": null,
+  "notified": true,
+  "retryOf": null
+}

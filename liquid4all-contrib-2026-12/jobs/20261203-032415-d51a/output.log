@@ -1,0 +1,17 @@
+benchq: job 20261203-032415-d51a "d1 batching setup (PR #113): venv ORT-GPU + d1-2B-ONNX q4/q4f16"
+benchq: cwd <app>
+benchq: $ sh <work>/onnx-export-pr113-bench/setup.sh
+benchq: started 2026-12-03T07:47:58.490Z
+
+ort 1.32.0 ['TensorrtExecutionProvider', 'CUDAExecutionProvider', 'CPUExecutionProvider']
+Hint: A new version of huggingface_hub (2.5.0) is available! You are using version 2.2.0.
+To update, run: hf update
+Hint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.
+path=<work>\onnx-export-pr113-bench\exports\d1-2B-ONNX
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:03<00:21,  3.11s/it]Fetching 8 files:  25%|██▌       | 2/8 [00:03<00:08,  1.38s/it]Fetching 8 files:  38%|███▊      | 3/8 [00:11<00:21,  4.35s/it]Fetching 8 files:  50%|█████     | 4/8 [00:13<00:14,  3.56s/it]Fetching 8 files:  62%|██████▎   | 5/8 [03:57<04:09, 83.04s/it]Fetching 8 files:  75%|███████▌  | 6/8 [04:11<01:58, 59.44s/it]Fetching 8 files:  88%|████████▊ | 7/8 [06:25<01:24, 84.03s/it]Fetching 8 files: 100%|██████████| 8/8 [06:27<00:00, 57.97s/it]Fetching 8 files: 100%|██████████| 8/8 [06:27<00:00, 48.49s/it]
+d1-2B-ONNX at 2fd61486312020c30a1e3aa5aa677424672b2b37
+PASSED
+
+============================= 10 passed in 59.06s =============================
+
+benchq: ended 2026-12-03T08:04:36.722Z code=0 signal=null

@@ -1,0 +1,23 @@
+benchq: job 20261203-054919-5e68 "d1-2B batched rows on RTX 4050 CUDA q4f16: check + d1-bench (PR #113)"
+benchq: cwd <work>\onnx-export-pr113
+benchq: $ echo '== check q4f16 cuda'; <venvs>/d1-pr113/Scripts/python.exe <work>/onnx-export-pr113-bench/batch_check.py <work>/onnx-export-pr113-bench/exports/d1-2B-ONNX <work>/onnx-export-pr113/samples/d1 q4f16 2>&1 | grep -aE 'difference|Error|Traceback|providers'; echo '== bench q4f16 cuda'; <venvs>/d1-pr113/Scripts/python.exe <work>/onnx-export-pr113-bench/run_bench.py --model <work>/onnx-export-pr113-bench/exports/d1-2B-ONNX --request samples/d1/ticket.json --precision q4f16 --requests 256 --batch-sizes 1 8 16 --token-budgets 2048 8192 2>&1 | grep -aE 'benchmark|Error|Traceback'
+benchq: started 2026-12-03T10:46:07.223Z
+
+== check q4f16 cuda
+ticket[0]: largest difference 9.61e-04, same choices True, 189 tokens
+invoice[0]: largest difference 4.64e-05, same choices True, 174 tokens
+parcels[0]: largest difference 3.20e-05, same choices True, 59 tokens
+parcels[1]: largest difference 0.00e+00, same choices True, 57 tokens
+ticket x2: largest difference 2.03e-03, same choices True, 204 tokens
+ticket x3: largest difference 1.38e-03, same choices True, 219 tokens
+ticket x4: largest difference 1.18e-03, same choices True, 234 tokens
+q4f16 on cuda: 7 text requests, batched vs one row a forward, largest difference 2.03e-03
+== bench q4f16 cuda
+INFO:liquidonnx.d1.benchmark:<work>/onnx-export-pr113-bench/exports/d1-2B-ONNX: q4f16 on cuda, 256 requests of 4 questions, 189 to 234 tokens (mean 212)
+INFO:liquidonnx.d1.benchmark:batch   1:    12.72 requests/s,     78.6 ms each
+INFO:liquidonnx.d1.benchmark:batch   8:    19.71 requests/s,     50.7 ms each, 1.55x of batch 1
+INFO:liquidonnx.d1.benchmark:batch  16:    20.17 requests/s,     49.6 ms each, 1.59x of batch 1
+INFO:liquidonnx.d1.benchmark:budget   2048 (28 forwards):    21.85 requests/s,     45.8 ms each, 1.72x of batch 1
+INFO:liquidonnx.d1.benchmark:budget   8192 (7 forwards):    22.42 requests/s,     44.6 ms each, 1.76x of batch 1
+
+benchq: ended 2026-12-03T10:51:16.856Z code=0 signal=null

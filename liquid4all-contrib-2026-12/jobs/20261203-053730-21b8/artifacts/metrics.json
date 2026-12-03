@@ -1,0 +1,124 @@
+{
+ "model": "LFM2.5-8B-A1B-Q4_K_M.gguf",
+ "temperature": 0.8,
+ "samples": 20,
+ "maxTokens": 2048,
+ "smoke": false,
+ "server": "b12774-171527522",
+ "sentinelTokens": [
+  124905
+ ],
+ "specialIds": {
+  "124905": "<|tool_call_start|>",
+  "124906": "<|tool_call_end|>",
+  "124900": "<|im_end|>",
+  "124899": "<|im_start|>"
+ },
+ "rows": [
+  {
+   "scenario": "repo-explore",
+   "variant": "stock",
+   "samples": 20,
+   "counts": {
+    "pythonic": 18,
+    "prose": 2
+   }
+  },
+  {
+   "scenario": "repo-explore",
+   "variant": "directive",
+   "samples": 20,
+   "counts": {
+    "pythonic": 15,
+    "json": 1,
+    "prose": 4
+   }
+  },
+  {
+   "scenario": "weather",
+   "variant": "stock",
+   "samples": 20,
+   "counts": {
+    "pythonic": 20
+   }
+  },
+  {
+   "scenario": "weather",
+   "variant": "directive",
+   "samples": 20,
+   "counts": {
+    "pythonic": 19,
+    "bare-pythonic": 1
+   }
+  },
+  {
+   "scenario": "message-apostrophe",
+   "variant": "stock",
+   "samples": 20,
+   "counts": {
+    "pythonic": 20
+   }
+  },
+  {
+   "scenario": "message-apostrophe",
+   "variant": "directive",
+   "samples": 20,
+   "counts": {
+    "pythonic": 13,
+    "bare-pythonic": 6,
+    "prose": 1
+   }
+  },
+  {
+   "scenario": "search",
+   "variant": "stock",
+   "samples": 20,
+   "counts": {
+    "pythonic": 20
+   }
+  },
+  {
+   "scenario": "search",
+   "variant": "directive",
+   "samples": 20,
+   "counts": {
+    "pythonic": 19,
+    "json": 1
+   }
+  },
+  {
+   "scenario": "calendar-list-arg",
+   "variant": "stock",
+   "samples": 20,
+   "counts": {
+    "pythonic": 20
+   }
+  },
+  {
+   "scenario": "calendar-list-arg",
+   "variant": "directive",
+   "samples": 20,
+   "counts": {
+    "pythonic": 19,
+    "json": 1
+   }
+  },
+  {
+   "scenario": "no-tool-needed",
+   "variant": "stock",
+   "samples": 20,
+   "counts": {
+    "prose": 20
+   }
+  },
+  {
+   "scenario": "no-tool-needed",
+   "variant": "directive",
+   "samples": 20,
+   "counts": {
+    "prose": 20
+   }
+  }
+ ],
+ "wallS": 3424.8
+}

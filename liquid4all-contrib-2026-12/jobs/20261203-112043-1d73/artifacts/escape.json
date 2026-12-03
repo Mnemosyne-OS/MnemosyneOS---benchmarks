@@ -1,0 +1,308 @@
+[
+ {
+  "variant": "stock",
+  "case": "plain",
+  "rendered": "[send(text='hello')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "stock",
+  "case": "apostrophe",
+  "rendered": "[send(text='It's fine')]",
+  "verdict": "syntax error"
+ },
+ {
+  "variant": "stock",
+  "case": "double quote",
+  "rendered": "[send(text='She said \"yes\"')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "stock",
+  "case": "windows path",
+  "rendered": "[send(text='C:\\new\\table\\x.txt')]",
+  "verdict": "syntax error"
+ },
+ {
+  "variant": "stock",
+  "case": "trailing backslash",
+  "rendered": "[send(text='C:\\temp\\')]",
+  "verdict": "syntax error"
+ },
+ {
+  "variant": "stock",
+  "case": "escaped quote",
+  "rendered": "[send(text='a\\'b')]",
+  "verdict": "changed"
+ },
+ {
+  "variant": "stock",
+  "case": "newline",
+  "rendered": "[send(text='line one\nline two')]",
+  "verdict": "syntax error"
+ },
+ {
+  "variant": "stock",
+  "case": "carriage return",
+  "rendered": "[send(text='a\r\nb')]",
+  "verdict": "syntax error"
+ },
+ {
+  "variant": "stock",
+  "case": "tab",
+  "rendered": "[send(text='col1\tcol2')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "stock",
+  "case": "unicode",
+  "rendered": "[send(text='café, naïve, 東京, ✓')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "stock",
+  "case": "empty",
+  "rendered": "[send(text='')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "stock",
+  "case": "brackets and parens",
+  "rendered": "[send(text='f(x) = [1, 2]')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "stock",
+  "case": "sentinel lookalike",
+  "rendered": "[send(text='<|tool_call_end|>')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "stock",
+  "case": "mapping with bool and null",
+  "rendered": "[send(text={\"enabled\": true, \"limit\": null})]",
+  "verdict": "syntax error"
+ },
+ {
+  "variant": "stock",
+  "case": "list of strings",
+  "rendered": "[send(text=['a', \"b's\"])]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "stock",
+  "case": "integer",
+  "rendered": "[send(text=42)]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "stock",
+  "case": "boolean",
+  "rendered": "[send(text=True)]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "plain",
+  "rendered": "[send(text='hello')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "apostrophe",
+  "rendered": "[send(text='It\\'s fine')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "double quote",
+  "rendered": "[send(text='She said \"yes\"')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "windows path",
+  "rendered": "[send(text='C:\\\\new\\\\table\\\\x.txt')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "trailing backslash",
+  "rendered": "[send(text='C:\\\\temp\\\\')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "escaped quote",
+  "rendered": "[send(text='a\\\\\\'b')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "newline",
+  "rendered": "[send(text='line one\nline two')]",
+  "verdict": "syntax error"
+ },
+ {
+  "variant": "issue",
+  "case": "carriage return",
+  "rendered": "[send(text='a\r\nb')]",
+  "verdict": "syntax error"
+ },
+ {
+  "variant": "issue",
+  "case": "tab",
+  "rendered": "[send(text='col1\tcol2')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "unicode",
+  "rendered": "[send(text='café, naïve, 東京, ✓')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "empty",
+  "rendered": "[send(text='')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "brackets and parens",
+  "rendered": "[send(text='f(x) = [1, 2]')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "sentinel lookalike",
+  "rendered": "[send(text='<|tool_call_end|>')]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "mapping with bool and null",
+  "rendered": "[send(text={\"enabled\": true, \"limit\": null})]",
+  "verdict": "syntax error"
+ },
+ {
+  "variant": "issue",
+  "case": "list of strings",
+  "rendered": "[send(text=['a', \"b's\"])]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "integer",
+  "rendered": "[send(text=42)]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "issue",
+  "case": "boolean",
+  "rendered": "[send(text=True)]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "plain",
+  "rendered": "[send(text=\"hello\")]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "apostrophe",
+  "rendered": "[send(text=\"It's fine\")]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "double quote",
+  "rendered": "[send(text=\"She said \\\"yes\\\"\")]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "windows path",
+  "rendered": "[send(text=\"C:\\\\new\\\\table\\\\x.txt\")]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "trailing backslash",
+  "rendered": "[send(text=\"C:\\\\temp\\\\\")]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "escaped quote",
+  "rendered": "[send(text=\"a\\\\'b\")]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "newline",
+  "rendered": "[send(text=\"line one\\nline two\")]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "carriage return",
+  "rendered": "[send(text=\"a\\r\\nb\")]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "tab",
+  "rendered": "[send(text=\"col1\\tcol2\")]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "unicode",
+  "rendered": "[send(text=\"café, naïve, 東京, ✓\")]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "empty",
+  "rendered": "[send(text=\"\")]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "brackets and parens",
+  "rendered": "[send(text=\"f(x) = [1, 2]\")]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "sentinel lookalike",
+  "rendered": "[send(text=\"<|tool_call_end|>\")]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "mapping with bool and null",
+  "rendered": "[send(text={\"enabled\": true, \"limit\": null})]",
+  "verdict": "syntax error"
+ },
+ {
+  "variant": "tojson",
+  "case": "list of strings",
+  "rendered": "[send(text=['a', \"b's\"])]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "integer",
+  "rendered": "[send(text=42)]",
+  "verdict": "ok"
+ },
+ {
+  "variant": "tojson",
+  "case": "boolean",
+  "rendered": "[send(text=True)]",
+  "verdict": "ok"
+ }
+]

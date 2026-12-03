@@ -1,0 +1,163 @@
+benchq: job 20261203-034454-7fe6 "d1-infer CLI ticket on CPU/Arc/NPU (PR #114)"
+benchq: cwd <work>\onnx-export-pr114
+benchq: $ for d in CPU GPU NPU; do echo "== $d"; <venvs>/d1-pr114/Scripts/d1-infer.exe --model <work>/onnx-export-pr114-bench/exports/d1-2B-OpenVINO --request samples/d1/ticket.json --device $d 2>&1 | grep -v "warnings generated"; done
+benchq: started 2026-12-03T09:32:11.999Z
+
+== CPU
+INFO:liquidonnx.d1.infer:<work>/onnx-export-pr114-bench/exports/d1-2B-OpenVINO: openvino on CPU
+INFO:liquidonnx.d1.infer:first call: 4030.9 ms
+{
+  "answers": {
+    "refund": {
+      "type": "noul",
+      "noul": 0.9968748567114749
+    },
+    "team": {
+      "type": "choice",
+      "choice": "billing",
+      "confidence": 0.7123070111478313,
+      "probabilities": {
+        "billing": 0.7123070111478313,
+        "shipping": 0.2414344433124157,
+        "technical": 0.0462585455397529
+      }
+    },
+    "topics": {
+      "type": "choice",
+      "choices": [
+        "billing",
+        "delivery"
+      ],
+      "probabilities": {
+        "billing": 0.935064315097857,
+        "delivery": 0.963358633826281,
+        "login": 0.0
+      }
+    },
+    "urgency": {
+      "type": "score",
+      "score": 1.0,
+      "confidence": 0.6689835061447383,
+      "probabilities": {
+        "0": 0.23883787187788025,
+        "1": 0.6689835061447383,
+        "2": 0.09217862197738147
+      },
+      "legend": {
+        "0": "low",
+        "1": "medium",
+        "2": "high"
+      }
+    }
+  },
+  "usage": {
+    "input_tokens": 189,
+    "output_tokens": 0
+  }
+}
+== GPU
+INFO:liquidonnx.d1.infer:<work>/onnx-export-pr114-bench/exports/d1-2B-OpenVINO: openvino on GPU
+INFO:liquidonnx.d1.infer:first call: 4976.8 ms
+{
+  "answers": {
+    "refund": {
+      "type": "noul",
+      "noul": 0.9969611014930811
+    },
+    "team": {
+      "type": "choice",
+      "choice": "billing",
+      "confidence": 0.7087764960013688,
+      "probabilities": {
+        "billing": 0.7087764960013688,
+        "shipping": 0.24391747878721656,
+        "technical": 0.04730602521141464
+      }
+    },
+    "topics": {
+      "type": "choice",
+      "choices": [
+        "billing",
+        "delivery"
+      ],
+      "probabilities": {
+        "billing": 0.9370470680856552,
+        "delivery": 0.9636211268349194,
+        "login": 0.0
+      }
+    },
+    "urgency": {
+      "type": "score",
+      "score": 1.0,
+      "confidence": 0.6718491165974645,
+      "probabilities": {
+        "0": 0.23442838993802734,
+        "1": 0.6718491165974645,
+        "2": 0.09372249346450819
+      },
+      "legend": {
+        "0": "low",
+        "1": "medium",
+        "2": "high"
+      }
+    }
+  },
+  "usage": {
+    "input_tokens": 189,
+    "output_tokens": 0
+  }
+}
+== NPU
+INFO:liquidonnx.d1.infer:<work>/onnx-export-pr114-bench/exports/d1-2B-OpenVINO: openvino on NPU
+INFO:liquidonnx.d1.infer:first call: 4693.5 ms
+{
+  "answers": {
+    "refund": {
+      "type": "noul",
+      "noul": 0.9969571454005536
+    },
+    "team": {
+      "type": "choice",
+      "choice": "billing",
+      "confidence": 0.7058629371469816,
+      "probabilities": {
+        "billing": 0.7058629371469816,
+        "shipping": 0.24664236652576402,
+        "technical": 0.04749469632725434
+      }
+    },
+    "topics": {
+      "type": "choice",
+      "choices": [
+        "billing",
+        "delivery"
+      ],
+      "probabilities": {
+        "billing": 0.9355102219242406,
+        "delivery": 0.9640438435149286,
+        "login": 0.0
+      }
+    },
+    "urgency": {
+      "type": "score",
+      "score": 1.0,
+      "confidence": 0.6750468645309923,
+      "probabilities": {
+        "0": 0.2317770046002759,
+        "1": 0.6750468645309923,
+        "2": 0.09317613086873178
+      },
+      "legend": {
+        "0": "low",
+        "1": "medium",
+        "2": "high"
+      }
+    }
+  },
+  "usage": {
+    "input_tokens": 189,
+    "output_tokens": 0
+  }
+}
+
+benchq: ended 2026-12-03T09:33:10.978Z code=0 signal=null

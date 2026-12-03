@@ -1,0 +1,496 @@
+{
+ "model": "LiquidAI/d1-2B",
+ "revision": "97c57047d5852d77e02dfac211f8768aff77a8b2",
+ "openvino": "2027.0.0-23992-9b48a30867e",
+ "torch": "2.15.0+cpu",
+ "python": "3.13.7",
+ "devices": {
+  "CPU": "Intel(R) Core(TM) Ultra 7 155H",
+  "GPU.0": "Intel(R) Arc(TM) Graphics (iGPU)",
+  "GPU.1": "NVIDIA GeForce RTX 4050 Laptop GPU (dGPU)",
+  "NPU": "Intel(R) AI Boost"
+ },
+ "bounds": {
+  "probability": 0.03,
+  "edge": 0.01,
+  "as": "test_answers q8"
+ },
+ "reference": {
+  "loadS": 13.0,
+  "ticket": {
+   "ms": 2543.8,
+   "answers": [
+    {
+     "answers": {
+      "refund": {
+       "type": "noul",
+       "noul": 0.9969030876175791
+      },
+      "team": {
+       "type": "choice",
+       "choice": "billing",
+       "confidence": 0.7103004890628649,
+       "probabilities": {
+        "billing": 0.7103004890628649,
+        "shipping": 0.24445554022991928,
+        "technical": 0.04524397070721578
+       }
+      },
+      "topics": {
+       "type": "choice",
+       "choices": [
+        "billing",
+        "delivery"
+       ],
+       "probabilities": {
+        "billing": 0.9430415656329223,
+        "delivery": 0.9678895249333312,
+        "login": 0.0
+       }
+      },
+      "urgency": {
+       "type": "score",
+       "score": 1.0,
+       "confidence": 0.6731797177060748,
+       "probabilities": {
+        "0": 0.2340127886668428,
+        "1": 0.6731797177060748,
+        "2": 0.09280749362708245
+       },
+       "legend": {
+        "0": "low",
+        "1": "medium",
+        "2": "high"
+       }
+      }
+     },
+     "usage": {
+      "input_tokens": 189,
+      "output_tokens": 0
+     }
+    }
+   ]
+  },
+  "invoice": {
+   "ms": 2139.4,
+   "answers": [
+    {
+     "answers": {
+      "payee": {
+       "type": "text",
+       "text": "ACME SA",
+       "span": [
+        0,
+        7
+       ],
+       "found": 0.9973788124542537
+      },
+      "total": {
+       "type": "number",
+       "number": 1234.5,
+       "span": [
+        36,
+        48
+       ],
+       "found": 1.0,
+       "text": "1 234,50 EUR",
+       "unit": "EUR"
+      },
+      "due": {
+       "type": "date",
+       "date": "2026-04-03",
+       "span": [
+        60,
+        70
+       ],
+       "found": 1.0,
+       "text": "03/04/2026"
+      },
+      "vat": {
+       "type": "number",
+       "number": null,
+       "span": null,
+       "found": 0.0,
+       "text": null,
+       "unit": null
+      }
+     },
+     "usage": {
+      "input_tokens": 174,
+      "output_tokens": 0
+     }
+    }
+   ]
+  },
+  "parcels": {
+   "ms": 1508.2,
+   "answers": [
+    {
+     "answers": {
+      "team": {
+       "type": "choice",
+       "choice": "shipping",
+       "confidence": 0.9922901075799516,
+       "probabilities": {
+        "billing": 0.001740874101194604,
+        "shipping": 0.9922901075799516,
+        "technical": 0.005969018318853773
+       }
+      }
+     },
+     "usage": {
+      "input_tokens": 59,
+      "output_tokens": 0
+     }
+    },
+    {
+     "answers": {
+      "team": {
+       "type": "choice",
+       "choice": "technical",
+       "confidence": 0.993853894049394,
+       "probabilities": {
+        "billing": 0.0025057183912934196,
+        "shipping": 0.003640387559312685,
+        "technical": 0.993853894049394
+       }
+      }
+     },
+     "usage": {
+      "input_tokens": 57,
+      "output_tokens": 0
+     }
+    }
+   ]
+  },
+  "picture": {
+   "ms": 9467.1,
+   "answers": [
+    {
+     "answers": {
+      "cats": {
+       "type": "number",
+       "number": 2.0,
+       "interval": [
+        2.0,
+        2.0
+       ],
+       "unit": null
+      },
+      "remote": {
+       "type": "box",
+       "box": {
+        "top": 0.155,
+        "bottom": 0.244,
+        "left": 0.063,
+        "right": 0.276
+       },
+       "found": 1.0,
+       "confidence": 0.9846427841522876
+      },
+      "every_cat": {
+       "type": "boxes",
+       "boxes": [
+        {
+         "box": {
+          "top": 0.114,
+          "bottom": 0.987,
+          "left": 0.019,
+          "right": 0.497
+         },
+         "found": 1.0,
+         "confidence": 0.9977011494252873
+        },
+        {
+         "box": {
+          "top": 0.053,
+          "bottom": 0.777,
+          "left": 0.539,
+          "right": 0.999
+         },
+         "found": 0.9942124389521938,
+         "confidence": 0.9977011494252873
+        }
+       ],
+       "count": 2,
+       "at_least": false,
+       "presence": [
+        1.0,
+        0.9942124389521938,
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "usage": {
+      "input_tokens": 606,
+      "output_tokens": 0
+     }
+    }
+   ]
+  }
+ },
+ "runs": {
+  "NPU": {
+   "device": "NPU",
+   "requests": {
+    "ticket": {
+     "firstMs": 7221.4,
+     "medianMs": 443.5,
+     "minMs": 440.2,
+     "questions": {
+      "refund": {
+       "ok": true,
+       "maxDrift": 5.40577829745148e-05,
+       "diffs": [],
+       "answer": {
+        "type": "noul",
+        "noul": 0.9969571454005536
+       }
+      },
+      "team": {
+       "ok": true,
+       "maxDrift": 0.004437551915883353,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "billing",
+        "confidence": 0.7058629371469816,
+        "probabilities": {
+         "billing": 0.7058629371469816,
+         "shipping": 0.24664236652576402,
+         "technical": 0.04749469632725434
+        }
+       }
+      },
+      "topics": {
+       "ok": true,
+       "maxDrift": 0.0075313437086816926,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choices": [
+         "billing",
+         "delivery"
+        ],
+        "probabilities": {
+         "billing": 0.9355102219242406,
+         "delivery": 0.9640438435149286,
+         "login": 0.0
+        }
+       }
+      },
+      "urgency": {
+       "ok": true,
+       "maxDrift": 0.0022357840665669093,
+       "diffs": [],
+       "answer": {
+        "type": "score",
+        "score": 1.0,
+        "confidence": 0.6750468645309923,
+        "probabilities": {
+         "0": 0.2317770046002759,
+         "1": 0.6750468645309923,
+         "2": 0.09317613086873178
+        },
+        "legend": {
+         "0": "low",
+         "1": "medium",
+         "2": "high"
+        }
+       }
+      }
+     },
+     "ok": 4,
+     "of": 4
+    },
+    "invoice": {
+     "firstMs": 511.9,
+     "medianMs": 490.7,
+     "minMs": 474.5,
+     "questions": {
+      "payee": {
+       "ok": true,
+       "maxDrift": 8.025351379659096e-05,
+       "diffs": [],
+       "answer": {
+        "type": "text",
+        "text": "ACME SA",
+        "span": [
+         0,
+         7
+        ],
+        "found": 0.9972985589404572
+       }
+      },
+      "total": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": 1234.5,
+        "span": [
+         36,
+         48
+        ],
+        "found": 1.0,
+        "text": "1 234,50 EUR",
+        "unit": "EUR"
+       }
+      },
+      "due": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "date",
+        "date": "2026-04-03",
+        "span": [
+         60,
+         70
+        ],
+        "found": 1.0,
+        "text": "03/04/2026"
+       }
+      },
+      "vat": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": null,
+        "span": null,
+        "found": 0.0,
+        "text": null,
+        "unit": null
+       }
+      }
+     },
+     "ok": 4,
+     "of": 4
+    },
+    "parcels": {
+     "firstMs": 939.9,
+     "medianMs": 871.7,
+     "minMs": 851.7,
+     "questions": {
+      "team": {
+       "ok": true,
+       "maxDrift": 0.00044397215528859963,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "shipping",
+        "confidence": 0.9918742051643256,
+        "probabilities": {
+         "billing": 0.0017128043615321166,
+         "shipping": 0.9918742051643256,
+         "technical": 0.006412990474142372
+        }
+       }
+      },
+      "team#1": {
+       "ok": true,
+       "maxDrift": 6.897683291456425e-05,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "technical",
+        "confidence": 0.9938955345745774,
+        "probabilities": {
+         "billing": 0.0024367415583788554,
+         "shipping": 0.0036677238670439513,
+         "technical": 0.9938955345745774
+        }
+       }
+      }
+     },
+     "ok": 2,
+     "of": 2
+    },
+    "picture": {
+     "firstMs": 10654.6,
+     "medianMs": 3585.0,
+     "minMs": 3296.9,
+     "questions": {
+      "cats": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": 2.0,
+        "interval": [
+         2.0,
+         2.0
+        ],
+        "unit": null
+       }
+      },
+      "remote": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "box",
+        "box": {
+         "top": 0.155,
+         "bottom": 0.244,
+         "left": 0.063,
+         "right": 0.276
+        },
+        "found": 1.0,
+        "confidence": 0.9846427841522876
+       }
+      },
+      "every_cat": {
+       "ok": true,
+       "maxDrift": 0.00016939226560275245,
+       "diffs": [],
+       "answer": {
+        "type": "boxes",
+        "boxes": [
+         {
+          "box": {
+           "top": 0.114,
+           "bottom": 0.987,
+           "left": 0.019,
+           "right": 0.497
+          },
+          "found": 1.0,
+          "confidence": 0.9977011494252873
+         },
+         {
+          "box": {
+           "top": 0.053,
+           "bottom": 0.777,
+           "left": 0.539,
+           "right": 0.999
+          },
+          "found": 0.9943818312177966,
+          "confidence": 0.9977011494252873
+         }
+        ],
+        "count": 2,
+        "at_least": false,
+        "presence": [
+         1.0,
+         0.9943818312177966,
+         0.0,
+         0.0
+        ]
+       }
+      }
+     },
+     "ok": 3,
+     "of": 3
+    }
+   },
+   "loadS": 1.8,
+   "ok": 13,
+   "of": 13
+  }
+ }
+}

@@ -1,0 +1,1279 @@
+{
+ "model": "LiquidAI/d1-2B",
+ "revision": "97c57047d5852d77e02dfac211f8768aff77a8b2",
+ "openvino": "2027.0.0-23992-9b48a30867e",
+ "torch": "2.15.0+cpu",
+ "python": "3.13.7",
+ "devices": {
+  "CPU": "Intel(R) Core(TM) Ultra 7 155H",
+  "GPU.0": "Intel(R) Arc(TM) Graphics (iGPU)",
+  "GPU.1": "NVIDIA GeForce RTX 4050 Laptop GPU (dGPU)",
+  "NPU": "Intel(R) AI Boost"
+ },
+ "bounds": {
+  "probability": 0.03,
+  "edge": 0.01,
+  "as": "test_answers q8"
+ },
+ "reference": {
+  "loadS": 8.1,
+  "ticket": {
+   "ms": 1746.0,
+   "answers": [
+    {
+     "answers": {
+      "refund": {
+       "type": "noul",
+       "noul": 0.9969030876175791
+      },
+      "team": {
+       "type": "choice",
+       "choice": "billing",
+       "confidence": 0.7103004890628649,
+       "probabilities": {
+        "billing": 0.7103004890628649,
+        "shipping": 0.24445554022991928,
+        "technical": 0.04524397070721578
+       }
+      },
+      "topics": {
+       "type": "choice",
+       "choices": [
+        "billing",
+        "delivery"
+       ],
+       "probabilities": {
+        "billing": 0.9430415656329223,
+        "delivery": 0.9678895249333312,
+        "login": 0.0
+       }
+      },
+      "urgency": {
+       "type": "score",
+       "score": 1.0,
+       "confidence": 0.6731797177060748,
+       "probabilities": {
+        "0": 0.2340127886668428,
+        "1": 0.6731797177060748,
+        "2": 0.09280749362708245
+       },
+       "legend": {
+        "0": "low",
+        "1": "medium",
+        "2": "high"
+       }
+      }
+     },
+     "usage": {
+      "input_tokens": 189,
+      "output_tokens": 0
+     }
+    }
+   ]
+  },
+  "invoice": {
+   "ms": 1529.6,
+   "answers": [
+    {
+     "answers": {
+      "payee": {
+       "type": "text",
+       "text": "ACME SA",
+       "span": [
+        0,
+        7
+       ],
+       "found": 0.9973788124542537
+      },
+      "total": {
+       "type": "number",
+       "number": 1234.5,
+       "span": [
+        36,
+        48
+       ],
+       "found": 1.0,
+       "text": "1 234,50 EUR",
+       "unit": "EUR"
+      },
+      "due": {
+       "type": "date",
+       "date": "2026-04-03",
+       "span": [
+        60,
+        70
+       ],
+       "found": 1.0,
+       "text": "03/04/2026"
+      },
+      "vat": {
+       "type": "number",
+       "number": null,
+       "span": null,
+       "found": 0.0,
+       "text": null,
+       "unit": null
+      }
+     },
+     "usage": {
+      "input_tokens": 174,
+      "output_tokens": 0
+     }
+    }
+   ]
+  },
+  "parcels": {
+   "ms": 1095.6,
+   "answers": [
+    {
+     "answers": {
+      "team": {
+       "type": "choice",
+       "choice": "shipping",
+       "confidence": 0.9922901075799516,
+       "probabilities": {
+        "billing": 0.001740874101194604,
+        "shipping": 0.9922901075799516,
+        "technical": 0.005969018318853773
+       }
+      }
+     },
+     "usage": {
+      "input_tokens": 59,
+      "output_tokens": 0
+     }
+    },
+    {
+     "answers": {
+      "team": {
+       "type": "choice",
+       "choice": "technical",
+       "confidence": 0.993853894049394,
+       "probabilities": {
+        "billing": 0.0025057183912934196,
+        "shipping": 0.003640387559312685,
+        "technical": 0.993853894049394
+       }
+      }
+     },
+     "usage": {
+      "input_tokens": 57,
+      "output_tokens": 0
+     }
+    }
+   ]
+  },
+  "picture": {
+   "ms": 7172.9,
+   "answers": [
+    {
+     "answers": {
+      "cats": {
+       "type": "number",
+       "number": 2.0,
+       "interval": [
+        2.0,
+        2.0
+       ],
+       "unit": null
+      },
+      "remote": {
+       "type": "box",
+       "box": {
+        "top": 0.155,
+        "bottom": 0.244,
+        "left": 0.063,
+        "right": 0.276
+       },
+       "found": 1.0,
+       "confidence": 0.9846427841522876
+      },
+      "every_cat": {
+       "type": "boxes",
+       "boxes": [
+        {
+         "box": {
+          "top": 0.114,
+          "bottom": 0.987,
+          "left": 0.019,
+          "right": 0.497
+         },
+         "found": 1.0,
+         "confidence": 0.9977011494252873
+        },
+        {
+         "box": {
+          "top": 0.053,
+          "bottom": 0.777,
+          "left": 0.539,
+          "right": 0.999
+         },
+         "found": 0.9942124389521938,
+         "confidence": 0.9977011494252873
+        }
+       ],
+       "count": 2,
+       "at_least": false,
+       "presence": [
+        1.0,
+        0.9942124389521938,
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "usage": {
+      "input_tokens": 606,
+      "output_tokens": 0
+     }
+    }
+   ]
+  }
+ },
+ "runs": {
+  "CPU": {
+   "device": "CPU",
+   "requests": {
+    "ticket": {
+     "firstMs": 4088.8,
+     "medianMs": 816.0,
+     "minMs": 705.1,
+     "questions": {
+      "refund": {
+       "ok": true,
+       "maxDrift": 2.823090610415413e-05,
+       "diffs": [],
+       "answer": {
+        "type": "noul",
+        "noul": 0.9968748567114749
+       }
+      },
+      "team": {
+       "ok": true,
+       "maxDrift": 0.003021096917503574,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "billing",
+        "confidence": 0.7123070111478313,
+        "probabilities": {
+         "billing": 0.7123070111478313,
+         "shipping": 0.2414344433124157,
+         "technical": 0.0462585455397529
+        }
+       }
+      },
+      "topics": {
+       "ok": true,
+       "maxDrift": 0.007977250535065261,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choices": [
+         "billing",
+         "delivery"
+        ],
+        "probabilities": {
+         "billing": 0.935064315097857,
+         "delivery": 0.963358633826281,
+         "login": 0.0
+        }
+       }
+      },
+      "urgency": {
+       "ok": true,
+       "maxDrift": 0.004825083211037445,
+       "diffs": [],
+       "answer": {
+        "type": "score",
+        "score": 1.0,
+        "confidence": 0.6689835061447383,
+        "probabilities": {
+         "0": 0.23883787187788025,
+         "1": 0.6689835061447383,
+         "2": 0.09217862197738147
+        },
+        "legend": {
+         "0": "low",
+         "1": "medium",
+         "2": "high"
+        }
+       }
+      }
+     },
+     "ok": 4,
+     "of": 4
+    },
+    "invoice": {
+     "firstMs": 697.8,
+     "medianMs": 639.0,
+     "minMs": 626.2,
+     "questions": {
+      "payee": {
+       "ok": true,
+       "maxDrift": 5.269893884862764e-05,
+       "diffs": [],
+       "answer": {
+        "type": "text",
+        "text": "ACME SA",
+        "span": [
+         0,
+         7
+        ],
+        "found": 0.9973261135154051
+       }
+      },
+      "total": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": 1234.5,
+        "span": [
+         36,
+         48
+        ],
+        "found": 1.0,
+        "text": "1 234,50 EUR",
+        "unit": "EUR"
+       }
+      },
+      "due": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "date",
+        "date": "2026-04-03",
+        "span": [
+         60,
+         70
+        ],
+        "found": 1.0,
+        "text": "03/04/2026"
+       }
+      },
+      "vat": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": null,
+        "span": null,
+        "found": 0.0,
+        "text": null,
+        "unit": null
+       }
+      }
+     },
+     "ok": 4,
+     "of": 4
+    },
+    "parcels": {
+     "firstMs": 620.2,
+     "medianMs": 603.2,
+     "minMs": 598.7,
+     "questions": {
+      "team": {
+       "ok": true,
+       "maxDrift": 0.00046489814317630246,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "shipping",
+        "confidence": 0.9918809606667262,
+        "probabilities": {
+         "billing": 0.0016851228712436949,
+         "shipping": 0.9918809606667262,
+         "technical": 0.006433916462030075
+        }
+       }
+      },
+      "team#1": {
+       "ok": true,
+       "maxDrift": 0.00020162778795995706,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "technical",
+        "confidence": 0.9940555218373539,
+        "probabilities": {
+         "billing": 0.00240650493502705,
+         "shipping": 0.003537973227618992,
+         "technical": 0.9940555218373539
+        }
+       }
+      }
+     },
+     "ok": 2,
+     "of": 2
+    },
+    "picture": {
+     "firstMs": 5154.6,
+     "medianMs": 2635.1,
+     "minMs": 2514.7,
+     "questions": {
+      "cats": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": 2.0,
+        "interval": [
+         2.0,
+         2.0
+        ],
+        "unit": null
+       }
+      },
+      "remote": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "box",
+        "box": {
+         "top": 0.155,
+         "bottom": 0.244,
+         "left": 0.063,
+         "right": 0.276
+        },
+        "found": 1.0,
+        "confidence": 0.9846427841522876
+       }
+      },
+      "every_cat": {
+       "ok": true,
+       "maxDrift": 7.824807815093315e-05,
+       "diffs": [],
+       "answer": {
+        "type": "boxes",
+        "boxes": [
+         {
+          "box": {
+           "top": 0.114,
+           "bottom": 0.987,
+           "left": 0.019,
+           "right": 0.497
+          },
+          "found": 1.0,
+          "confidence": 0.9977011494252873
+         },
+         {
+          "box": {
+           "top": 0.053,
+           "bottom": 0.777,
+           "left": 0.539,
+           "right": 0.999
+          },
+          "found": 0.9941341908740429,
+          "confidence": 0.9977011494252873
+         }
+        ],
+        "count": 2,
+        "at_least": false,
+        "presence": [
+         1.0,
+         0.9941341908740429,
+         0.0,
+         0.0
+        ]
+       }
+      }
+     },
+     "ok": 3,
+     "of": 3
+    }
+   },
+   "loadS": 1.7,
+   "ok": 13,
+   "of": 13
+  },
+  "GPU.0": {
+   "device": "GPU.0",
+   "requests": {
+    "ticket": {
+     "firstMs": 17606.3,
+     "medianMs": 458.4,
+     "minMs": 378.1,
+     "questions": {
+      "refund": {
+       "ok": true,
+       "maxDrift": 5.8013875502083145e-05,
+       "diffs": [],
+       "answer": {
+        "type": "noul",
+        "noul": 0.9969611014930811
+       }
+      },
+      "team": {
+       "ok": true,
+       "maxDrift": 0.002062054504198857,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "billing",
+        "confidence": 0.7087764960013688,
+        "probabilities": {
+         "billing": 0.7087764960013688,
+         "shipping": 0.24391747878721656,
+         "technical": 0.04730602521141464
+        }
+       }
+      },
+      "topics": {
+       "ok": true,
+       "maxDrift": 0.005994497547267108,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choices": [
+         "billing",
+         "delivery"
+        ],
+        "probabilities": {
+         "billing": 0.9370470680856552,
+         "delivery": 0.9636211268349194,
+         "login": 0.0
+        }
+       }
+      },
+      "urgency": {
+       "ok": true,
+       "maxDrift": 0.0013306011086102743,
+       "diffs": [],
+       "answer": {
+        "type": "score",
+        "score": 1.0,
+        "confidence": 0.6718491165974645,
+        "probabilities": {
+         "0": 0.23442838993802734,
+         "1": 0.6718491165974645,
+         "2": 0.09372249346450819
+        },
+        "legend": {
+         "0": "low",
+         "1": "medium",
+         "2": "high"
+        }
+       }
+      }
+     },
+     "ok": 4,
+     "of": 4
+    },
+    "invoice": {
+     "firstMs": 433.6,
+     "medianMs": 455.9,
+     "minMs": 426.2,
+     "questions": {
+      "payee": {
+       "ok": true,
+       "maxDrift": 0.0001321707625756563,
+       "diffs": [],
+       "answer": {
+        "type": "text",
+        "text": "ACME SA",
+        "span": [
+         0,
+         7
+        ],
+        "found": 0.9972466416916781
+       }
+      },
+      "total": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": 1234.5,
+        "span": [
+         36,
+         48
+        ],
+        "found": 1.0,
+        "text": "1 234,50 EUR",
+        "unit": "EUR"
+       }
+      },
+      "due": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "date",
+        "date": "2026-04-03",
+        "span": [
+         60,
+         70
+        ],
+        "found": 1.0,
+        "text": "03/04/2026"
+       }
+      },
+      "vat": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": null,
+        "span": null,
+        "found": 0.0,
+        "text": null,
+        "unit": null
+       }
+      }
+     },
+     "ok": 4,
+     "of": 4
+    },
+    "parcels": {
+     "firstMs": 330.8,
+     "medianMs": 320.0,
+     "minMs": 317.7,
+     "questions": {
+      "team": {
+       "ok": true,
+       "maxDrift": 0.0003431780549142775,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "shipping",
+        "confidence": 0.9919967502736493,
+        "probabilities": {
+         "billing": 0.0016910533525825939,
+         "shipping": 0.9919967502736493,
+         "technical": 0.00631219637376805
+        }
+       }
+      },
+      "team#1": {
+       "ok": true,
+       "maxDrift": 6.083596693582088e-05,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "technical",
+        "confidence": 0.9939099385360596,
+        "probabilities": {
+         "billing": 0.0024448824243575988,
+         "shipping": 0.003645179039582896,
+         "technical": 0.9939099385360596
+        }
+       }
+      }
+     },
+     "ok": 2,
+     "of": 2
+    },
+    "picture": {
+     "firstMs": 9418.4,
+     "medianMs": 2351.7,
+     "minMs": 2229.4,
+     "questions": {
+      "cats": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": 2.0,
+        "interval": [
+         2.0,
+         2.0
+        ],
+        "unit": null
+       }
+      },
+      "remote": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "box",
+        "box": {
+         "top": 0.155,
+         "bottom": 0.244,
+         "left": 0.063,
+         "right": 0.276
+        },
+        "found": 1.0,
+        "confidence": 0.9846427841522876
+       }
+      },
+      "every_cat": {
+       "ok": true,
+       "maxDrift": 0.0010000000000000009,
+       "diffs": [],
+       "answer": {
+        "type": "boxes",
+        "boxes": [
+         {
+          "box": {
+           "top": 0.114,
+           "bottom": 0.987,
+           "left": 0.02,
+           "right": 0.497
+          },
+          "found": 1.0,
+          "confidence": 0.9977011494252873
+         },
+         {
+          "box": {
+           "top": 0.053,
+           "bottom": 0.777,
+           "left": 0.539,
+           "right": 0.999
+          },
+          "found": 0.9943084013955403,
+          "confidence": 0.9977011494252873
+         }
+        ],
+        "count": 2,
+        "at_least": false,
+        "presence": [
+         1.0,
+         0.9943084013955403,
+         0.0,
+         0.0
+        ]
+       }
+      }
+     },
+     "ok": 3,
+     "of": 3
+    }
+   },
+   "loadS": 1.3,
+   "ok": 13,
+   "of": 13
+  },
+  "NPU": {
+   "device": "NPU",
+   "requests": {
+    "ticket": {
+     "firstMs": 64906.7,
+     "medianMs": 455.5,
+     "minMs": 443.5,
+     "questions": {
+      "refund": {
+       "ok": true,
+       "maxDrift": 5.40577829745148e-05,
+       "diffs": [],
+       "answer": {
+        "type": "noul",
+        "noul": 0.9969571454005536
+       }
+      },
+      "team": {
+       "ok": true,
+       "maxDrift": 0.004437551915883353,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "billing",
+        "confidence": 0.7058629371469816,
+        "probabilities": {
+         "billing": 0.7058629371469816,
+         "shipping": 0.24664236652576402,
+         "technical": 0.04749469632725434
+        }
+       }
+      },
+      "topics": {
+       "ok": true,
+       "maxDrift": 0.0075313437086816926,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choices": [
+         "billing",
+         "delivery"
+        ],
+        "probabilities": {
+         "billing": 0.9355102219242406,
+         "delivery": 0.9640438435149286,
+         "login": 0.0
+        }
+       }
+      },
+      "urgency": {
+       "ok": true,
+       "maxDrift": 0.0022357840665669093,
+       "diffs": [],
+       "answer": {
+        "type": "score",
+        "score": 1.0,
+        "confidence": 0.6750468645309923,
+        "probabilities": {
+         "0": 0.2317770046002759,
+         "1": 0.6750468645309923,
+         "2": 0.09317613086873178
+        },
+        "legend": {
+         "0": "low",
+         "1": "medium",
+         "2": "high"
+        }
+       }
+      }
+     },
+     "ok": 4,
+     "of": 4
+    },
+    "invoice": {
+     "firstMs": 470.5,
+     "medianMs": 488.3,
+     "minMs": 475.1,
+     "questions": {
+      "payee": {
+       "ok": true,
+       "maxDrift": 8.025351379659096e-05,
+       "diffs": [],
+       "answer": {
+        "type": "text",
+        "text": "ACME SA",
+        "span": [
+         0,
+         7
+        ],
+        "found": 0.9972985589404572
+       }
+      },
+      "total": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": 1234.5,
+        "span": [
+         36,
+         48
+        ],
+        "found": 1.0,
+        "text": "1 234,50 EUR",
+        "unit": "EUR"
+       }
+      },
+      "due": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "date",
+        "date": "2026-04-03",
+        "span": [
+         60,
+         70
+        ],
+        "found": 1.0,
+        "text": "03/04/2026"
+       }
+      },
+      "vat": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": null,
+        "span": null,
+        "found": 0.0,
+        "text": null,
+        "unit": null
+       }
+      }
+     },
+     "ok": 4,
+     "of": 4
+    },
+    "parcels": {
+     "firstMs": 1001.5,
+     "medianMs": 925.2,
+     "minMs": 915.7,
+     "questions": {
+      "team": {
+       "ok": true,
+       "maxDrift": 0.00044397215528859963,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "shipping",
+        "confidence": 0.9918742051643256,
+        "probabilities": {
+         "billing": 0.0017128043615321166,
+         "shipping": 0.9918742051643256,
+         "technical": 0.006412990474142372
+        }
+       }
+      },
+      "team#1": {
+       "ok": true,
+       "maxDrift": 6.897683291456425e-05,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "technical",
+        "confidence": 0.9938955345745774,
+        "probabilities": {
+         "billing": 0.0024367415583788554,
+         "shipping": 0.0036677238670439513,
+         "technical": 0.9938955345745774
+        }
+       }
+      }
+     },
+     "ok": 2,
+     "of": 2
+    },
+    "picture": {
+     "firstMs": 67365.8,
+     "medianMs": 3746.1,
+     "minMs": 3648.2,
+     "questions": {
+      "cats": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": 2.0,
+        "interval": [
+         2.0,
+         2.0
+        ],
+        "unit": null
+       }
+      },
+      "remote": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "box",
+        "box": {
+         "top": 0.155,
+         "bottom": 0.244,
+         "left": 0.063,
+         "right": 0.276
+        },
+        "found": 1.0,
+        "confidence": 0.9846427841522876
+       }
+      },
+      "every_cat": {
+       "ok": true,
+       "maxDrift": 0.00016939226560275245,
+       "diffs": [],
+       "answer": {
+        "type": "boxes",
+        "boxes": [
+         {
+          "box": {
+           "top": 0.114,
+           "bottom": 0.987,
+           "left": 0.019,
+           "right": 0.497
+          },
+          "found": 1.0,
+          "confidence": 0.9977011494252873
+         },
+         {
+          "box": {
+           "top": 0.053,
+           "bottom": 0.777,
+           "left": 0.539,
+           "right": 0.999
+          },
+          "found": 0.9943818312177966,
+          "confidence": 0.9977011494252873
+         }
+        ],
+        "count": 2,
+        "at_least": false,
+        "presence": [
+         1.0,
+         0.9943818312177966,
+         0.0,
+         0.0
+        ]
+       }
+      }
+     },
+     "ok": 3,
+     "of": 3
+    }
+   },
+   "loadS": 1.4,
+   "ok": 13,
+   "of": 13
+  },
+  "GPU.1": {
+   "device": "GPU.1",
+   "requests": {
+    "ticket": {
+     "firstMs": 14373.8,
+     "medianMs": 2530.2,
+     "minMs": 2528.7,
+     "questions": {
+      "refund": {
+       "ok": true,
+       "maxDrift": 5.799335165612707e-05,
+       "diffs": [],
+       "answer": {
+        "type": "noul",
+        "noul": 0.9969610809692352
+       }
+      },
+      "team": {
+       "ok": true,
+       "maxDrift": 0.002061468970997557,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "billing",
+        "confidence": 0.7087775786264744,
+        "probabilities": {
+         "billing": 0.7087775786264744,
+         "shipping": 0.24391698169531226,
+         "technical": 0.04730543967821334
+        }
+       }
+      },
+      "topics": {
+       "ok": true,
+       "maxDrift": 0.005994778001173762,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choices": [
+         "billing",
+         "delivery"
+        ],
+        "probabilities": {
+         "billing": 0.9370467876317485,
+         "delivery": 0.9636210203986537,
+         "login": 0.0
+        }
+       }
+      },
+      "urgency": {
+       "ok": true,
+       "maxDrift": 0.0013304891536093377,
+       "diffs": [],
+       "answer": {
+        "type": "score",
+        "score": 1.0,
+        "confidence": 0.6718492285524654,
+        "probabilities": {
+         "0": 0.23442926483706128,
+         "1": 0.6718492285524654,
+         "2": 0.09372150661047332
+        },
+        "legend": {
+         "0": "low",
+         "1": "medium",
+         "2": "high"
+        }
+       }
+      }
+     },
+     "ok": 4,
+     "of": 4
+    },
+    "invoice": {
+     "firstMs": 3221.3,
+     "medianMs": 2523.9,
+     "minMs": 2504.5,
+     "questions": {
+      "payee": {
+       "ok": true,
+       "maxDrift": 0.0001321707625756563,
+       "diffs": [],
+       "answer": {
+        "type": "text",
+        "text": "ACME SA",
+        "span": [
+         0,
+         7
+        ],
+        "found": 0.9972466416916781
+       }
+      },
+      "total": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": 1234.5,
+        "span": [
+         36,
+         48
+        ],
+        "found": 1.0,
+        "text": "1 234,50 EUR",
+        "unit": "EUR"
+       }
+      },
+      "due": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "date",
+        "date": "2026-04-03",
+        "span": [
+         60,
+         70
+        ],
+        "found": 1.0,
+        "text": "03/04/2026"
+       }
+      },
+      "vat": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": null,
+        "span": null,
+        "found": 0.0,
+        "text": null,
+        "unit": null
+       }
+      }
+     },
+     "ok": 4,
+     "of": 4
+    },
+    "parcels": {
+     "firstMs": 4563.2,
+     "medianMs": 4113.4,
+     "minMs": 4103.9,
+     "questions": {
+      "team": {
+       "ok": true,
+       "maxDrift": 0.0003431110865584853,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "shipping",
+        "confidence": 0.9919968363888428,
+        "probabilities": {
+         "billing": 0.0016910342057450027,
+         "shipping": 0.9919968363888428,
+         "technical": 0.006312129405412258
+        }
+       }
+      },
+      "team#1": {
+       "ok": true,
+       "maxDrift": 6.0853288353995665e-05,
+       "diffs": [],
+       "answer": {
+        "type": "choice",
+        "choice": "technical",
+        "confidence": 0.9939099842820067,
+        "probabilities": {
+         "billing": 0.002444865102939424,
+         "shipping": 0.0036451506150539095,
+         "technical": 0.9939099842820067
+        }
+       }
+      }
+     },
+     "ok": 2,
+     "of": 2
+    },
+    "picture": {
+     "firstMs": 19105.7,
+     "medianMs": 11234.4,
+     "minMs": 11222.7,
+     "questions": {
+      "cats": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "number",
+        "number": 2.0,
+        "interval": [
+         2.0,
+         2.0
+        ],
+        "unit": null
+       }
+      },
+      "remote": {
+       "ok": true,
+       "maxDrift": 0.0,
+       "diffs": [],
+       "answer": {
+        "type": "box",
+        "box": {
+         "top": 0.155,
+         "bottom": 0.244,
+         "left": 0.063,
+         "right": 0.276
+        },
+        "found": 1.0,
+        "confidence": 0.9846427841522876
+       }
+      },
+      "every_cat": {
+       "ok": true,
+       "maxDrift": 0.0010000000000000009,
+       "diffs": [],
+       "answer": {
+        "type": "boxes",
+        "boxes": [
+         {
+          "box": {
+           "top": 0.114,
+           "bottom": 0.987,
+           "left": 0.02,
+           "right": 0.497
+          },
+          "found": 1.0,
+          "confidence": 0.9977011494252873
+         },
+         {
+          "box": {
+           "top": 0.053,
+           "bottom": 0.777,
+           "left": 0.539,
+           "right": 0.999
+          },
+          "found": 0.9943085143896633,
+          "confidence": 0.9977011494252873
+         }
+        ],
+        "count": 2,
+        "at_least": false,
+        "presence": [
+         1.0,
+         0.9943085143896633,
+         0.0,
+         0.0
+        ]
+       }
+      }
+     },
+     "ok": 3,
+     "of": 3
+    }
+   },
+   "loadS": 1.5,
+   "ok": 13,
+   "of": 13
+  }
+ }
+}

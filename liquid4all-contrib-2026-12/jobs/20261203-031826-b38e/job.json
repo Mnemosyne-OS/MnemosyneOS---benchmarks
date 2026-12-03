@@ -1,0 +1,38 @@
+{
+  "id": "20261203-031826-b38e",
+  "name": "d1-2B OpenVINO answers on CPU/Arc/NPU (PR #114)",
+  "command": "<venvs>/d1-pr114/Scripts/python.exe -I <work>/onnx-export-pr114-bench/d1_ov_compare.py --repo <work>/onnx-export-pr114 --export <work>/onnx-export-pr114-bench/exports/d1-2B-OpenVINO --devices CPU,GPU.0,NPU,GPU.1 --repeat 5 --out metrics.json",
+  "shell": "auto",
+  "cwd": "<notes>",
+  "needs": [
+    "cpu",
+    "arc",
+    "npu",
+    "nvidia"
+  ],
+  "measures": true,
+  "priority": 0,
+  "timeoutMs": 43200000,
+  "collect": [
+    "metrics.json"
+  ],
+  "envNames": [],
+  "submittedBy": "claude (agent session)",
+  "note": "Does d1-2B int8 from onnx-export#114 give the float32 reference's answers on the Intel NPU and the Arc, which the PR could not run?",
+  "series": "d1-openvino",
+  "tags": {},
+  "after": [
+    "20261203-031638-6072"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-03T07:18:26.709Z",
+  "startedAt": "2026-12-03T07:36:11.520Z",
+  "endedAt": "2026-12-03T07:43:31.584Z",
+  "exitCode": 0,
+  "error": null,
+  "notified": true,
+  "retryOf": null,
+  "artifacts": [
+    "metrics.json"
+  ]
+}

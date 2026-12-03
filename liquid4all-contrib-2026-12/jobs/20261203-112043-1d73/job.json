@@ -1,0 +1,33 @@
+{
+  "id": "20261203-112043-1d73",
+  "name": "chat_template format_arg_value round trip (docs#130)",
+  "command": "python -I <work>/docs130/escape_roundtrip.py <work>/docs130/dl/chat_template.jinja --json escape.json",
+  "shell": "auto",
+  "cwd": "<work>\\docs130\\run-escape",
+  "needs": [
+    "checks"
+  ],
+  "measures": false,
+  "priority": 0,
+  "timeoutMs": 1200000,
+  "collect": [
+    "escape.json"
+  ],
+  "envNames": [],
+  "submittedBy": "claude (agent session)",
+  "note": null,
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-03T15:20:43.140Z",
+  "startedAt": "2026-12-03T15:20:43.637Z",
+  "endedAt": "2026-12-03T15:20:48.252Z",
+  "exitCode": 0,
+  "error": null,
+  "notified": true,
+  "retryOf": null,
+  "artifacts": [
+    "escape.json"
+  ]
+}

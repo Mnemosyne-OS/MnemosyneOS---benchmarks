@@ -1,0 +1,23 @@
+benchq: job 20261203-053730-21b8 "LFM2.5-8B tool-call format drift, 20 samples per cell (docs#130)"
+benchq: cwd <work>\docs130\run-full
+benchq: $ python -I <work>/docs130/toolcall_drift.py --server "<llamacpp>/b12774/llama-server.exe" --model <models>/LiquidAI__LFM2.5-8B-A1B-GGUF/49c148317070/LFM2.5-8B-A1B-Q4_K_M.gguf --template <work>/docs130/dl/chat_template.jinja --samples 20
+benchq: started 2026-12-03T09:49:01.408Z
+
+server up; <|tool_call_start|> tokenizes to [124905]
+special ids: {124905: '<|tool_call_start|>', 124906: '<|tool_call_end|>', 124900: '<|im_end|>', 124899: '<|im_start|>'}
+repo-explore         stock      {'pythonic': 18, 'prose': 2}
+repo-explore         directive  {'pythonic': 15, 'json': 1, 'prose': 4}
+weather              stock      {'pythonic': 20}
+weather              directive  {'pythonic': 19, 'bare-pythonic': 1}
+message-apostrophe   stock      {'pythonic': 20}
+message-apostrophe   directive  {'pythonic': 13, 'bare-pythonic': 6, 'prose': 1}
+search               stock      {'pythonic': 20}
+search               directive  {'pythonic': 19, 'json': 1}
+calendar-list-arg    stock      {'pythonic': 20}
+calendar-list-arg    directive  {'pythonic': 19, 'json': 1}
+no-tool-needed       stock      {'prose': 20}
+no-tool-needed       directive  {'prose': 20}
+stock: well-formed tool call in 98/100 requests that need one
+directive: well-formed tool call in 85/100 requests that need one
+
+benchq: ended 2026-12-03T10:46:06.755Z code=0 signal=null

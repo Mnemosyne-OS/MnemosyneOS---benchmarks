@@ -1,0 +1,19 @@
+benchq: job 20261203-053353-86a5 "d1-infer CLI ticket --repeat 10 on CPU/Arc/NPU (PR #114)"
+benchq: cwd <work>\onnx-export-pr114
+benchq: $ for d in CPU GPU NPU; do echo "== $d"; <venvs>/d1-pr114/Scripts/d1-infer.exe --model <work>/onnx-export-pr114-bench/exports/d1-2B-OpenVINO --request samples/d1/ticket.json --device $d --repeat 10 2>&1 | grep -E "^(INFO|Trace|.*Error)"; done
+benchq: started 2026-12-03T09:37:08.958Z
+
+== CPU
+INFO:liquidonnx.d1.infer:<work>/onnx-export-pr114-bench/exports/d1-2B-OpenVINO: openvino on CPU
+INFO:liquidonnx.d1.infer:first call: 2771.0 ms
+INFO:liquidonnx.d1.infer:10 more calls: 933.7 ms each
+== GPU
+INFO:liquidonnx.d1.infer:<work>/onnx-export-pr114-bench/exports/d1-2B-OpenVINO: openvino on GPU
+INFO:liquidonnx.d1.infer:first call: 3995.3 ms
+INFO:liquidonnx.d1.infer:10 more calls: 391.1 ms each
+== NPU
+INFO:liquidonnx.d1.infer:<work>/onnx-export-pr114-bench/exports/d1-2B-OpenVINO: openvino on NPU
+INFO:liquidonnx.d1.infer:first call: 4040.4 ms
+INFO:liquidonnx.d1.infer:10 more calls: 423.4 ms each
+
+benchq: ended 2026-12-03T09:38:12.296Z code=0 signal=null
