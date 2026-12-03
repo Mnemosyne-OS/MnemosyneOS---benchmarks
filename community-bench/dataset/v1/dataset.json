@@ -1,0 +1,443 @@
+{
+ "id": "mnemo-community-bench",
+ "version": "1",
+ "license": "CC0-1.0",
+ "note": "Every name, place, company and number in this file is fictional.",
+ "speed": {
+  "runsPerCase": 3,
+  "cases": [
+   {
+    "id": "short",
+    "prompt": "Write a short, friendly paragraph describing a quiet morning in a small lakeside town.",
+    "maxTokens": 200
+   },
+   {
+    "id": "long",
+    "prompt": "Here are some notes:\n[2025-01-01] Met Sven at the old cinema; we talked about the guest room curtains for a while and agreed to catch up next month.\n[2025-01-02] Long walk past the community garden today. Thought about the photo album and about calling Oskar.\n[2025-01-08] Kalle recommended the swimming pool for a quiet afternoon. Bring the guest room curtains next time.\n[2025-01-09] Saw Quentin at the market hall. They asked whether we still have the board game; I think it is in the attic.\n[2025-01-12] Petra recommended the train station for a quiet afternoon. Bring new running shoes next time.\n[2025-01-13] Long walk past the market hall today. Thought about new running shoes and about calling Bram.\n[2025-01-14] Booked the dentist for Ilse: Dr. Varga at the Linden Street clinic, appointment on 3 March at 9:40.\n[2025-01-15] Saw Sven at the old cinema. They asked whether we still have two folding chairs; I think it is in the attic.\n[2025-01-16] Saw Oskar at the hardware store. They asked whether we still have the guest room curtains; I think it is in the attic.\n[2025-01-20] The Wi-Fi password for the cabin at Lake Orrin is \"heron-74-slate\". Tobias changed it last autumn.\n[2025-01-21] Matteo recommended the community garden for a quiet afternoon. Bring two folding chairs next time.\n[2025-01-22] Jory recommended the bakery on Quay Road for a quiet afternoon. Bring the board game next time.\n[2025-01-28] Saw Matteo at the swimming pool. They asked whether we still have new running shoes; I think it is in the attic.\n[2025-02-02] Lent my green bicycle pump to Marguerite from the third floor. She said she would bring it back after her trip to Calvi.\n[2025-02-07] Met Anouk at the old cinema; we talked about two folding chairs for a while and agreed to catch up next month.\n[2025-02-11] Rosalind recommended the bakery on Quay Road for a quiet afternoon. Bring the board game next time.\n[2025-02-11] Moved my desk at Peregrine Labs to room 214, next to the print room.\n[2025-02-14] Saw Oskar at the bakery on Quay Road. They asked whether we still have the camping stove; I think it is in the attic.\n[2025-02-16] Petra recommended the town hall for a quiet afternoon. Bring a jar of honey next time.\n[2025-02-19] Quote from Halvorsen Roofing for the garage roof: 4,380 euros, valid until the end of April.\n[2025-02-21] Saw Jory at the train station. They asked whether we still have two folding chairs; I think it is in the attic.\n[2025-02-23] Long walk past the hardware store today. Thought about the board game and about calling Petra.\n[2025-02-28] Need to pick up a birthday card from the swimming pool before Saturday. Sven said they close early.\n[2025-02-28] Saw Rosalind at the hardware store. They asked whether we still have two folding chairs; I think it is in the attic.\n[2025-03-01] Ilse is allergic to hazelnuts, not to almonds. Told the school canteen again.\n[2025-03-07] Saw Petra at the library annex. They asked whether we still have a birthday card; I think it is in the attic.\n[2025-03-09] Saw Quentin at the market hall. They asked whether we still have the spare keys; I think it is in the attic.\n[2025-03-09] The book club picked \"The Salt Orchard\" for April. Meeting at Ruth's place on the 17th.\n[2025-03-10] Reminder: Liesel is organising something at the town hall. Maybe offer the board game.\n[2025-03-13] Liesel recommended the library annex for a quiet afternoon. Bring two folding chairs next time.\n[2025-03-16] Need to pick up a jar of honey from the train station before Saturday. Quentin said they close early.\n[2025-03-18] Reminder: Viggo is organising something at the hardware store. Maybe offer the board game.\n[2025-03-20] Need to pick up printer ink from the market hall before Saturday. Liesel said they close early.\n[2025-03-22] Car insurance with Brightwater Mutual renews on 1 June. Policy number BM-55190-K.\n[2025-03-24] Nadia recommended the town hall for a quiet afternoon. Bring printer ink next time.\n[2025-03-27] Long walk past the climbing gym today. Thought about the guest room curtains and about calling Liesel.\n[2025-03-27] Reminder: Liesel is organising something at the hardware store. Maybe offer new running shoes.\n[2025-03-28] Long walk past the bakery on Quay Road today. Thought about a jar of honey and about calling Kalle.\n[2025-04-01] Saw Matteo at the town hall. They asked whether we still have the board game; I think it is in the attic.\n[2025-04-05] Reminder: Dariusz is organising something at the library annex. Maybe offer the spare keys.\n[2025-04-05] Tobias wants the anniversary dinner at Osteria Fenwick, not at the harbour place we tried last year.\n[2025-04-08] Saw Bram at the community garden. They asked whether we still have the photo album; I think it is in the attic.\n[2025-04-15] Need to pick up printer ink from the library annex before Saturday. Hanne said they close early.\n[2025-04-18] Saw Fenna at the climbing gym. They asked whether we still have the photo album; I think it is in the attic.\n[2025-04-18] Desk moved again at Peregrine Labs: now in room 309 on the quiet floor. Room 214 goes to the interns.\n[2025-04-20] Need to pick up a birthday card from the swimming pool before Saturday. Hanne said they close early.\n[2025-04-20] Reminder: Liesel is organising something at the town hall. Maybe offer the photo album.\n[2025-04-20] Need to pick up the photo album from the swimming pool before Saturday. Kalle said they close early.\n[2025-04-20] Need to pick up new running shoes from the hardware store before Saturday. Jory said they close early.\n[2025-04-21] Long walk past the library annex today. Thought about printer ink and about calling Kalle.\n[2025-04-24] Need to pick up printer ink from the bakery on Quay Road before Saturday. Matteo said they close early.\n[2025-04-24] Fenna recommended the market hall for a quiet afternoon. Bring a jar of honey next time.\n[2025-04-24] Met Matteo at the train station; we talked about the guest room curtains for a while and agreed to catch up next month.\n[2025-04-26] Saw Rosalind at the hardware store. They asked whether we still have the board game; I think it is in the attic.\n[2025-04-28] Need to pick up the camping stove from the market hall before Saturday. Fenna said they close early.\n[2025-05-01] Need to pick up the guest room curtains from the swimming pool before Saturday. Quentin said they close early.\n[2025-05-01] Met Talia at the old cinema; we talked about the photo album for a while and agreed to catch up next month.\n[2025-05-02] Need to pick up the guest room curtains from the bakery on Quay Road before Saturday. Hanne said they close early.\n[2025-05-02] Need to pick up the spare keys from the climbing gym before Saturday. Petra said they close early.\n[2025-05-02] Planted the tomato seedlings in the left bed. The variety is Cherokee Purple, from Odile's seed swap.\n[2025-05-05] Met Fenna at the community garden; we talked about new running shoes for a while and agreed to catch up next month.\n[2025-05-08] Saw Fenna at the town hall. They asked whether we still have the camping stove; I think it is in the attic.\n[2025-05-08] Met Fenna at the train station; we talked about the camping stove for a while and agreed to catch up next month.\n[2025-05-10] Need to pick up the guest room curtains from the train station before Saturday. Nadia said they close early.\n[2025-05-16] Saw Dariusz at the hardware store. They asked whether we still have new running shoes; I think it is in the attic.\n[2025-05-16] The plumber who fixed the boiler is called Benedek Szabo. He charged 160 euros and left his number on the fridge.\n[2025-05-19] Reminder: Gaspard is organising something at the old cinema. Maybe offer the board game.\n[2025-05-19] Need to pick up the board game from the swimming pool before Saturday. Bram said they close early.\n[2025-05-22] Reminder: Viggo is organising something at the library annex. Maybe offer the board game.\n[2025-05-24] Reminder: Jory is organising something at the train station. Maybe offer the board game.\n[2025-05-25] Saw Talia at the library annex. They asked whether we still have the photo album; I think it is in the attic.\n[2025-05-25] Reminder: Petra is organising something at the climbing gym. Maybe offer a jar of honey.\n\nWrite a short paragraph describing the kind of week these notes suggest.",
+    "maxTokens": 200
+   }
+  ]
+ },
+ "recall": {
+  "system": "You answer questions about the user's personal notes. Answer briefly, using only the notes. If a fact changed over time, give the latest value.",
+  "haystacks": {
+   "short": "[2025-01-03] Reminder: Liesel is organising something at the community garden. Maybe offer a birthday card.\n[2025-01-03] Long walk past the town hall today. Thought about two folding chairs and about calling Nadia.\n[2025-01-14] Booked the dentist for Ilse: Dr. Varga at the Linden Street clinic, appointment on 3 March at 9:40.\n[2025-01-15] Saw Kalle at the bakery on Quay Road. They asked whether we still have two folding chairs; I think it is in the attic.\n[2025-01-16] Dariusz recommended the climbing gym for a quiet afternoon. Bring the board game next time.\n[2025-01-18] Met Matteo at the old cinema; we talked about two folding chairs for a while and agreed to catch up next month.\n[2025-01-20] The Wi-Fi password for the cabin at Lake Orrin is \"heron-74-slate\". Tobias changed it last autumn.\n[2025-01-23] Need to pick up the camping stove from the climbing gym before Saturday. Nadia said they close early.\n[2025-01-24] Need to pick up new running shoes from the bakery on Quay Road before Saturday. Bram said they close early.\n[2025-01-27] Saw Matteo at the library annex. They asked whether we still have the board game; I think it is in the attic.\n[2025-02-02] Reminder: Viggo is organising something at the library annex. Maybe offer a birthday card.\n[2025-02-02] Lent my green bicycle pump to Marguerite from the third floor. She said she would bring it back after her trip to Calvi.\n[2025-02-03] Long walk past the town hall today. Thought about printer ink and about calling Nadia.\n[2025-02-11] Saw Cosima at the community garden. They asked whether we still have printer ink; I think it is in the attic.\n[2025-02-11] Moved my desk at Peregrine Labs to room 214, next to the print room.\n[2025-02-13] Bram recommended the swimming pool for a quiet afternoon. Bring the guest room curtains next time.\n[2025-02-15] Met Sven at the train station; we talked about the photo album for a while and agreed to catch up next month.\n[2025-02-16] Rosalind recommended the swimming pool for a quiet afternoon. Bring a birthday card next time.\n[2025-02-19] Quote from Halvorsen Roofing for the garage roof: 4,380 euros, valid until the end of April.\n[2025-03-01] Ilse is allergic to hazelnuts, not to almonds. Told the school canteen again.\n[2025-03-09] The book club picked \"The Salt Orchard\" for April. Meeting at Ruth's place on the 17th.\n[2025-03-10] Met Petra at the bakery on Quay Road; we talked about the camping stove for a while and agreed to catch up next month.\n[2025-03-14] Met Oskar at the hardware store; we talked about the board game for a while and agreed to catch up next month.\n[2025-03-15] Saw Matteo at the climbing gym. They asked whether we still have printer ink; I think it is in the attic.\n[2025-03-15] Need to pick up the guest room curtains from the town hall before Saturday. Liesel said they close early.\n[2025-03-15] Met Bram at the bakery on Quay Road; we talked about the spare keys for a while and agreed to catch up next month.\n[2025-03-18] Long walk past the community garden today. Thought about a jar of honey and about calling Viggo.\n[2025-03-19] Reminder: Dariusz is organising something at the swimming pool. Maybe offer the spare keys.\n[2025-03-19] Met Cosima at the swimming pool; we talked about two folding chairs for a while and agreed to catch up next month.\n[2025-03-21] Gaspard recommended the community garden for a quiet afternoon. Bring new running shoes next time.\n[2025-03-22] Car insurance with Brightwater Mutual renews on 1 June. Policy number BM-55190-K.\n[2025-03-24] Reminder: Quentin is organising something at the train station. Maybe offer a jar of honey.\n[2025-03-25] Met Liesel at the town hall; we talked about the spare keys for a while and agreed to catch up next month.\n[2025-04-01] Sven recommended the community garden for a quiet afternoon. Bring the camping stove next time.\n[2025-04-01] Kalle recommended the swimming pool for a quiet afternoon. Bring two folding chairs next time.\n[2025-04-02] Nadia recommended the old cinema for a quiet afternoon. Bring the photo album next time.\n[2025-04-04] Met Nadia at the old cinema; we talked about new running shoes for a while and agreed to catch up next month.\n[2025-04-05] Tobias wants the anniversary dinner at Osteria Fenwick, not at the harbour place we tried last year.\n[2025-04-10] Saw Matteo at the climbing gym. They asked whether we still have a birthday card; I think it is in the attic.\n[2025-04-14] Saw Elif at the town hall. They asked whether we still have new running shoes; I think it is in the attic.\n[2025-04-18] Met Hanne at the train station; we talked about the board game for a while and agreed to catch up next month.\n[2025-04-18] Desk moved again at Peregrine Labs: now in room 309 on the quiet floor. Room 214 goes to the interns.\n[2025-04-20] Quentin recommended the library annex for a quiet afternoon. Bring the spare keys next time.\n[2025-05-02] Planted the tomato seedlings in the left bed. The variety is Cherokee Purple, from Odile's seed swap.\n[2025-05-03] Met Petra at the library annex; we talked about a birthday card for a while and agreed to catch up next month.\n[2025-05-04] Long walk past the old cinema today. Thought about the board game and about calling Kalle.\n[2025-05-09] Elif recommended the hardware store for a quiet afternoon. Bring new running shoes next time.\n[2025-05-11] Reminder: Oskar is organising something at the market hall. Maybe offer the spare keys.\n[2025-05-16] The plumber who fixed the boiler is called Benedek Szabo. He charged 160 euros and left his number on the fridge.\n[2025-05-18] Talia recommended the community garden for a quiet afternoon. Bring the photo album next time.\n[2025-05-23] Anouk recommended the market hall for a quiet afternoon. Bring two folding chairs next time.\n[2025-05-28] Met Dariusz at the community garden; we talked about new running shoes for a while and agreed to catch up next month.",
+   "long": "[2025-01-01] Long walk past the climbing gym today. Thought about a jar of honey and about calling Rosalind.\n[2025-01-01] Long walk past the town hall today. Thought about a jar of honey and about calling Viggo.\n[2025-01-01] Elif recommended the climbing gym for a quiet afternoon. Bring the guest room curtains next time.\n[2025-01-02] Saw Gaspard at the train station. They asked whether we still have the spare keys; I think it is in the attic.\n[2025-01-02] Long walk past the train station today. Thought about the board game and about calling Fenna.\n[2025-01-02] Long walk past the market hall today. Thought about the spare keys and about calling Viggo.\n[2025-01-02] Reminder: Rosalind is organising something at the train station. Maybe offer new running shoes.\n[2025-01-04] Saw Jory at the bakery on Quay Road. They asked whether we still have the photo album; I think it is in the attic.\n[2025-01-05] Reminder: Fenna is organising something at the town hall. Maybe offer the camping stove.\n[2025-01-05] Long walk past the library annex today. Thought about the guest room curtains and about calling Quentin.\n[2025-01-05] Saw Dariusz at the hardware store. They asked whether we still have two folding chairs; I think it is in the attic.\n[2025-01-05] Long walk past the market hall today. Thought about the guest room curtains and about calling Petra.\n[2025-01-06] Saw Bram at the community garden. They asked whether we still have the board game; I think it is in the attic.\n[2025-01-06] Saw Quentin at the old cinema. They asked whether we still have a birthday card; I think it is in the attic.\n[2025-01-06] Saw Nadia at the library annex. They asked whether we still have the photo album; I think it is in the attic.\n[2025-01-07] Saw Cosima at the bakery on Quay Road. They asked whether we still have a jar of honey; I think it is in the attic.\n[2025-01-08] Saw Viggo at the community garden. They asked whether we still have the guest room curtains; I think it is in the attic.\n[2025-01-08] Bram recommended the climbing gym for a quiet afternoon. Bring the spare keys next time.\n[2025-01-09] Bram recommended the bakery on Quay Road for a quiet afternoon. Bring the spare keys next time.\n[2025-01-09] Saw Jory at the town hall. They asked whether we still have a jar of honey; I think it is in the attic.\n[2025-01-09] Met Gaspard at the bakery on Quay Road; we talked about two folding chairs for a while and agreed to catch up next month.\n[2025-01-09] Saw Anouk at the climbing gym. They asked whether we still have the photo album; I think it is in the attic.\n[2025-01-10] Reminder: Quentin is organising something at the train station. Maybe offer the photo album.\n[2025-01-10] Met Dariusz at the train station; we talked about printer ink for a while and agreed to catch up next month.\n[2025-01-10] Saw Jory at the climbing gym. They asked whether we still have the board game; I think it is in the attic.\n[2025-01-11] Saw Liesel at the climbing gym. They asked whether we still have a birthday card; I think it is in the attic.\n[2025-01-11] Need to pick up a birthday card from the train station before Saturday. Kalle said they close early.\n[2025-01-12] Saw Sven at the market hall. They asked whether we still have a birthday card; I think it is in the attic.\n[2025-01-12] Reminder: Quentin is organising something at the bakery on Quay Road. Maybe offer printer ink.\n[2025-01-13] Met Fenna at the market hall; we talked about two folding chairs for a while and agreed to catch up next month.\n[2025-01-13] Saw Elif at the market hall. They asked whether we still have the camping stove; I think it is in the attic.\n[2025-01-14] Liesel recommended the library annex for a quiet afternoon. Bring new running shoes next time.\n[2025-01-14] Sven recommended the bakery on Quay Road for a quiet afternoon. Bring the spare keys next time.\n[2025-01-14] Hanne recommended the climbing gym for a quiet afternoon. Bring printer ink next time.\n[2025-01-14] Booked the dentist for Ilse: Dr. Varga at the Linden Street clinic, appointment on 3 March at 9:40.\n[2025-01-15] Saw Fenna at the climbing gym. They asked whether we still have new running shoes; I think it is in the attic.\n[2025-01-15] Met Jory at the town hall; we talked about a birthday card for a while and agreed to catch up next month.\n[2025-01-15] Saw Hanne at the swimming pool. They asked whether we still have the photo album; I think it is in the attic.\n[2025-01-16] Saw Liesel at the market hall. They asked whether we still have the camping stove; I think it is in the attic.\n[2025-01-16] Long walk past the town hall today. Thought about new running shoes and about calling Matteo.\n[2025-01-16] Saw Talia at the market hall. They asked whether we still have printer ink; I think it is in the attic.\n[2025-01-16] Met Fenna at the town hall; we talked about new running shoes for a while and agreed to catch up next month.\n[2025-01-16] Met Hanne at the market hall; we talked about a birthday card for a while and agreed to catch up next month.\n[2025-01-17] Saw Matteo at the market hall. They asked whether we still have a jar of honey; I think it is in the attic.\n[2025-01-17] Met Viggo at the market hall; we talked about a birthday card for a while and agreed to catch up next month.\n[2025-01-17] Reminder: Cosima is organising something at the community garden. Maybe offer new running shoes.\n[2025-01-17] Long walk past the market hall today. Thought about the board game and about calling Fenna.\n[2025-01-19] Saw Elif at the bakery on Quay Road. They asked whether we still have the spare keys; I think it is in the attic.\n[2025-01-19] Need to pick up the guest room curtains from the community garden before Saturday. Gaspard said they close early.\n[2025-01-19] Dariusz recommended the swimming pool for a quiet afternoon. Bring the board game next time.\n[2025-01-19] Saw Oskar at the hardware store. They asked whether we still have the guest room curtains; I think it is in the attic.\n[2025-01-19] Met Viggo at the town hall; we talked about the guest room curtains for a while and agreed to catch up next month.\n[2025-01-19] Saw Cosima at the community garden. They asked whether we still have two folding chairs; I think it is in the attic.\n[2025-01-20] Met Cosima at the market hall; we talked about the camping stove for a while and agreed to catch up next month.\n[2025-01-20] The Wi-Fi password for the cabin at Lake Orrin is \"heron-74-slate\". Tobias changed it last autumn.\n[2025-01-21] Met Quentin at the climbing gym; we talked about new running shoes for a while and agreed to catch up next month.\n[2025-01-21] Saw Anouk at the train station. They asked whether we still have the photo album; I think it is in the attic.\n[2025-01-22] Met Petra at the train station; we talked about printer ink for a while and agreed to catch up next month.\n[2025-01-22] Reminder: Anouk is organising something at the old cinema. Maybe offer the board game.\n[2025-01-22] Petra recommended the community garden for a quiet afternoon. Bring the guest room curtains next time.\n[2025-01-22] Saw Oskar at the town hall. They asked whether we still have a birthday card; I think it is in the attic.\n[2025-01-23] Long walk past the town hall today. Thought about printer ink and about calling Elif.\n[2025-01-23] Talia recommended the train station for a quiet afternoon. Bring the guest room curtains next time.\n[2025-01-23] Need to pick up two folding chairs from the hardware store before Saturday. Cosima said they close early.\n[2025-01-23] Met Bram at the hardware store; we talked about the camping stove for a while and agreed to catch up next month.\n[2025-01-23] Met Cosima at the community garden; we talked about the board game for a while and agreed to catch up next month.\n[2025-01-24] Reminder: Rosalind is organising something at the town hall. Maybe offer the guest room curtains.\n[2025-01-24] Reminder: Viggo is organising something at the swimming pool. Maybe offer a birthday card.\n[2025-01-24] Matteo recommended the market hall for a quiet afternoon. Bring two folding chairs next time.\n[2025-01-24] Met Jory at the climbing gym; we talked about a birthday card for a while and agreed to catch up next month.\n[2025-01-25] Need to pick up a birthday card from the old cinema before Saturday. Petra said they close early.\n[2025-01-25] Nadia recommended the community garden for a quiet afternoon. Bring the spare keys next time.\n[2025-01-25] Cosima recommended the market hall for a quiet afternoon. Bring the guest room curtains next time.\n[2025-01-25] Need to pick up two folding chairs from the town hall before Saturday. Quentin said they close early.\n[2025-01-26] Met Quentin at the train station; we talked about the guest room curtains for a while and agreed to catch up next month.\n[2025-01-27] Reminder: Kalle is organising something at the library annex. Maybe offer new running shoes.\n[2025-01-27] Saw Kalle at the climbing gym. They asked whether we still have new running shoes; I think it is in the attic.\n[2025-01-28] Long walk past the town hall today. Thought about the guest room curtains and about calling Kalle.\n[2025-01-28] Saw Oskar at the old cinema. They asked whether we still have the camping stove; I think it is in the attic.\n[2025-01-28] Reminder: Cosima is organising something at the community garden. Maybe offer two folding chairs.\n[2025-02-01] Need to pick up printer ink from the library annex before Saturday. Petra said they close early.\n[2025-02-01] Saw Liesel at the library annex. They asked whether we still have a jar of honey; I think it is in the attic.\n[2025-02-01] Met Jory at the old cinema; we talked about new running shoes for a while and agreed to catch up next month.\n[2025-02-02] Need to pick up printer ink from the community garden before Saturday. Sven said they close early.\n[2025-02-02] Lent my green bicycle pump to Marguerite from the third floor. She said she would bring it back after her trip to Calvi.\n[2025-02-03] Oskar recommended the train station for a quiet afternoon. Bring a birthday card next time.\n[2025-02-03] Need to pick up two folding chairs from the train station before Saturday. Bram said they close early.\n[2025-02-04] Met Bram at the hardware store; we talked about the camping stove for a while and agreed to catch up next month.\n[2025-02-04] Long walk past the market hall today. Thought about printer ink and about calling Quentin.\n[2025-02-04] Reminder: Bram is organising something at the train station. Maybe offer the spare keys.\n[2025-02-06] Reminder: Gaspard is organising something at the library annex. Maybe offer the board game.\n[2025-02-06] Saw Dariusz at the market hall. They asked whether we still have two folding chairs; I think it is in the attic.\n[2025-02-08] Kalle recommended the community garden for a quiet afternoon. Bring a birthday card next time.\n[2025-02-08] Need to pick up two folding chairs from the train station before Saturday. Talia said they close early.\n[2025-02-09] Long walk past the climbing gym today. Thought about the guest room curtains and about calling Jory.\n[2025-02-09] Reminder: Rosalind is organising something at the swimming pool. Maybe offer a birthday card.\n[2025-02-09] Met Cosima at the swimming pool; we talked about the camping stove for a while and agreed to catch up next month.\n[2025-02-09] Long walk past the swimming pool today. Thought about the guest room curtains and about calling Viggo.\n[2025-02-10] Liesel recommended the old cinema for a quiet afternoon. Bring printer ink next time.\n[2025-02-10] Reminder: Cosima is organising something at the climbing gym. Maybe offer the guest room curtains.\n[2025-02-10] Need to pick up two folding chairs from the swimming pool before Saturday. Bram said they close early.\n[2025-02-11] Jory recommended the climbing gym for a quiet afternoon. Bring the guest room curtains next time.\n[2025-02-11] Need to pick up the spare keys from the old cinema before Saturday. Liesel said they close early.\n[2025-02-11] Reminder: Petra is organising something at the old cinema. Maybe offer a jar of honey.\n[2025-02-11] Moved my desk at Peregrine Labs to room 214, next to the print room.\n[2025-02-13] Met Liesel at the market hall; we talked about new running shoes for a while and agreed to catch up next month.\n[2025-02-14] Need to pick up new running shoes from the bakery on Quay Road before Saturday. Fenna said they close early.\n[2025-02-14] Reminder: Anouk is organising something at the market hall. Maybe offer the spare keys.\n[2025-02-15] Met Liesel at the community garden; we talked about the board game for a while and agreed to catch up next month.\n[2025-02-15] Saw Talia at the bakery on Quay Road. They asked whether we still have the board game; I think it is in the attic.\n[2025-02-15] Reminder: Matteo is organising something at the market hall. Maybe offer the photo album.\n[2025-02-16] Long walk past the town hall today. Thought about the photo album and about calling Anouk.\n[2025-02-16] Rosalind recommended the bakery on Quay Road for a quiet afternoon. Bring a birthday card next time.\n[2025-02-17] Long walk past the old cinema today. Thought about the photo album and about calling Nadia.\n[2025-02-17] Need to pick up the spare keys from the library annex before Saturday. Elif said they close early.\n[2025-02-17] Met Kalle at the train station; we talked about the spare keys for a while and agreed to catch up next month.\n[2025-02-18] Met Petra at the library annex; we talked about a jar of honey for a while and agreed to catch up next month.\n[2025-02-18] Reminder: Quentin is organising something at the market hall. Maybe offer the camping stove.\n[2025-02-18] Reminder: Anouk is organising something at the market hall. Maybe offer the board game.\n[2025-02-19] Quote from Halvorsen Roofing for the garage roof: 4,380 euros, valid until the end of April.\n[2025-02-20] Reminder: Elif is organising something at the hardware store. Maybe offer the guest room curtains.\n[2025-02-21] Long walk past the old cinema today. Thought about the board game and about calling Sven.\n[2025-02-22] Long walk past the swimming pool today. Thought about the board game and about calling Nadia.\n[2025-02-22] Matteo recommended the bakery on Quay Road for a quiet afternoon. Bring the photo album next time.\n[2025-02-22] Reminder: Liesel is organising something at the climbing gym. Maybe offer printer ink.\n[2025-02-22] Long walk past the train station today. Thought about the camping stove and about calling Anouk.\n[2025-02-23] Kalle recommended the train station for a quiet afternoon. Bring two folding chairs next time.\n[2025-02-24] Met Dariusz at the train station; we talked about the guest room curtains for a while and agreed to catch up next month.\n[2025-02-25] Saw Nadia at the library annex. They asked whether we still have a jar of honey; I think it is in the attic.\n[2025-02-26] Saw Petra at the community garden. They asked whether we still have new running shoes; I think it is in the attic.\n[2025-02-26] Reminder: Oskar is organising something at the library annex. Maybe offer the spare keys.\n[2025-02-26] Reminder: Hanne is organising something at the town hall. Maybe offer the board game.\n[2025-02-26] Long walk past the hardware store today. Thought about a jar of honey and about calling Petra.\n[2025-02-27] Long walk past the library annex today. Thought about a birthday card and about calling Bram.\n[2025-02-28] Reminder: Bram is organising something at the swimming pool. Maybe offer the board game.\n[2025-02-28] Saw Oskar at the old cinema. They asked whether we still have the board game; I think it is in the attic.\n[2025-02-28] Jory recommended the community garden for a quiet afternoon. Bring the guest room curtains next time.\n[2025-02-28] Met Anouk at the community garden; we talked about a jar of honey for a while and agreed to catch up next month.\n[2025-03-01] Met Jory at the hardware store; we talked about a birthday card for a while and agreed to catch up next month.\n[2025-03-01] Need to pick up a birthday card from the town hall before Saturday. Fenna said they close early.\n[2025-03-01] Need to pick up new running shoes from the bakery on Quay Road before Saturday. Sven said they close early.\n[2025-03-01] Hanne recommended the community garden for a quiet afternoon. Bring new running shoes next time.\n[2025-03-01] Ilse is allergic to hazelnuts, not to almonds. Told the school canteen again.\n[2025-03-02] Met Elif at the bakery on Quay Road; we talked about two folding chairs for a while and agreed to catch up next month.\n[2025-03-02] Long walk past the old cinema today. Thought about a jar of honey and about calling Nadia.\n[2025-03-02] Need to pick up a birthday card from the community garden before Saturday. Hanne said they close early.\n[2025-03-03] Kalle recommended the hardware store for a quiet afternoon. Bring the photo album next time.\n[2025-03-03] Need to pick up a birthday card from the train station before Saturday. Matteo said they close early.\n[2025-03-04] Long walk past the town hall today. Thought about two folding chairs and about calling Elif.\n[2025-03-04] Long walk past the market hall today. Thought about a birthday card and about calling Elif.\n[2025-03-04] Need to pick up the board game from the hardware store before Saturday. Matteo said they close early.\n[2025-03-04] Viggo recommended the community garden for a quiet afternoon. Bring new running shoes next time.\n[2025-03-05] Met Sven at the old cinema; we talked about the photo album for a while and agreed to catch up next month.\n[2025-03-06] Long walk past the train station today. Thought about the photo album and about calling Anouk.\n[2025-03-06] Met Quentin at the community garden; we talked about the photo album for a while and agreed to catch up next month.\n[2025-03-06] Met Jory at the community garden; we talked about a birthday card for a while and agreed to catch up next month.\n[2025-03-07] Need to pick up the board game from the town hall before Saturday. Fenna said they close early.\n[2025-03-08] Saw Talia at the swimming pool. They asked whether we still have the spare keys; I think it is in the attic.\n[2025-03-09] Reminder: Dariusz is organising something at the old cinema. Maybe offer the camping stove.\n[2025-03-09] Long walk past the train station today. Thought about a jar of honey and about calling Kalle.\n[2025-03-09] The book club picked \"The Salt Orchard\" for April. Meeting at Ruth's place on the 17th.\n[2025-03-10] Long walk past the community garden today. Thought about a birthday card and about calling Elif.\n[2025-03-10] Met Petra at the bakery on Quay Road; we talked about the guest room curtains for a while and agreed to catch up next month.\n[2025-03-10] Met Petra at the train station; we talked about the camping stove for a while and agreed to catch up next month.\n[2025-03-10] Long walk past the bakery on Quay Road today. Thought about a birthday card and about calling Rosalind.\n[2025-03-11] Need to pick up the photo album from the bakery on Quay Road before Saturday. Quentin said they close early.\n[2025-03-12] Liesel recommended the hardware store for a quiet afternoon. Bring two folding chairs next time.\n[2025-03-13] Long walk past the swimming pool today. Thought about new running shoes and about calling Matteo.\n[2025-03-14] Met Viggo at the market hall; we talked about the board game for a while and agreed to catch up next month.\n[2025-03-15] Reminder: Hanne is organising something at the library annex. Maybe offer the guest room curtains.\n[2025-03-15] Met Talia at the bakery on Quay Road; we talked about a birthday card for a while and agreed to catch up next month.\n[2025-03-16] Reminder: Petra is organising something at the swimming pool. Maybe offer the camping stove.\n[2025-03-17] Saw Sven at the town hall. They asked whether we still have two folding chairs; I think it is in the attic.\n[2025-03-18] Reminder: Sven is organising something at the library annex. Maybe offer the guest room curtains.\n[2025-03-18] Need to pick up two folding chairs from the train station before Saturday. Talia said they close early.\n[2025-03-18] Long walk past the climbing gym today. Thought about new running shoes and about calling Gaspard.\n[2025-03-18] Saw Dariusz at the community garden. They asked whether we still have printer ink; I think it is in the attic.\n[2025-03-18] Met Petra at the climbing gym; we talked about two folding chairs for a while and agreed to catch up next month.\n[2025-03-19] Long walk past the climbing gym today. Thought about the spare keys and about calling Elif.\n[2025-03-19] Matteo recommended the market hall for a quiet afternoon. Bring a jar of honey next time.\n[2025-03-19] Long walk past the bakery on Quay Road today. Thought about the guest room curtains and about calling Jory.\n[2025-03-20] Met Rosalind at the climbing gym; we talked about the camping stove for a while and agreed to catch up next month.\n[2025-03-20] Saw Matteo at the library annex. They asked whether we still have the camping stove; I think it is in the attic.\n[2025-03-20] Reminder: Anouk is organising something at the library annex. Maybe offer new running shoes.\n[2025-03-21] Met Cosima at the market hall; we talked about two folding chairs for a while and agreed to catch up next month.\n[2025-03-22] Saw Cosima at the old cinema. They asked whether we still have a birthday card; I think it is in the attic.\n[2025-03-22] Car insurance with Brightwater Mutual renews on 1 June. Policy number BM-55190-K.\n[2025-03-23] Elif recommended the hardware store for a quiet afternoon. Bring the photo album next time.\n[2025-03-23] Viggo recommended the old cinema for a quiet afternoon. Bring the camping stove next time.\n[2025-03-24] Anouk recommended the climbing gym for a quiet afternoon. Bring two folding chairs next time.\n[2025-03-25] Long walk past the old cinema today. Thought about the camping stove and about calling Talia.\n[2025-03-26] Sven recommended the community garden for a quiet afternoon. Bring a birthday card next time.\n[2025-03-26] Met Petra at the climbing gym; we talked about a birthday card for a while and agreed to catch up next month.\n[2025-03-26] Reminder: Liesel is organising something at the hardware store. Maybe offer the photo album.\n[2025-03-26] Rosalind recommended the hardware store for a quiet afternoon. Bring the guest room curtains next time.\n[2025-03-27] Reminder: Anouk is organising something at the town hall. Maybe offer the spare keys.\n[2025-03-27] Long walk past the community garden today. Thought about the photo album and about calling Liesel.\n[2025-03-27] Need to pick up the photo album from the climbing gym before Saturday. Oskar said they close early.\n[2025-03-27] Reminder: Bram is organising something at the train station. Maybe offer the board game.\n[2025-03-27] Met Anouk at the community garden; we talked about printer ink for a while and agreed to catch up next month.\n[2025-03-27] Long walk past the old cinema today. Thought about the spare keys and about calling Matteo.\n[2025-03-28] Met Bram at the community garden; we talked about a birthday card for a while and agreed to catch up next month.\n[2025-03-28] Met Liesel at the hardware store; we talked about the guest room curtains for a while and agreed to catch up next month.\n[2025-03-28] Saw Hanne at the old cinema. They asked whether we still have the spare keys; I think it is in the attic.\n[2025-04-01] Oskar recommended the bakery on Quay Road for a quiet afternoon. Bring a jar of honey next time.\n[2025-04-01] Saw Anouk at the community garden. They asked whether we still have the guest room curtains; I think it is in the attic.\n[2025-04-01] Long walk past the community garden today. Thought about the photo album and about calling Quentin.\n[2025-04-02] Need to pick up the guest room curtains from the market hall before Saturday. Nadia said they close early.\n[2025-04-02] Reminder: Talia is organising something at the swimming pool. Maybe offer the spare keys.\n[2025-04-02] Reminder: Cosima is organising something at the hardware store. Maybe offer two folding chairs.\n[2025-04-02] Met Kalle at the bakery on Quay Road; we talked about the spare keys for a while and agreed to catch up next month.\n[2025-04-03] Need to pick up a jar of honey from the bakery on Quay Road before Saturday. Fenna said they close early.\n[2025-04-04] Saw Rosalind at the hardware store. They asked whether we still have the board game; I think it is in the attic.\n[2025-04-04] Saw Oskar at the climbing gym. They asked whether we still have two folding chairs; I think it is in the attic.\n[2025-04-05] Reminder: Matteo is organising something at the swimming pool. Maybe offer a birthday card.\n[2025-04-05] Tobias wants the anniversary dinner at Osteria Fenwick, not at the harbour place we tried last year.\n[2025-04-06] Need to pick up new running shoes from the community garden before Saturday. Petra said they close early.\n[2025-04-06] Petra recommended the climbing gym for a quiet afternoon. Bring the board game next time.\n[2025-04-07] Need to pick up the board game from the climbing gym before Saturday. Liesel said they close early.\n[2025-04-07] Need to pick up printer ink from the hardware store before Saturday. Quentin said they close early.\n[2025-04-07] Reminder: Anouk is organising something at the bakery on Quay Road. Maybe offer a birthday card.\n[2025-04-07] Long walk past the train station today. Thought about two folding chairs and about calling Hanne.\n[2025-04-08] Need to pick up the board game from the market hall before Saturday. Bram said they close early.\n[2025-04-08] Saw Gaspard at the bakery on Quay Road. They asked whether we still have a jar of honey; I think it is in the attic.\n[2025-04-08] Nadia recommended the library annex for a quiet afternoon. Bring a jar of honey next time.\n[2025-04-09] Saw Elif at the climbing gym. They asked whether we still have the camping stove; I think it is in the attic.\n[2025-04-10] Matteo recommended the bakery on Quay Road for a quiet afternoon. Bring the spare keys next time.\n[2025-04-10] Reminder: Quentin is organising something at the climbing gym. Maybe offer the guest room curtains.\n[2025-04-11] Need to pick up a jar of honey from the town hall before Saturday. Fenna said they close early.\n[2025-04-11] Met Kalle at the hardware store; we talked about the photo album for a while and agreed to catch up next month.\n[2025-04-11] Need to pick up a birthday card from the community garden before Saturday. Oskar said they close early.\n[2025-04-11] Reminder: Anouk is organising something at the climbing gym. Maybe offer the photo album.\n[2025-04-12] Long walk past the library annex today. Thought about two folding chairs and about calling Oskar.\n[2025-04-12] Need to pick up two folding chairs from the climbing gym before Saturday. Dariusz said they close early.\n[2025-04-14] Need to pick up printer ink from the market hall before Saturday. Matteo said they close early.\n[2025-04-14] Hanne recommended the market hall for a quiet afternoon. Bring two folding chairs next time.\n[2025-04-14] Met Matteo at the swimming pool; we talked about the camping stove for a while and agreed to catch up next month.\n[2025-04-14] Anouk recommended the bakery on Quay Road for a quiet afternoon. Bring the guest room curtains next time.\n[2025-04-14] Need to pick up two folding chairs from the old cinema before Saturday. Anouk said they close early.\n[2025-04-15] Liesel recommended the swimming pool for a quiet afternoon. Bring the guest room curtains next time.\n[2025-04-15] Reminder: Oskar is organising something at the train station. Maybe offer the board game.\n[2025-04-16] Saw Anouk at the town hall. They asked whether we still have two folding chairs; I think it is in the attic.\n[2025-04-17] Saw Hanne at the market hall. They asked whether we still have a jar of honey; I think it is in the attic.\n[2025-04-17] Reminder: Talia is organising something at the swimming pool. Maybe offer the guest room curtains.\n[2025-04-17] Reminder: Liesel is organising something at the library annex. Maybe offer the camping stove.\n[2025-04-18] Dariusz recommended the bakery on Quay Road for a quiet afternoon. Bring printer ink next time.\n[2025-04-18] Desk moved again at Peregrine Labs: now in room 309 on the quiet floor. Room 214 goes to the interns.\n[2025-04-19] Long walk past the bakery on Quay Road today. Thought about the board game and about calling Rosalind.\n[2025-04-19] Reminder: Liesel is organising something at the climbing gym. Maybe offer printer ink.\n[2025-04-19] Saw Matteo at the old cinema. They asked whether we still have the camping stove; I think it is in the attic.\n[2025-04-20] Saw Matteo at the library annex. They asked whether we still have the camping stove; I think it is in the attic.\n[2025-04-20] Cosima recommended the climbing gym for a quiet afternoon. Bring printer ink next time.\n[2025-04-20] Need to pick up printer ink from the old cinema before Saturday. Elif said they close early.\n[2025-04-22] Reminder: Elif is organising something at the old cinema. Maybe offer the camping stove.\n[2025-04-23] Elif recommended the swimming pool for a quiet afternoon. Bring two folding chairs next time.\n[2025-04-23] Saw Fenna at the bakery on Quay Road. They asked whether we still have the camping stove; I think it is in the attic.\n[2025-04-23] Hanne recommended the train station for a quiet afternoon. Bring the guest room curtains next time.\n[2025-04-24] Dariusz recommended the train station for a quiet afternoon. Bring printer ink next time.\n[2025-04-24] Need to pick up the photo album from the climbing gym before Saturday. Rosalind said they close early.\n[2025-04-24] Long walk past the hardware store today. Thought about printer ink and about calling Hanne.\n[2025-04-25] Long walk past the climbing gym today. Thought about printer ink and about calling Fenna.\n[2025-04-25] Reminder: Anouk is organising something at the market hall. Maybe offer new running shoes.\n[2025-04-26] Talia recommended the market hall for a quiet afternoon. Bring new running shoes next time.\n[2025-04-26] Saw Oskar at the town hall. They asked whether we still have the photo album; I think it is in the attic.\n[2025-04-26] Met Quentin at the library annex; we talked about new running shoes for a while and agreed to catch up next month.\n[2025-04-27] Met Talia at the market hall; we talked about the board game for a while and agreed to catch up next month.\n[2025-04-27] Met Petra at the climbing gym; we talked about the board game for a while and agreed to catch up next month.\n[2025-04-27] Reminder: Hanne is organising something at the climbing gym. Maybe offer two folding chairs.\n[2025-04-28] Saw Nadia at the community garden. They asked whether we still have a birthday card; I think it is in the attic.\n[2025-04-28] Saw Gaspard at the swimming pool. They asked whether we still have the spare keys; I think it is in the attic.\n[2025-04-28] Long walk past the library annex today. Thought about the board game and about calling Hanne.\n[2025-05-01] Hanne recommended the library annex for a quiet afternoon. Bring new running shoes next time.\n[2025-05-01] Need to pick up a jar of honey from the bakery on Quay Road before Saturday. Rosalind said they close early.\n[2025-05-01] Need to pick up the camping stove from the swimming pool before Saturday. Jory said they close early.\n[2025-05-02] Planted the tomato seedlings in the left bed. The variety is Cherokee Purple, from Odile's seed swap.\n[2025-05-03] Saw Jory at the train station. They asked whether we still have a birthday card; I think it is in the attic.\n[2025-05-03] Long walk past the bakery on Quay Road today. Thought about a birthday card and about calling Petra.\n[2025-05-03] Bram recommended the climbing gym for a quiet afternoon. Bring a birthday card next time.\n[2025-05-03] Cosima recommended the library annex for a quiet afternoon. Bring a jar of honey next time.\n[2025-05-05] Reminder: Sven is organising something at the town hall. Maybe offer the guest room curtains.\n[2025-05-05] Met Viggo at the climbing gym; we talked about the camping stove for a while and agreed to catch up next month.\n[2025-05-05] Met Talia at the bakery on Quay Road; we talked about two folding chairs for a while and agreed to catch up next month.\n[2025-05-06] Met Quentin at the hardware store; we talked about printer ink for a while and agreed to catch up next month.\n[2025-05-08] Met Dariusz at the community garden; we talked about the guest room curtains for a while and agreed to catch up next month.\n[2025-05-08] Long walk past the market hall today. Thought about the spare keys and about calling Hanne.\n[2025-05-08] Met Talia at the swimming pool; we talked about the board game for a while and agreed to catch up next month.\n[2025-05-08] Long walk past the climbing gym today. Thought about printer ink and about calling Talia.\n[2025-05-08] Need to pick up printer ink from the library annex before Saturday. Gaspard said they close early.\n[2025-05-09] Long walk past the train station today. Thought about the guest room curtains and about calling Dariusz.\n[2025-05-09] Met Oskar at the swimming pool; we talked about the board game for a while and agreed to catch up next month.\n[2025-05-10] Long walk past the town hall today. Thought about the board game and about calling Quentin.\n[2025-05-10] Matteo recommended the old cinema for a quiet afternoon. Bring the spare keys next time.\n[2025-05-10] Saw Kalle at the market hall. They asked whether we still have a birthday card; I think it is in the attic.\n[2025-05-11] Saw Nadia at the old cinema. They asked whether we still have the spare keys; I think it is in the attic.\n[2025-05-12] Met Hanne at the train station; we talked about the guest room curtains for a while and agreed to catch up next month.\n[2025-05-12] Long walk past the town hall today. Thought about a birthday card and about calling Anouk.\n[2025-05-12] Met Oskar at the old cinema; we talked about printer ink for a while and agreed to catch up next month.\n[2025-05-12] Long walk past the swimming pool today. Thought about the board game and about calling Matteo.\n[2025-05-12] Reminder: Petra is organising something at the town hall. Maybe offer the spare keys.\n[2025-05-12] Need to pick up printer ink from the old cinema before Saturday. Sven said they close early.\n[2025-05-14] Need to pick up printer ink from the library annex before Saturday. Jory said they close early.\n[2025-05-14] Need to pick up the board game from the swimming pool before Saturday. Oskar said they close early.\n[2025-05-14] Need to pick up new running shoes from the library annex before Saturday. Hanne said they close early.\n[2025-05-14] Met Hanne at the old cinema; we talked about a birthday card for a while and agreed to catch up next month.\n[2025-05-15] Saw Dariusz at the climbing gym. They asked whether we still have two folding chairs; I think it is in the attic.\n[2025-05-15] Need to pick up the photo album from the market hall before Saturday. Sven said they close early.\n[2025-05-16] Anouk recommended the community garden for a quiet afternoon. Bring new running shoes next time.\n[2025-05-16] Saw Petra at the old cinema. They asked whether we still have the camping stove; I think it is in the attic.\n[2025-05-16] The plumber who fixed the boiler is called Benedek Szabo. He charged 160 euros and left his number on the fridge.\n[2025-05-18] Met Jory at the bakery on Quay Road; we talked about new running shoes for a while and agreed to catch up next month.\n[2025-05-18] Long walk past the community garden today. Thought about the board game and about calling Viggo.\n[2025-05-18] Met Sven at the hardware store; we talked about the camping stove for a while and agreed to catch up next month.\n[2025-05-19] Need to pick up new running shoes from the library annex before Saturday. Talia said they close early.\n[2025-05-19] Met Anouk at the market hall; we talked about two folding chairs for a while and agreed to catch up next month.\n[2025-05-20] Need to pick up a birthday card from the old cinema before Saturday. Bram said they close early.\n[2025-05-21] Reminder: Dariusz is organising something at the swimming pool. Maybe offer printer ink.\n[2025-05-22] Long walk past the hardware store today. Thought about two folding chairs and about calling Talia.\n[2025-05-23] Fenna recommended the library annex for a quiet afternoon. Bring two folding chairs next time.\n[2025-05-23] Met Matteo at the swimming pool; we talked about the photo album for a while and agreed to catch up next month.\n[2025-05-23] Met Dariusz at the train station; we talked about the photo album for a while and agreed to catch up next month.\n[2025-05-24] Reminder: Quentin is organising something at the climbing gym. Maybe offer a birthday card.\n[2025-05-24] Saw Petra at the swimming pool. They asked whether we still have a jar of honey; I think it is in the attic.\n[2025-05-25] Met Elif at the bakery on Quay Road; we talked about a jar of honey for a while and agreed to catch up next month.\n[2025-05-25] Need to pick up a birthday card from the town hall before Saturday. Fenna said they close early.\n[2025-05-25] Need to pick up new running shoes from the train station before Saturday. Quentin said they close early.\n[2025-05-26] Met Anouk at the community garden; we talked about the board game for a while and agreed to catch up next month.\n[2025-05-26] Need to pick up a birthday card from the climbing gym before Saturday. Cosima said they close early.\n[2025-05-26] Met Bram at the swimming pool; we talked about the photo album for a while and agreed to catch up next month.\n[2025-05-26] Met Rosalind at the town hall; we talked about the spare keys for a while and agreed to catch up next month.\n[2025-05-27] Kalle recommended the climbing gym for a quiet afternoon. Bring the camping stove next time.\n[2025-05-27] Kalle recommended the climbing gym for a quiet afternoon. Bring the guest room curtains next time.\n[2025-05-27] Saw Sven at the hardware store. They asked whether we still have printer ink; I think it is in the attic."
+  },
+  "plan": [
+   {
+    "question": "q01",
+    "size": "short"
+   },
+   {
+    "question": "q02",
+    "size": "short"
+   },
+   {
+    "question": "q03",
+    "size": "short"
+   },
+   {
+    "question": "q04",
+    "size": "short"
+   },
+   {
+    "question": "q05",
+    "size": "short"
+   },
+   {
+    "question": "q06",
+    "size": "short"
+   },
+   {
+    "question": "q07",
+    "size": "short"
+   },
+   {
+    "question": "q08",
+    "size": "short"
+   },
+   {
+    "question": "q09",
+    "size": "short"
+   },
+   {
+    "question": "q10",
+    "size": "short"
+   },
+   {
+    "question": "q11",
+    "size": "short"
+   },
+   {
+    "question": "q12",
+    "size": "short"
+   },
+   {
+    "question": "q02",
+    "size": "long"
+   },
+   {
+    "question": "q04",
+    "size": "long"
+   },
+   {
+    "question": "q06",
+    "size": "long"
+   },
+   {
+    "question": "q08",
+    "size": "long"
+   },
+   {
+    "question": "q10",
+    "size": "long"
+   },
+   {
+    "question": "q12",
+    "size": "long"
+   }
+  ],
+  "questions": [
+   {
+    "id": "q01",
+    "needle": "n01",
+    "question": "Which doctor is Ilse's dentist appointment with?",
+    "expect": [
+     "varga"
+    ]
+   },
+   {
+    "id": "q02",
+    "needle": "n02",
+    "question": "What is the Wi-Fi password at the Lake Orrin cabin?",
+    "expect": [
+     "heron-74-slate"
+    ]
+   },
+   {
+    "id": "q03",
+    "needle": "n03",
+    "question": "Who has my bicycle pump?",
+    "expect": [
+     "marguerite"
+    ]
+   },
+   {
+    "id": "q04",
+    "needle": "n10",
+    "question": "In which room is my desk at Peregrine Labs now?",
+    "expect": [
+     "309"
+    ]
+   },
+   {
+    "id": "q05",
+    "needle": "n05",
+    "question": "How much did Halvorsen Roofing quote for the garage roof?",
+    "expect": [
+     "4,380",
+     "4380",
+     "4 380",
+     "4.380"
+    ]
+   },
+   {
+    "id": "q06",
+    "needle": "n06",
+    "question": "What is Ilse allergic to?",
+    "expect": [
+     "hazelnut"
+    ]
+   },
+   {
+    "id": "q07",
+    "needle": "n07",
+    "question": "Which book did the book club pick for April?",
+    "expect": [
+     "salt orchard"
+    ]
+   },
+   {
+    "id": "q08",
+    "needle": "n08",
+    "question": "What is my car insurance policy number?",
+    "expect": [
+     "bm-55190-k",
+     "bm55190k"
+    ]
+   },
+   {
+    "id": "q09",
+    "needle": "n09",
+    "question": "Where does Tobias want the anniversary dinner?",
+    "expect": [
+     "fenwick"
+    ]
+   },
+   {
+    "id": "q10",
+    "needle": "n11",
+    "question": "Which tomato variety did I plant?",
+    "expect": [
+     "cherokee purple"
+    ]
+   },
+   {
+    "id": "q11",
+    "needle": "n12",
+    "question": "What is the name of the plumber who fixed the boiler?",
+    "expect": [
+     "szabo",
+     "szabó"
+    ]
+   },
+   {
+    "id": "q12",
+    "needle": "n08",
+    "question": "When does the car insurance renew?",
+    "expect": [
+     "1 june",
+     "june 1",
+     "1st june",
+     "1st of june",
+     "first of june",
+     "june first",
+     "june 1st",
+     "01/06",
+     "06-01"
+    ]
+   }
+  ]
+ },
+ "tools": {
+  "system": "You are an assistant that acts through tools. Call a tool when one fits the request; otherwise answer in plain text.",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "description": "Current weather for a city.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "city": {
+        "type": "string"
+       },
+       "unit": {
+        "type": "string",
+        "enum": [
+         "celsius",
+         "fahrenheit"
+        ]
+       }
+      },
+      "required": [
+       "city"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "create_event",
+     "description": "Add an event to the calendar.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "date": {
+        "type": "string",
+        "description": "YYYY-MM-DD"
+       },
+       "time": {
+        "type": "string",
+        "description": "HH:MM, 24h"
+       }
+      },
+      "required": [
+       "title",
+       "date"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "send_message",
+     "description": "Send a text message to a contact.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "to": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "to",
+       "text"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "search_notes",
+     "description": "Search the user's personal notes.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "set_timer",
+     "description": "Start a countdown timer.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "minutes": {
+        "type": "number"
+       }
+      },
+      "required": [
+       "minutes"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "convert_currency",
+     "description": "Convert an amount between currencies.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "amount": {
+        "type": "number"
+       },
+       "from": {
+        "type": "string",
+        "description": "ISO code"
+       },
+       "to": {
+        "type": "string",
+        "description": "ISO code"
+       }
+      },
+      "required": [
+       "amount",
+       "from",
+       "to"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "add_todo",
+     "description": "Add an item to the to-do list.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    }
+   }
+  ],
+  "cases": [
+   {
+    "id": "t01",
+    "request": "What is the weather like in Lisbon right now, in celsius?",
+    "tool": "get_weather",
+    "args": {
+     "city": "lisbon"
+    }
+   },
+   {
+    "id": "t02",
+    "request": "Put \"Dentist with Ilse\" in my calendar on 2025-03-03 at 09:40.",
+    "tool": "create_event",
+    "args": {
+     "date": "2025-03-03",
+     "time": "09:40",
+     "title": "dentist"
+    }
+   },
+   {
+    "id": "t03",
+    "request": "Text Tobias that I will be twenty minutes late.",
+    "tool": "send_message",
+    "args": {
+     "to": "tobias",
+     "text": "late"
+    }
+   },
+   {
+    "id": "t04",
+    "request": "Find what I wrote about the garage roof quote.",
+    "tool": "search_notes",
+    "args": {
+     "query": "roof"
+    }
+   },
+   {
+    "id": "t05",
+    "request": "Set a timer for 12 minutes.",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 12
+    }
+   },
+   {
+    "id": "t06",
+    "request": "How much is 250 US dollars in euros?",
+    "tool": "convert_currency",
+    "args": {
+     "amount": 250,
+     "from": "usd",
+     "to": "eur"
+    }
+   },
+   {
+    "id": "t07",
+    "request": "Add \"renew car insurance\" to my to-do list.",
+    "tool": "add_todo",
+    "args": {
+     "text": "insurance"
+    }
+   },
+   {
+    "id": "t08",
+    "request": "Thanks, that is all for now!",
+    "tool": null,
+    "args": {}
+   }
+  ]
+ }
+}

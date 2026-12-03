@@ -122,6 +122,15 @@ The files in [`verification-kit/`](verification-kit/) are the source behind it.
 | [Liquid models on one laptop: speed, not memory](liquid-desktop-2026-11/SUMMARY.md) (2026-11) | 20 small models on CPU, RTX 4050 Laptop, Intel Arc iGPU and Intel NPU, median of 3. Added 2026-11-24: LFM3-1.7B on the Intel NPU, 22.2 tok/s with 4 of 6 prompts identical to the CPU. **Not a memory score**: nothing in it compares with the rows above. [Live page](https://mnemosyne-os.github.io/MnemosyneOS---benchmarks/liquid-desktop-2026-11/) | [304 raw jobs](liquid-desktop-2026-11/jobs/), failed and cancelled ones kept, + [`verify.js`](liquid-desktop-2026-11/verify.js) |
 | [Measurements behind three Liquid4All reviews](liquid4all-contrib-2026-12/SUMMARY.md) (2026-12) | LFM2.5-8B-A1B tool calls: **98/100** well-formed with the published chat template, **85/100** with a proposed format directive. d1-2B on OpenVINO: **13/13** answers within the q8 bounds on CPU, Arc iGPU and NPU. **Not a memory score.** | [10 raw jobs](liquid4all-contrib-2026-12/jobs/) + [`verify.js`](liquid4all-contrib-2026-12/verify.js) |
 
+## Run the community bench on your machine
+
+Every campaign above ran on our own hardware. [`community-bench/`](community-bench/)
+measures **your** local model (Ollama, LM Studio, llama.cpp, vLLM...) on a fictional
+dataset: speed, recall over a notebook placed in the prompt, and tool calling. Node 18,
+nothing to install: `node community-bench/bench.mjs`. You see the full result before
+choosing to send it to us, open an issue with it, or keep it. **Not a memory score**:
+it measures the model, not the memory engine.
+
 ## What "full-haystack" means
 
 [LongMemEval](https://github.com/xiaowu0162/LongMemEval) is a public,

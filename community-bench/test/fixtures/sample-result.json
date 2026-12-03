@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "runner": "0.1.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-03T10:00:00.000Z",
+  "finishedAt": "2026-12-03T10:00:00.000Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0",
+    "arch": "x64",
+    "cpu": "Fixture CPU",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [],
+    "gpuNote": "Test GPU 8 GB"
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "fake-7b",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 27,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 40,
+          "outputTokens": 3,
+          "ttftMs": 8,
+          "genTokPerSec": 42.5,
+          "promptTokPerSec": 900.2,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 40,
+          "outputTokens": 3,
+          "ttftMs": 6,
+          "genTokPerSec": 42.5,
+          "promptTokPerSec": 900.2,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 40,
+          "outputTokens": 3,
+          "ttftMs": 4,
+          "genTokPerSec": 42.5,
+          "promptTokPerSec": 900.2,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 40,
+          "outputTokens": 3,
+          "ttftMs": 3,
+          "genTokPerSec": 42.5,
+          "promptTokPerSec": 900.2,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 40,
+          "outputTokens": 3,
+          "ttftMs": 3,
+          "genTokPerSec": 42.5,
+          "promptTokPerSec": 900.2,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 40,
+          "outputTokens": 3,
+          "ttftMs": 3,
+          "genTokPerSec": 42.5,
+          "promptTokPerSec": 900.2,
+          "source": "server"
+        }
+      ]
+    },
+    "recall": {
+      "asked": 18,
+      "correct": 16,
+      "truncatedSuspected": false,
+      "cases": [
+        {
+          "id": "q01",
+          "size": "short",
+          "ok": true,
+          "ms": 3,
+          "promptTokens": 1494
+        },
+        {
+          "id": "q02",
+          "size": "short",
+          "ok": true,
+          "ms": 4,
+          "promptTokens": 1495
+        },
+        {
+          "id": "q03",
+          "size": "short",
+          "ok": true,
+          "ms": 4,
+          "promptTokens": 1488
+        },
+        {
+          "id": "q04",
+          "size": "short",
+          "ok": false,
+          "ms": 2,
+          "promptTokens": 1494
+        },
+        {
+          "id": "q05",
+          "size": "short",
+          "ok": true,
+          "ms": 3,
+          "promptTokens": 1497
+        },
+        {
+          "id": "q06",
+          "size": "short",
+          "ok": true,
+          "ms": 3,
+          "promptTokens": 1489
+        },
+        {
+          "id": "q07",
+          "size": "short",
+          "ok": true,
+          "ms": 2,
+          "promptTokens": 1493
+        },
+        {
+          "id": "q08",
+          "size": "short",
+          "ok": true,
+          "ms": 2,
+          "promptTokens": 1492
+        },
+        {
+          "id": "q09",
+          "size": "short",
+          "ok": true,
+          "ms": 2,
+          "promptTokens": 1494
+        },
+        {
+          "id": "q10",
+          "size": "short",
+          "ok": true,
+          "ms": 2,
+          "promptTokens": 1491
+        },
+        {
+          "id": "q11",
+          "size": "short",
+          "ok": true,
+          "ms": 4,
+          "promptTokens": 1496
+        },
+        {
+          "id": "q12",
+          "size": "short",
+          "ok": true,
+          "ms": 2,
+          "promptTokens": 1491
+        },
+        {
+          "id": "q02",
+          "size": "long",
+          "ok": true,
+          "ms": 3,
+          "promptTokens": 9553
+        },
+        {
+          "id": "q04",
+          "size": "long",
+          "ok": false,
+          "ms": 3,
+          "promptTokens": 9552
+        },
+        {
+          "id": "q06",
+          "size": "long",
+          "ok": true,
+          "ms": 3,
+          "promptTokens": 9547
+        },
+        {
+          "id": "q08",
+          "size": "long",
+          "ok": true,
+          "ms": 3,
+          "promptTokens": 9550
+        },
+        {
+          "id": "q10",
+          "size": "long",
+          "ok": true,
+          "ms": 4,
+          "promptTokens": 9549
+        },
+        {
+          "id": "q12",
+          "size": "long",
+          "ok": true,
+          "ms": 3,
+          "promptTokens": 9549
+        }
+      ]
+    },
+    "tools": {
+      "asked": 8,
+      "correct": 7,
+      "mode": "native",
+      "cases": [
+        {
+          "id": "t01",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2
+        },
+        {
+          "id": "t02",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2
+        },
+        {
+          "id": "t03",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2
+        },
+        {
+          "id": "t04",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 3
+        },
+        {
+          "id": "t05",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 2
+        },
+        {
+          "id": "t06",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2
+        },
+        {
+          "id": "t07",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 4
+        },
+        {
+          "id": "t08",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2
+        }
+      ]
+    }
+  }
+}
