@@ -3,7 +3,8 @@
  * Mnemosyne community bench: measure YOUR local model on YOUR machine with a
  * fictional dataset, then choose whether to share the result.
  *
- *   node bench.mjs                      # asks everything, step by step
+ *   node bench.mjs                      # opens a page in your browser
+ *   node bench.mjs --cli                # the same, as questions in the terminal
  *   node bench.mjs --help
  *
  * Node 18 or newer. No dependency to install.
@@ -15,24 +16,25 @@
  *     to the Mnemosyne gate, or as a GitHub issue from your own account.
  */
 import { createInterface } from 'node:readline/promises';
-import { mkdir, writeFile } from 'node:fs/promises';
-import { join, resolve } from 'node:path';
+import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadDataset } from './lib/dataset.mjs';
 import { describeMachine } from './lib/machine.mjs';
 import { normalizeBaseUrl, listModels, probeLocalServers } from './lib/client.mjs';
-import { BENCHES, RUNNERS } from './lib/benches.mjs';
+import { BENCHES } from './lib/benches.mjs';
 import { sendToGate, githubIssueUrl, openInBrowser, headline, GATE_URL } from './lib/send.mjs';
+import { RUNNER_VERSION, runBenches, saveResult, checkBenches, publicModelName, CUT_PROMPT_ADVICE } from './lib/run.mjs';
+import { startUi } from './lib/ui-server.mjs';
 
-export const RUNNER_VERSION = '0.1.1';
-export const SCHEMA_VERSION = 1;
+export { RUNNER_VERSION, publicModelName };
 
 const HELP = `Mnemosyne community bench ${RUNNER_VERSION}
 
-  node bench.mjs [options]
+  node bench.mjs              opens a page in your browser
+  node bench.mjs --cli        asks each question in the terminal
+  node bench.mjs [options]    terminal, skipping the questions the options answer
 
-Without options it asks each question in turn. With options it skips the
-questions they answer; it never sends anything unless --send says where.
+Nothing is sent unless you choose it (in the page, or with --send).
 
   --base-url <url>      OpenAI-compatible server, e.g. http://127.0.0.1:11434/v1
   --model <id>          model id as the server lists it
@@ -42,6 +44,8 @@ questions they answer; it never sends anything unless --send says where.
   --api-key-env <NAME>  read a server key from this environment variable
   --send <where>        gate | github | file   (file = keep it here only)
   --out <dir>           where to write the result (default ./community-bench-results)
+  --port <n>            port of the page (default: a free one)
+  --no-browser          print the page address instead of opening it
   --help
 `;
 
@@ -50,6 +54,8 @@ export function parseArgs(argv) {
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--help' || a === '-h') out.help = true;
+    else if (a === '--cli') out.cli = true;
+    else if (a === '--no-browser') out.noBrowser = true;
     else if (a.startsWith('--')) {
       const key = a.slice(2).replace(/-([a-z])/g, (_, c) => c.toUpperCase());
       const v = argv[i + 1];
@@ -125,9 +131,7 @@ export async function main(args, io) {
   // 4. Which benches: each one accepted by the person.
   let chosen;
   if (args.benches) {
-    chosen = args.benches.split(',').map((s) => s.trim()).filter(Boolean);
-    const unknown = chosen.filter((b) => !RUNNERS[b]);
-    if (unknown.length) throw new Error(`Unknown bench: ${unknown.join(', ')}`);
+    chosen = checkBenches(args.benches.split(',').map((s) => s.trim()).filter(Boolean));
   } else {
     chosen = [];
     log('');
@@ -142,35 +146,20 @@ export async function main(args, io) {
   }
 
   // 5. Run.
-  const startedAt = new Date(io.now()).toISOString();
-  const benches = {};
-  const ctx = { baseUrl, model, apiKey, dataset, log, fetchImpl: io.fetchImpl };
-  for (const key of chosen) {
-    log(`\n▶ ${BENCHES[key].title}`);
-    benches[key] = await RUNNERS[key](ctx);
-  }
-  const result = {
-    schema: SCHEMA_VERSION,
-    runner: RUNNER_VERSION,
-    dataset: { id: dataset.id, version: String(dataset.version), sha256 },
-    startedAt,
-    finishedAt: new Date(io.now()).toISOString(),
-    machine,
-    engine: { server: serverName(baseUrl), model: publicModelName(model), quant: quant ? quant.slice(0, 40) : null },
-    benches,
-  };
-  if (benches.recall?.truncatedSuspected) {
-    log('\n⚠ The server seems to cut long prompts. In Ollama, raise the context (OLLAMA_CONTEXT_LENGTH=16384) and run again for a fair recall score.');
-  }
+  const result = await runBenches({
+    baseUrl, model, quant, apiKey, machine, chosen, dataset, sha256, log, fetchImpl: io.fetchImpl, now: io.now,
+  });
+  if (result.benches.recall?.truncatedSuspected) log(`
+⚠ ${CUT_PROMPT_ADVICE}`);
 
   // 6. Write it, show it, and only then ask where it goes.
-  const dir = resolve(args.out ?? 'community-bench-results');
-  await mkdir(dir, { recursive: true });
-  const slug = model.replace(/[^a-z0-9.-]+/gi, '_').slice(0, 60);
-  const file = join(dir, `${startedAt.replace(/[:.]/g, '-')}-${slug}.json`);
-  await writeFile(file, JSON.stringify(result, null, 2) + '\n', 'utf8');
-  log(`\n${headline(result)}`);
-  log(`\nThis is the whole result, exactly as it would be sent:\n${JSON.stringify(result, null, 2)}\n`);
+  const file = await saveResult(result, args.out);
+  log(`
+${headline(result)}`);
+  log(`
+This is the whole result, exactly as it would be sent:
+${JSON.stringify(result, null, 2)}
+`);
   log(`Saved to ${file}`);
 
   let where = args.send;
@@ -199,23 +188,6 @@ ${url}`);
   return { status: 'kept', result, file };
 }
 
-/**
- * The model id as it may be published. llama-server lists the path given to
- * `-m` as the id (C:\Users\<name>\models\x.gguf): a path keeps only its
- * file name, so no username reaches a public issue. A Hugging Face style id
- * (`org/model`) is kept whole.
- */
-export function publicModelName(id) {
-  const s = String(id);
-  const isPath = s.includes('\\') || /^([A-Za-z]:|\/|~)/.test(s);
-  return (isPath ? s.split(/[\\/]/).filter(Boolean).pop() ?? s : s).slice(0, 160);
-}
-
-function serverName(baseUrl) {
-  const port = new URL(baseUrl).port;
-  return { 11434: 'ollama', 1234: 'lm-studio', 8080: 'llama.cpp', 8000: 'vllm', 1337: 'jan', 5001: 'koboldcpp' }[port] ?? 'openai-compatible';
-}
-
 // Run as a program (not when imported by the tests).
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   let args;
@@ -226,6 +198,24 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     console.error(HELP);
     process.exit(2);
   }
+  // No option at all, or only page options: the page. Anything else: the terminal.
+  const pageOnly = Object.keys(args).every((k) => ['port', 'noBrowser', 'out', 'apiKeyEnv'].includes(k));
+  if (pageOnly && !args.help) {
+    startUi({ port: args.port ? Number(args.port) : 0, openBrowser: !args.noBrowser, out: args.out, apiKeyEnv: args.apiKeyEnv })
+      .then(({ url }) => {
+        console.log(`Mnemosyne community bench ${RUNNER_VERSION}`);
+        console.log(`The page: ${url}`);
+        if (!args.noBrowser) console.log('If no browser tab opened, copy that address into your browser.');
+        console.log('Keep this window open while you use it. Ctrl+C to stop.');
+      })
+      .catch((err) => {
+        console.error(`\n✖ ${err.message}`);
+        process.exit(1);
+      });
+  } else runCli(args);
+}
+
+function runCli(args) {
   const prompt = makeAsk();
   main(args, { ask: prompt.ask, log: (s) => console.log(s), fetchImpl: fetch, now: () => Date.now() })
     .then(() => prompt.close())

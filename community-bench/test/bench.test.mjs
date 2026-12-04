@@ -20,6 +20,8 @@ import { main, parseArgs, publicModelName } from '../bench.mjs';
 import { loadDataset, datasetHash, DATASET_SHA256, LOCAL_DATASET } from '../lib/dataset.mjs';
 import { scoreRecall, scoreToolCall, callFromPrompted, firstJsonObject } from '../lib/score.mjs';
 import { githubIssueUrl, MAX_ISSUE_URL } from '../lib/send.mjs';
+import { startUi } from '../lib/ui-server.mjs';
+import { normalizeBaseUrl } from '../lib/client.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const { dataset } = await loadDataset({ url: '' });
@@ -291,6 +293,14 @@ test('flags: --kebab-case maps to camelCase, a flag without value is refused', (
   assert.throws(() => parseArgs(['stray']), /Unknown argument/);
 });
 
+test('server address: a bare host:port means http, /v1 is added, other schemes are refused', () => {
+  assert.equal(normalizeBaseUrl('localhost:11434'), 'http://localhost:11434/v1');
+  assert.equal(normalizeBaseUrl('127.0.0.1:1234/v1/'), 'http://127.0.0.1:1234/v1');
+  assert.equal(normalizeBaseUrl('https://box.lan:8000'), 'https://box.lan:8000/v1');
+  assert.throws(() => normalizeBaseUrl('file:///etc/passwd'), /Not an http/);
+  assert.throws(() => normalizeBaseUrl('ollama'), /Not an http/);
+});
+
 test('GitHub link: the JSON inline when it fits, a request to attach the file when not', () => {
   const small = { engine: { model: 'm' }, machine: { gpus: ['g'], cpu: 'c' }, benches: {} };
   assert.equal(githubIssueUrl(small).inline, true);
@@ -299,4 +309,126 @@ test('GitHub link: the JSON inline when it fits, a request to attach the file wh
   assert.equal(r.inline, false);
   assert.ok(r.url.length < MAX_ISSUE_URL);
   assert.ok(decodeURIComponent(r.url.replace(/\+/g, ' ')).includes('r.json'));
+});
+
+// ---- The page server (lib/ui-server.mjs) ----
+
+const MACHINE = { platform: 'linux', osRelease: '6.0', arch: 'x64', cpu: 'Fake CPU', cpuCores: 8, ramGb: 16, gpus: [], gpuNote: null };
+
+async function page(opts = {}) {
+  const ui = await startUi({ port: 0, openBrowser: false, out: outDir, datasetUrl: '', machine: MACHINE, now: () => Date.parse('2026-12-03T10:00:00Z'), ...opts });
+  const call = (path, body, headers = {}) =>
+    fetch(`http://127.0.0.1:${ui.port}${path}`, {
+      method: body ? 'POST' : 'GET',
+      headers: { 'x-bench-token': ui.token, 'content-type': 'application/json', ...headers },
+      body: body ? JSON.stringify(body) : undefined,
+    });
+  return { ui, call };
+}
+
+/** Read the event stream until `done` or `failed`; returns every event in order. */
+async function readEvents(ui) {
+  const res = await fetch(`http://127.0.0.1:${ui.port}/api/events?t=${ui.token}`);
+  const events = [];
+  let buf = '';
+  const dec = new TextDecoder();
+  for await (const chunk of res.body) {
+    buf += dec.decode(chunk, { stream: true });
+    let i;
+    while ((i = buf.indexOf('\n\n')) >= 0) {
+      const block = buf.slice(0, i);
+      buf = buf.slice(i + 2);
+      const event = /^event: (.*)$/m.exec(block)?.[1];
+      const data = JSON.parse(/^data: (.*)$/m.exec(block)?.[1] ?? 'null');
+      events.push({ event, data });
+      // Returning from inside `for await` cancels the stream.
+      if (event === 'done' || event === 'failed') return events;
+    }
+  }
+  return events;
+}
+
+test('page: the HTML is served with a CSP, and every API call needs the token', async () => {
+  const { ui, call } = await page();
+  try {
+    const home = await fetch(`http://127.0.0.1:${ui.port}/`);
+    assert.equal(home.status, 200);
+    assert.match(home.headers.get('content-security-policy'), /connect-src 'self'/);
+    assert.match(await home.text(), /Mnemosyne community bench/);
+    assert.equal((await call('/api/state', null, { 'x-bench-token': 'wrong' })).status, 401);
+    assert.equal((await fetch(`http://127.0.0.1:${ui.port}/api/state`)).status, 401);
+    const state = await (await call('/api/state')).json();
+    assert.equal(state.dataset.sha256, DATASET_SHA256);
+    assert.deepEqual(Object.keys(state.benches), ['speed', 'recall', 'tools']);
+  } finally {
+    await ui.close();
+  }
+});
+
+test('page: a request carrying another Host is refused (DNS rebinding)', async () => {
+  const { ui } = await page();
+  try {
+    const status = await new Promise((ok, fail) => {
+      const req = http.request({ host: '127.0.0.1', port: ui.port, path: `/api/state?t=${ui.token}`, headers: { host: `evil.example:${ui.port}` } }, (res) => {
+        res.resume();
+        ok(res.statusCode);
+      });
+      req.on('error', fail);
+      req.end();
+    });
+    assert.equal(status, 403);
+  } finally {
+    await ui.close();
+  }
+});
+
+test('page: a full run streams its steps, the result matches the terminal one, then goes to the gate', async () => {
+  const model = await fakeModelServer();
+  const gate = await fakeGate();
+  const { ui, call } = await page({ gateUrl: gate.url });
+  try {
+    const models = await (await call('/api/models', { baseUrl: model.url })).json();
+    assert.deepEqual(models.models, ['fake-7b']);
+    assert.equal((await call('/api/send', { where: 'gate' })).status, 409, 'nothing to send before a run');
+    const started = await call('/api/run', { baseUrl: model.url, model: 'fake-7b', quant: 'Q4_K_M', gpuNote: 'Radeon 16 GB', benches: ['speed', 'recall', 'tools'] });
+    assert.equal(started.status, 202);
+    assert.equal((await call('/api/run', { baseUrl: model.url, model: 'fake-7b', benches: ['speed'] })).status, 409, 'one run at a time');
+    const events = await readEvents(ui);
+    assert.deepEqual(events[0], { event: 'start', data: { benches: ['speed', 'recall', 'tools'] } });
+    assert.deepEqual(events.filter((e) => e.event === 'step').map((e) => e.data.index), [0, 1, 2]);
+    const done = events.at(-1);
+    assert.equal(done.event, 'done');
+    const { result } = done.data;
+    assert.equal(result.machine.gpuNote, 'Radeon 16 GB');
+    assert.equal(result.engine.quant, 'Q4_K_M');
+    assert.equal(result.benches.recall.correct, result.benches.recall.asked - 2);
+    const fixture = JSON.parse(await readFile(join(HERE, 'fixtures', 'sample-result.json'), 'utf8'));
+    assert.deepEqual(fieldPaths(result), fieldPaths(fixture), 'the page and the terminal build the same result');
+    // A page reloaded after the run sees it.
+    assert.equal((await (await call('/api/state')).json()).last.file, done.data.file);
+    const sent = await (await call('/api/send', { where: 'gate' })).json();
+    assert.equal(sent.ok, true);
+    assert.equal(gate.got.length, 1);
+    assert.deepEqual(gate.got[0], result);
+    assert.equal((await call('/api/send', { where: 'gate' })).status, 409, 'the same result is not sent twice');
+    assert.equal((await (await call('/api/state')).json()).sent, 'bench_1', 'a reloaded page knows it was sent');
+    const gh = await (await call('/api/send', { where: 'github' })).json();
+    assert.match(gh.url, /^https:\/\/github\.com\/Mnemosyne-OS\/MnemosyneOS---benchmarks\/issues\/new\?/);
+    assert.equal(gate.got.length, 1, 'the GitHub link sends nothing');
+  } finally {
+    await ui.close();
+    model.server.close();
+    gate.server.close();
+  }
+});
+
+test('page: a run without model or test, or with an unknown test, is refused', async () => {
+  const { ui, call } = await page();
+  try {
+    assert.equal((await call('/api/run', { baseUrl: 'http://127.0.0.1:1/v1', model: '', benches: ['speed'] })).status, 400);
+    assert.equal((await call('/api/run', { baseUrl: 'http://127.0.0.1:1/v1', model: 'm', benches: [] })).status, 400);
+    assert.equal((await call('/api/run', { baseUrl: 'http://127.0.0.1:1/v1', model: 'm', benches: ['steal'] })).status, 400);
+  } finally {
+    await ui.close();
+  }
 });

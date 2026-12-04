@@ -12,7 +12,11 @@ You need Node.js 18 or newer and a model server running on your machine: Ollama,
 node bench.mjs
 ```
 
-It asks for the server, the model and your GPU, then asks you to accept each bench one by one. Nothing needs installing.
+A page opens in your browser. It lists the model servers it found on your machine and their models. You tick the benches you accept, follow the progress, see the whole result, then choose where it goes. Keep the terminal window open while you use the page. Nothing needs installing.
+
+The page is served on `127.0.0.1` only, and its address carries a random key: another website open in your browser cannot drive it. `--no-browser` prints the address instead of opening it.
+
+Prefer the terminal? `node bench.mjs --cli` asks the same questions there.
 
 ## The three benches
 
@@ -64,4 +68,4 @@ The runner is MIT (`LICENSE-CODE` at the root of this repository). The dataset i
 node --test test/bench.test.mjs
 ```
 
-They run the whole flow against a fake model server and a fake gate on `127.0.0.1`.
+They run the whole flow, in the terminal and through the page server, against a fake model server and a fake gate on `127.0.0.1`.

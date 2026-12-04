@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mnemosyne community bench</title>
+<style>
+  /* ATELIER palette (Mnemosyne design system); every pair below is measured. */
+  :root {
+    --bg: #1b1d23; --panel: #242731; --panel2: #2a2d39; --line: #3a3e4d;
+    --txt: #d8dee9; --dim: #a3aaba; --green: #7bc96f; --amber: #e5b567;
+    --teal: #56b6a9; --on-teal: #10201d; --red: #e06c75;
+    --serif: Georgia, 'Times New Roman', serif;
+    --mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
+    --sans: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #efe3cc; --panel: #f8f0dd; --panel2: #e4d3b2; --line: #cdbb98;
+      --txt: #33291f; --dim: #5a4c3c; --green: #2f6b28; --amber: #8a5a12;
+      --teal: #2f6359; --on-teal: #f4efe2; --red: #a3372a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--txt); font: 16px/1.5 var(--sans); }
+  main { max-width: 880px; margin: 0 auto; padding: 48px 24px 96px; }
+  h1 { font: 400 31px/1.2 var(--serif); margin: 0 0 8px; }
+  h2 { font: 400 20px/1.3 var(--serif); margin: 0 0 16px; }
+  p { margin: 0 0 8px; max-width: 70ch; }
+  .lead { color: var(--dim); margin-bottom: 48px; }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 24px; margin-bottom: 32px; }
+  .meta, code, .mono { font-family: var(--mono); font-size: 13px; }
+  .meta { color: var(--dim); }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 16px; }
+  label.choice { display: flex; gap: 8px; align-items: flex-start; padding: 8px 16px; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; margin-bottom: 8px; background: var(--panel2); }
+  label.choice:has(input:checked) { border-color: var(--teal); }
+  label.choice input { margin-top: 4px; accent-color: var(--teal); }
+  label.choice small { display: block; color: var(--dim); }
+  input[type=text], select { font: 16px var(--sans); color: var(--txt); background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; min-height: 40px; }
+  input[type=text] { flex: 1; min-width: 240px; }
+  select { flex: 1; min-width: 240px; }
+  button { font: 600 16px var(--sans); border-radius: 8px; padding: 8px 24px; min-height: 40px; cursor: pointer; border: 1px solid var(--line); background: var(--panel2); color: var(--txt); }
+  button.primary { background: var(--teal); color: var(--on-teal); border-color: var(--teal); }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+  .field-label { display: block; font-size: 13px; color: var(--dim); margin-bottom: 4px; font-family: var(--mono); }
+  .error { color: var(--red); }
+  .ok { color: var(--green); }
+  a { color: var(--teal); font-weight: 600; }
+  .steps { list-style: none; padding: 0; margin: 0 0 16px; }
+  .steps li { padding: 4px 0; font-family: var(--mono); font-size: 13px; color: var(--dim); }
+  .steps li.now { color: var(--amber); }
+  .steps li.done { color: var(--green); }
+  pre { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 16px; margin: 0; max-height: 320px; overflow: auto; font: 13px/1.5 var(--mono); white-space: pre-wrap; word-break: break-word; }
+  .headline { font: 400 25px/1.3 var(--serif); margin: 0 0 16px; }
+  .advice { border-left: 3px solid var(--amber); padding: 8px 16px; margin: 0 0 16px; }
+  details { margin: 16px 0; }
+  summary { cursor: pointer; color: var(--dim); }
+  .stamp { display: inline-block; font: 700 13px var(--mono); letter-spacing: 2px; color: var(--red); border: 2px solid var(--red); border-radius: 3px; padding: 4px 8px; transform: rotate(-2deg); animation: stamp .3s steps(3) both; }
+  @keyframes stamp { from { transform: scale(1.6) rotate(-6deg); opacity: 0; } to { transform: scale(1) rotate(-2deg); opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .stamp { animation: none; } }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Mnemosyne community bench</h1>
+    <p class="lead">Measure your local model on a fictional dataset. Nothing is sent unless you choose it. <span class="stamp">0% CLOUD</span></p>
+  </header>
+
+  <p id="fatal" class="error" hidden></p>
+
+  <section id="s-machine">
+    <h2>Your machine</h2>
+    <p id="machine" class="mono">Reading…</p>
+    <div id="gpu-ask" class="row" hidden>
+      <input id="gpu" type="text" maxlength="200" placeholder="Your GPU, e.g. Radeon RX 7800 XT 16 GB, Apple M2 Pro 32 GB, or none">
+    </div>
+    <p id="dataset" class="meta"></p>
+  </section>
+
+  <section id="s-server">
+    <h2>Model server</h2>
+    <div id="servers"><p class="meta">Looking for local servers…</p></div>
+    <div class="row">
+      <input id="base-url" type="text" placeholder="Or another address, e.g. http://127.0.0.1:11434/v1">
+      <button id="load-models" type="button">Load models</button>
+      <button id="rescan" type="button">Search again</button>
+    </div>
+    <p id="models-msg" class="meta"></p>
+    <div class="row">
+      <select id="model" disabled><option>Choose a server first</option></select>
+    </div>
+    <label class="field-label" for="quant">Quantisation, if you know it</label>
+    <div class="row" style="margin-bottom:0">
+      <input id="quant" type="text" maxlength="40" placeholder="Q4_K_M, fp16…">
+    </div>
+  </section>
+
+  <section id="s-tests">
+    <h2>Tests</h2>
+    <div id="benches"></div>
+    <div class="row" style="margin: 16px 0 0">
+      <button id="run" class="primary" type="button" disabled>Run the tests</button>
+      <span id="run-msg" class="meta"></span>
+    </div>
+  </section>
+
+  <section id="s-progress" hidden>
+    <h2>Progress</h2>
+    <ul id="steps" class="steps"></ul>
+    <pre id="log" aria-live="polite"></pre>
+  </section>
+
+  <section id="s-result" hidden>
+    <h2>Result</h2>
+    <p id="headline" class="headline"></p>
+    <p id="advice" class="advice" hidden></p>
+    <p class="meta">Saved on this machine: <code id="file"></code></p>
+    <details>
+      <summary>See the whole result, exactly as it would be sent</summary>
+      <pre id="json"></pre>
+    </details>
+    <div class="row">
+      <button id="send-gate" class="primary" type="button">Send to Mnemosyne</button>
+      <button id="send-github" type="button">Open a GitHub issue</button>
+      <button id="keep" type="button">Keep it here</button>
+    </div>
+    <p id="send-msg" class="meta"></p>
+  </section>
+</main>
+
+<script>
+'use strict';
+// Built with textContent only: model ids and server answers never become HTML.
+const TOKEN = new URLSearchParams(location.search).get('t') || '';
+const $ = (id) => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => {
+  const n = document.createElement(tag);
+  Object.assign(n, props);
+  for (const k of kids) n.append(k);
+  return n;
+};
+
+async function api(path, body) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 15000);
+  try {
+    const res = await fetch(path, {
+      method: body ? 'POST' : 'GET',
+      headers: { 'x-bench-token': TOKEN, ...(body ? { 'content-type': 'application/json' } : {}) },
+      body: body ? JSON.stringify(body) : undefined,
+      signal: ctrl.signal,
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+    return data;
+  } catch (err) {
+    throw new Error(err.name === 'AbortError' ? 'No answer within 15 s.' : err.message);
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+let state = null;
+let chosenUrl = '';
+let benchKeys = [];
+
+function describe(m) {
+  const gpu = m.gpus.length ? m.gpus.join(' + ') : (m.gpuNote || 'GPU not detected');
+  return `${m.cpu}, ${m.cpuCores} threads, ${m.ramGb} GB RAM, ${gpu} · ${m.platform} ${m.arch}`;
+}
+
+function renderBenches() {
+  const box = $('benches');
+  box.replaceChildren();
+  benchKeys = Object.keys(state.benches);
+  for (const key of benchKeys) {
+    const b = state.benches[key];
+    const input = el('input', { type: 'checkbox', checked: true, value: key });
+    input.addEventListener('change', updateRun);
+    box.append(el('label', { className: 'choice' }, input,
+      el('span', {}, el('strong', { textContent: b.title }), el('small', { textContent: `${b.what} About ${b.minutes} min.` }))));
+  }
+}
+
+async function scan() {
+  const box = $('servers');
+  box.replaceChildren(el('p', { className: 'meta', textContent: 'Looking for local servers…' }));
+  try {
+    const { servers } = await api('/api/servers');
+    box.replaceChildren();
+    if (!servers.length) {
+      box.append(el('p', { className: 'meta', textContent: 'No server found on the usual ports (Ollama, LM Studio, llama.cpp, vLLM, Jan, KoboldCpp). Start yours, then search again, or type its address.' }));
+      return;
+    }
+    servers.forEach((s, i) => {
+      const input = el('input', { type: 'radio', name: 'server', value: s.url });
+      input.addEventListener('change', () => pickServer(s.url, s.models));
+      box.append(el('label', { className: 'choice' }, input,
+        el('span', {}, el('strong', { textContent: s.name }),
+          el('small', { textContent: `${s.url} · ${s.models.length} model${s.models.length === 1 ? '' : 's'}` }))));
+      if (i === 0) { input.checked = true; pickServer(s.url, s.models); }
+    });
+  } catch (err) {
+    box.replaceChildren(el('p', { className: 'error', textContent: `Search failed: ${err.message}` }));
+  }
+}
+
+function pickServer(url, models) {
+  chosenUrl = url;
+  $('base-url').value = '';
+  fillModels(models);
+}
+
+function fillModels(models) {
+  const sel = $('model');
+  sel.replaceChildren(...models.map((m) => el('option', { value: m, textContent: m })));
+  sel.disabled = !models.length;
+  $('models-msg').textContent = models.length ? '' : 'This server lists no model. Load one in it, then search again.';
+  $('models-msg').className = 'meta';
+  updateRun();
+}
+
+async function loadTyped() {
+  const typed = $('base-url').value.trim();
+  if (!typed) return;
+  $('models-msg').textContent = 'Asking the server…';
+  try {
+    const { baseUrl, models } = await api('/api/models', { baseUrl: typed });
+    for (const r of document.querySelectorAll('input[name=server]')) r.checked = false;
+    chosenUrl = baseUrl;
+    fillModels(models);
+  } catch (err) {
+    $('models-msg').textContent = err.message;
+    $('models-msg').className = 'error';
+  }
+}
+
+function chosenBenches() {
+  return [...document.querySelectorAll('#benches input:checked')].map((i) => i.value);
+}
+
+let running = false;
+function updateRun() {
+  const ready = state && state.dataset && chosenUrl && !$('model').disabled && chosenBenches().length && !running;
+  $('run').disabled = !ready;
+}
+
+function setRunning(on) {
+  running = on;
+  for (const id of ['load-models', 'rescan', 'base-url', 'model', 'quant', 'gpu']) $(id).disabled = on;
+  for (const i of document.querySelectorAll('#benches input, input[name=server]')) i.disabled = on;
+  $('run-msg').textContent = on ? 'Running. Keep this page and the terminal window open.' : '';
+  updateRun();
+}
+
+function showSteps(keys) {
+  $('steps').replaceChildren(...keys.map((k) => {
+    const li = el('li', { textContent: `○ ${state.benches[k]?.title ?? k}` });
+    li.dataset.key = k;
+    return li;
+  }));
+}
+
+function markStep(index) {
+  [...$('steps').children].forEach((li, i) => {
+    const title = state.benches[li.dataset.key]?.title ?? li.dataset.key;
+    li.className = i < index ? 'done' : i === index ? 'now' : '';
+    li.textContent = `${i < index ? '✓' : i === index ? '▶' : '○'} ${title}`;
+  });
+}
+
+function appendLog(line) {
+  const pre = $('log');
+  pre.textContent += line + '\n';
+  pre.scrollTop = pre.scrollHeight;
+}
+
+function showResult(done) {
+  markStep(Infinity);
+  $('s-result').hidden = false;
+  $('headline').textContent = done.headline;
+  $('advice').hidden = !done.advice;
+  $('advice').textContent = done.advice || '';
+  $('file').textContent = done.file;
+  $('json').textContent = JSON.stringify(done.result, null, 2);
+  for (const id of ['send-gate', 'send-github', 'keep']) $(id).disabled = false;
+  $('send-msg').className = state.sent ? 'ok' : 'meta';
+  $('send-msg').textContent = state.sent ? `Sent. Thank you! (id ${state.sent})` : '';
+  if (state.sent) $('send-gate').disabled = true;
+  $('s-result').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+let source = null;
+function listen() {
+  if (source) source.close();
+  source = new EventSource(`/api/events?t=${encodeURIComponent(TOKEN)}`);
+  source.addEventListener('start', (e) => {
+    $('log').textContent = '';
+    showSteps(JSON.parse(e.data).benches);
+  });
+  source.addEventListener('log', (e) => appendLog(JSON.parse(e.data).line));
+  source.addEventListener('step', (e) => markStep(JSON.parse(e.data).index));
+  source.addEventListener('done', (e) => {
+    setRunning(false);
+    showResult(JSON.parse(e.data));
+  });
+  source.addEventListener('failed', (e) => {
+    setRunning(false);
+    appendLog(`✖ ${JSON.parse(e.data).message}`);
+    $('run-msg').textContent = 'The run stopped. Read the last lines above.';
+    $('run-msg').className = 'error';
+  });
+}
+
+async function run() {
+  const benches = chosenBenches();
+  $('s-progress').hidden = false;
+  $('s-result').hidden = true;
+  $('log').textContent = '';
+  $('run-msg').className = 'meta';
+  showSteps(benches);
+  setRunning(true);
+  try {
+    await api('/api/run', {
+      baseUrl: chosenUrl, model: $('model').value, quant: $('quant').value.trim() || null,
+      gpuNote: $('gpu').value.trim() || null, benches,
+    });
+    // After the run exists: the stream replays it from its first event, never the previous run's.
+    listen();
+  } catch (err) {
+    setRunning(false);
+    $('run-msg').textContent = err.message;
+    $('run-msg').className = 'error';
+  }
+}
+
+async function send(where) {
+  const msg = $('send-msg');
+  msg.className = 'meta';
+  if (where === 'keep') {
+    msg.textContent = 'Kept here only. Nothing was sent.';
+    return;
+  }
+  for (const id of ['send-gate', 'send-github']) $(id).disabled = true;
+  msg.textContent = where === 'gate' ? 'Sending…' : 'Preparing the issue…';
+  try {
+    const r = await api('/api/send', { where });
+    if (where === 'gate') {
+      if (r.ok) { state.sent = r.id; msg.textContent = `Sent. Thank you! (id ${r.id})`; msg.className = 'ok'; }
+      else { msg.textContent = `Not sent: ${r.why}. The file is still yours to share.`; msg.className = 'error'; $('send-gate').disabled = false; }
+    } else {
+      // A visible link: some browsers block a tab opened after a wait, and say nothing.
+      const a = el('a', { href: r.url, target: '_blank', rel: 'noopener', textContent: 'Open the prefilled GitHub issue' });
+      const note = r.inline
+        ? ' Check the text, then submit it from your account.'
+        : ` The result is too long for a link: attach ${r.file} to the issue.`;
+      msg.replaceChildren(a, note);
+      window.open(r.url, '_blank', 'noopener');
+    }
+  } catch (err) {
+    msg.textContent = err.message;
+    msg.className = 'error';
+  } finally {
+    $('send-github').disabled = false;
+    if (msg.className !== 'ok') $('send-gate').disabled = false;
+  }
+}
+
+async function start() {
+  try {
+    state = await api('/api/state');
+  } catch (err) {
+    $('fatal').hidden = false;
+    $('fatal').textContent = TOKEN
+      ? `This page cannot reach the bench (${err.message}). Is the terminal window still open?`
+      : 'This address has no key. Open the link the terminal printed.';
+    return;
+  }
+  $('machine').textContent = describe(state.machine);
+  $('gpu-ask').hidden = state.machine.gpus.length > 0;
+  $('dataset').textContent = state.dataset
+    ? `Dataset ${state.dataset.id} v${state.dataset.version} · sha256 ${state.dataset.sha256.slice(0, 12)}… · runner ${state.version}`
+    : `No dataset: ${state.datasetError}`;
+  if (!state.dataset) $('dataset').className = 'error';
+  $('send-gate').textContent = `Send to Mnemosyne (${state.gateHost})`;
+  renderBenches();
+  $('load-models').addEventListener('click', loadTyped);
+  $('base-url').addEventListener('keydown', (e) => { if (e.key === 'Enter') loadTyped(); });
+  $('rescan').addEventListener('click', scan);
+  $('model').addEventListener('change', updateRun);
+  $('run').addEventListener('click', run);
+  $('send-gate').addEventListener('click', () => send('gate'));
+  $('send-github').addEventListener('click', () => send('github'));
+  $('keep').addEventListener('click', () => send('keep'));
+  // A page reloaded during or after a run picks the run back up.
+  if (state.hasRun) {
+    $('s-progress').hidden = false;
+    if (state.running) setRunning(true);
+    listen();
+  }
+  await scan();
+}
+
+window.addEventListener('beforeunload', () => { if (source) source.close(); });
+start();
+</script>
+</body>
+</html>

@@ -19,7 +19,9 @@ export const KNOWN_LOCAL_SERVERS = [
 
 /** `http://localhost:11434` → `http://localhost:11434/v1`; a path ending in /vN is kept. */
 export function normalizeBaseUrl(raw) {
-  const s = String(raw ?? '').trim().replace(/\/+$/, '');
+  let s = String(raw ?? '').trim().replace(/\/+$/, '');
+  // People type "localhost:11434": a bare host:port means http.
+  if (/^[a-z0-9.-]+:\d+(\/|$)/i.test(s)) s = `http://${s}`;
   if (!/^https?:\/\//i.test(s)) throw new Error(`Not an http(s) address: "${raw}"`);
   return /\/v\d+$/.test(s) ? s : `${s}/v1`;
 }
