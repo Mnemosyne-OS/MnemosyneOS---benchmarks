@@ -1,0 +1,25 @@
+{
+  "id": "20261206-161859-b44b",
+  "name": "community sweep 06/12: Spark-X2.5-1.7B speed on CPU",
+  "command": "bash <campaign>/run-other.sh <models>/XHToken__Spark-X2.5-1.7B-GGUF/1f7fa33b1245/Spark-X2.5-1.7B-Q4_K_M.gguf Spark-X2.5-1.7B Q4_K_M cpu",
+  "needs": [
+    "cpu",
+    "ram"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "06/12 sweep, CPU column: speed only on the Core Ultra 7 155H, same frozen runner d90bd4939.",
+  "series": "community-sweep-speed-cpu",
+  "tags": {
+    "model": "Spark-X2.5-1.7B"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T20:18:59.674Z",
+  "startedAt": "2026-12-06T20:24:40.759Z",
+  "endedAt": "2026-12-06T20:26:00.259Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

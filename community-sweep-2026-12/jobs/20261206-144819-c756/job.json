@@ -1,0 +1,30 @@
+{
+  "id": "20261206-144819-c756",
+  "name": "community sweep 06/12: OCC-4B recall+tools (-nothink)",
+  "command": "bash <campaign>/run-one.sh <models>/occ-ai__OCC-4B-GGUF/76d4b2385b56/OCC-4B-Q4_K_M.gguf OCC-4B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [
+    "OUT_SUFFIX",
+    "SRV_ARGS"
+  ],
+  "note": "Continuous sweep 06/12 (wave 5): reasoning off on the reasoning models, after Qwen3.5-0.8B went 1/18 -> 18/18. Frozen runner d90bd4939, b12774 CUDA.",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "OCC-4B"
+  },
+  "after": [
+    "20261206-144818-d534"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:48:19.290Z",
+  "startedAt": "2026-12-06T18:59:26.376Z",
+  "endedAt": "2026-12-06T19:00:06.541Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

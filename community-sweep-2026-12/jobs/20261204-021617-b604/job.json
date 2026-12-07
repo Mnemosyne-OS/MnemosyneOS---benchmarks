@@ -1,0 +1,26 @@
+{
+  "id": "20261204-021617-b604",
+  "name": "community sweep: gemma-4-E4B-it Q4_K_M speed",
+  "command": "bash <campaign>/run-one.sh <models>/unsloth__gemma-4-E4B-it-GGUF/bfc15c382204/gemma-4-E4B-it-Q4_K_M.gguf gemma-4-E4B-it Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Night sweep 04/12: the public community bench (runner 0.2.0 frozen, llama-server b12774 CUDA, RTX 4050, every layer on the card) on every local GGUF that fits 6 GB, so LFM3/LFM2.5 can be compared with Qwen, Gemma, Phi, Granite, SmolLM at the same quant.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "gemma-4-E4B-it",
+    "build": "b12774"
+  },
+  "after": [],
+  "status": "failed",
+  "submittedAt": "2026-12-04T06:16:17.203Z",
+  "startedAt": "2026-12-04T06:42:00.290Z",
+  "endedAt": "2026-12-04T06:42:08.384Z",
+  "exitCode": 3,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-04"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "20261206-150405-b355",
+  "name": "community sweep 06/12: download facebook/MobileLLM-R2-2.5B-GGUF",
+  "command": "bash <campaign>/fetch.sh facebook/MobileLLM-R2-2.5B-GGUF 461f6315a587c3615e3a749e7834fdfc6097bc2f MobileLLM-R2-Q4_K_M.gguf 7970fbcd343c29fe4cfe3ff9fef4ca013f26cb35082fd4b1ceb562f11a23b1f6",
+  "needs": [
+    "net"
+  ],
+  "measures": false,
+  "timeoutMs": 10800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 6): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "failed",
+  "submittedAt": "2026-12-06T19:04:05.467Z",
+  "startedAt": "2026-12-06T19:04:05.753Z",
+  "endedAt": "2026-12-06T19:05:01.318Z",
+  "exitCode": 4,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

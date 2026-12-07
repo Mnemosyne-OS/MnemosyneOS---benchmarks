@@ -1,0 +1,22 @@
+{
+  "id": "20261206-124847-fe03",
+  "name": "community sweep 06/12: download KRAFTON/Raon-1-nano-gguf",
+  "command": "bash <campaign>/fetch.sh KRAFTON/Raon-1-nano-gguf 67d566c2064079b67d0623c5a4acb981e13475cb raon-1-nano-Q4_K_M.gguf 90e9ea83613626457c1249bb85e8d8471dd8874e62b4fa707d40c96737d764b6",
+  "needs": [
+    "net"
+  ],
+  "measures": false,
+  "timeoutMs": 10800000,
+  "envNames": [],
+  "note": "Sweep 06/12: models never run through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, RTX 4050, every layer on the card).",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T16:48:47.119Z",
+  "startedAt": "2026-12-06T16:50:21.339Z",
+  "endedAt": "2026-12-06T16:54:04.794Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

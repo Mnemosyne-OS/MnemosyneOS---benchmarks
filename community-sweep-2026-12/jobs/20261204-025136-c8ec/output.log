@@ -1,0 +1,125 @@
+benchq: job 20261204-025136-c8ec "community sweep: SmolLM3-3B Q4_K_M speed on arc"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-other.sh <models>/ggml-org__SmolLM3-3B-GGUF/4965cb60b150/SmolLM3-Q4_K_M.gguf SmolLM3-3B Q4_K_M arc
+benchq: started 2026-12-04T07:16:47.152Z
+
+device: Vulkan0 (  Vulkan0: Intel(R) Arc(TM) Graphics (18308 MiB, 17540 MiB free))
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 0.9.0-dev (build 12340, commit 8954f1948)
+model:  <models>/ggml-org__SmolLM3-3B-GGUF/4965cb60b150/SmolLM3-Q4_K_M.gguf (Q4_K_M), speed on arc
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 3x2s
+0.03.528.688 W resolve_fused_ops: layer 0 is assigned to device Vulkan0 but Flash Attention over K/V rows is assigned to device CPU (usually due to missing support)
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 24.4 tok/s, first token 360 ms
+  short #2: 24.4 tok/s, first token 357 ms
+  short #3: 24.4 tok/s, first token 344 ms
+  long #1: 16 tok/s, first token 9169 ms
+  long #2: 15.4 tok/s, first token 10030 ms
+  long #3: 16 tok/s, first token 10307 ms
+
+SmolLM3-3B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 24.4 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T07:16:54.742Z",
+  "finishedAt": "2026-12-04T07:18:28.000Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "SmolLM3-3B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 1045,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 274,
+          "outputTokens": 200,
+          "ttftMs": 360,
+          "genTokPerSec": 24.4,
+          "promptTokPerSec": 116.2,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 274,
+          "outputTokens": 200,
+          "ttftMs": 357,
+          "genTokPerSec": 24.4,
+          "promptTokPerSec": 111,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 272,
+          "outputTokens": 200,
+          "ttftMs": 344,
+          "genTokPerSec": 24.4,
+          "promptTokPerSec": 106.7,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2465,
+          "outputTokens": 200,
+          "ttftMs": 9169,
+          "genTokPerSec": 16,
+          "promptTokPerSec": 278.3,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2463,
+          "outputTokens": 200,
+          "ttftMs": 10030,
+          "genTokPerSec": 15.4,
+          "promptTokPerSec": 266.7,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2464,
+          "outputTokens": 200,
+          "ttftMs": 10307,
+          "genTokPerSec": 16,
+          "promptTokPerSec": 279.2,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/SmolLM3-3B/speed-arc\2026-12-04T07-16-54-742Z-SmolLM3-3B.json
+Kept here only. Nothing was sent.
+
+benchq: ended 2026-12-04T07:18:30.353Z code=0 signal=null

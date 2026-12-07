@@ -1,0 +1,27 @@
+{
+  "id": "20261206-131432-94c1",
+  "name": "community sweep 06/12: WePocketModel1.0-4B Q4_K_M recall+tools",
+  "command": "bash <campaign>/run-try.sh <models>/tencent__WePocketModel1.0-4B-GGUF/43d7fa047cde/language-Q4_K_M.gguf WePocketModel1.0-4B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 2): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "WePocketModel1.0-4B"
+  },
+  "after": [
+    "20261206-131432-e0e2"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:14:32.999Z",
+  "startedAt": "2026-12-06T17:22:22.512Z",
+  "endedAt": "2026-12-06T17:22:53.992Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

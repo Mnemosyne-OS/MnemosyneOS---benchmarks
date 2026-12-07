@@ -1,0 +1,124 @@
+benchq: job 20261206-161857-a9a1 "community sweep 06/12: LFM3-1.7B speed on CPU"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-other.sh <models>/LiquidAI__LFM3-1.7B-GGUF/cd0c74c575b5/LFM3-1.7B-Q4_K_M.gguf LFM3-1.7B Q4_K_M cpu
+benchq: started 2026-12-06T20:18:57.389Z
+
+device: CPU
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 0.9.0-dev (build 12340, commit 8954f1948)
+model:  <models>/LiquidAI__LFM3-1.7B-GGUF/cd0c74c575b5/LFM3-1.7B-Q4_K_M.gguf (Q4_K_M), speed on cpu
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 31.6 tok/s, first token 166 ms
+  short #2: 36 tok/s, first token 177 ms
+  short #3: 36.1 tok/s, first token 170 ms
+  long #1: 34.5 tok/s, first token 8918 ms
+  long #2: 34.1 tok/s, first token 9179 ms
+  long #3: 34 tok/s, first token 9176 ms
+
+LFM3-1.7B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 36 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T20:19:02.688Z",
+  "finishedAt": "2026-12-06T20:20:05.666Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "LFM3-1.7B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 387,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 37,
+          "outputTokens": 200,
+          "ttftMs": 166,
+          "genTokPerSec": 31.6,
+          "promptTokPerSec": 228.4,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 36,
+          "outputTokens": 200,
+          "ttftMs": 177,
+          "genTokPerSec": 36,
+          "promptTokPerSec": 208.5,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 36,
+          "outputTokens": 200,
+          "ttftMs": 170,
+          "genTokPerSec": 36.1,
+          "promptTokPerSec": 216.5,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2284,
+          "outputTokens": 200,
+          "ttftMs": 8918,
+          "genTokPerSec": 34.5,
+          "promptTokPerSec": 256.4,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2284,
+          "outputTokens": 200,
+          "ttftMs": 9179,
+          "genTokPerSec": 34.1,
+          "promptTokPerSec": 249.3,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2284,
+          "outputTokens": 200,
+          "ttftMs": 9176,
+          "genTokPerSec": 34,
+          "promptTokPerSec": 249.4,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/LFM3-1.7B/speed-cpu\2026-12-06T20-19-02-688Z-LFM3-1.7B.json
+Kept here only. Nothing was sent.
+
+benchq: ended 2026-12-06T20:20:08.143Z code=0 signal=null

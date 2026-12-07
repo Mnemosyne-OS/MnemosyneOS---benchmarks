@@ -1,0 +1,288 @@
+benchq: job 20261206-131737-99cb "community sweep 06/12: Supra2.5-Pro-Instruct Q4_K_M recall+tools"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-try.sh <models>/SupraLabs__Supra2.5-Pro-Instruct/78901d93df03/Supra2.5-65M.Q4_K_M.gguf Supra2.5-Pro-Instruct Q4_K_M recall,tools
+benchq: started 2026-12-06T18:28:02.963Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/SupraLabs__Supra2.5-Pro-Instruct/78901d93df03/Supra2.5-65M.Q4_K_M.gguf (Q4_K_M), benches: recall,tools
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 1x2s
+offload check: VRAM 469 -> 1128 MiB (+659), weights 51 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 10.81 W, [N/A], 1128 MiB, 6141 MiB, 16 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Notebook recall
+  q01 (short) failed: HTTP 400: {"error":{"code":400,"message":"request (2105 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2105,"n_ctx":512}}
+  q02 (short) failed: HTTP 400: {"error":{"code":400,"message":"request (2109 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2109,"n_ctx":512}}
+  q03 (short) failed: HTTP 400: {"error":{"code":400,"message":"request (2100 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2100,"n_ctx":512}}
+  q04 (short) failed: HTTP 400: {"error":{"code":400,"message":"request (2108 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2108,"n_ctx":512}}
+  q05 (short) failed: HTTP 400: {"error":{"code":400,"message":"request (2110 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2110,"n_ctx":512}}
+  q06 (short) failed: HTTP 400: {"error":{"code":400,"message":"request (2101 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2101,"n_ctx":512}}
+  q07 (short) failed: HTTP 400: {"error":{"code":400,"message":"request (2103 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2103,"n_ctx":512}}
+  q08 (short) failed: HTTP 400: {"error":{"code":400,"message":"request (2101 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2101,"n_ctx":512}}
+  q09 (short) failed: HTTP 400: {"error":{"code":400,"message":"request (2105 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2105,"n_ctx":512}}
+  q10 (short) failed: HTTP 400: {"error":{"code":400,"message":"request (2101 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2101,"n_ctx":512}}
+  q11 (short) failed: HTTP 400: {"error":{"code":400,"message":"request (2107 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2107,"n_ctx":512}}
+  q12 (short) failed: HTTP 400: {"error":{"code":400,"message":"request (2100 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2100,"n_ctx":512}}
+  q02 (long) failed: HTTP 400: {"error":{"code":400,"message":"request (12695 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":12695,"n_ctx":512}}
+  q04 (long) failed: HTTP 400: {"error":{"code":400,"message":"request (12694 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":12694,"n_ctx":512}}
+  q06 (long) failed: HTTP 400: {"error":{"code":400,"message":"request (12687 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":12687,"n_ctx":512}}
+  q08 (long) failed: HTTP 400: {"error":{"code":400,"message":"request (12687 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":12687,"n_ctx":512}}
+  q10 (long) failed: HTTP 400: {"error":{"code":400,"message":"request (12687 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":12687,"n_ctx":512}}
+  q12 (long) failed: HTTP 400: {"error":{"code":400,"message":"request (12686 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":12686,"n_ctx":512}}
+
+▶ Tool calling
+  t01: wrong — called nothing
+  t02: wrong — called nothing
+  t03: wrong — called nothing
+  t04: wrong — called nothing
+  t05: wrong — called nothing
+  t06: wrong — called nothing
+  t07: wrong — called nothing
+  t08: right — called nothing
+
+⚠ The server seems to cut long prompts. In Ollama, raise the context (OLLAMA_CONTEXT_LENGTH=16384) and run again for a fair recall score.
+
+Supra2.5-Pro-Instruct on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — recall 0/18, tools 1/8
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T18:28:05.770Z",
+  "finishedAt": "2026-12-06T18:28:06.778Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Supra2.5-Pro-Instruct",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "recall": {
+      "asked": 18,
+      "correct": 0,
+      "truncatedSuspected": true,
+      "cases": [
+        {
+          "id": "q01",
+          "size": "short",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q02",
+          "size": "short",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q03",
+          "size": "short",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q04",
+          "size": "short",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q05",
+          "size": "short",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q06",
+          "size": "short",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q07",
+          "size": "short",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q08",
+          "size": "short",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q09",
+          "size": "short",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q10",
+          "size": "short",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q11",
+          "size": "short",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q12",
+          "size": "short",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q02",
+          "size": "long",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q04",
+          "size": "long",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q06",
+          "size": "long",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q08",
+          "size": "long",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q10",
+          "size": "long",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        },
+        {
+          "id": "q12",
+          "size": "long",
+          "ok": false,
+          "ms": null,
+          "promptTokens": null
+        }
+      ]
+    },
+    "tools": {
+      "asked": 8,
+      "correct": 1,
+      "mode": "native",
+      "cases": [
+        {
+          "id": "t01",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 95
+        },
+        {
+          "id": "t02",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 120
+        },
+        {
+          "id": "t03",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 52
+        },
+        {
+          "id": "t04",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 140
+        },
+        {
+          "id": "t05",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 43
+        },
+        {
+          "id": "t06",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 34
+        },
+        {
+          "id": "t07",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 319
+        },
+        {
+          "id": "t08",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 77
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/Supra2.5-Pro-Instruct/recall-tools\2026-12-06T18-28-05-770Z-Supra2.5-Pro-Instruct.json
+Kept here only. Nothing was sent.
+34.95 W, 1128 MiB, 75 %
+
+benchq: ended 2026-12-06T18:28:09.296Z code=0 signal=null

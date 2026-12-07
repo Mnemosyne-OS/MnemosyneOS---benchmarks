@@ -1,0 +1,127 @@
+benchq: job 20261206-143343-a6d8 "community sweep 06/12: Spark-X2.5-1.7B speed (-run2)"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-one.sh <models>/XHToken__Spark-X2.5-1.7B-GGUF/1f7fa33b1245/Spark-X2.5-1.7B-Q4_K_M.gguf Spark-X2.5-1.7B Q4_K_M speed
+benchq: started 2026-12-06T18:36:03.245Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/XHToken__Spark-X2.5-1.7B-GGUF/1f7fa33b1245/Spark-X2.5-1.7B-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 2024 MiB (+1555), weights 1056 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 12.42 W, [N/A], 2024 MiB, 6141 MiB, 4 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 103 tok/s, first token 75 ms
+  short #2: 103 tok/s, first token 50 ms
+  short #3: 103.6 tok/s, first token 52 ms
+  long #1: 95.3 tok/s, first token 506 ms
+  long #2: 94.2 tok/s, first token 527 ms
+  long #3: 97.2 tok/s, first token 541 ms
+
+Spark-X2.5-1.7B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 103 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T18:36:07.901Z",
+  "finishedAt": "2026-12-06T18:36:21.836Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Spark-X2.5-1.7B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 145,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 45,
+          "outputTokens": 200,
+          "ttftMs": 75,
+          "genTokPerSec": 103,
+          "promptTokPerSec": 524.7,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 45,
+          "outputTokens": 200,
+          "ttftMs": 50,
+          "genTokPerSec": 103,
+          "promptTokPerSec": 907.9,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 44,
+          "outputTokens": 200,
+          "ttftMs": 52,
+          "genTokPerSec": 103.6,
+          "promptTokPerSec": 848.1,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2660,
+          "outputTokens": 200,
+          "ttftMs": 506,
+          "genTokPerSec": 95.3,
+          "promptTokPerSec": 5375.5,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2660,
+          "outputTokens": 200,
+          "ttftMs": 527,
+          "genTokPerSec": 94.2,
+          "promptTokPerSec": 5325.7,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2661,
+          "outputTokens": 200,
+          "ttftMs": 541,
+          "genTokPerSec": 97.2,
+          "promptTokPerSec": 5202.6,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/Spark-X2.5-1.7B/speed-run2\2026-12-06T18-36-07-901Z-Spark-X2.5-1.7B.json
+Kept here only. Nothing was sent.
+40.77 W, 2030 MiB, 84 %
+
+benchq: ended 2026-12-06T18:36:24.351Z code=0 signal=null

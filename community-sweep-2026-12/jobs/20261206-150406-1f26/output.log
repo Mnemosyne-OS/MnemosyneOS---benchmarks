@@ -1,0 +1,8 @@
+benchq: job 20261206-150406-1f26 "community sweep 06/12: download AminiTech/Soma-1X-lite-GGUF"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh AminiTech/Soma-1X-lite-GGUF 1f69046c9f5e9cd3c5004cbcfe233ac845274812 Soma-1X-lite-Q8_0.gguf 389ee2aa6aa08f22b701f8fe7c208d5de94e44950a0ce6c6ef95e175de8cb901
+benchq: started 2026-12-06T19:05:02.006Z
+
+downloaded and checked: <models>/AminiTech__Soma-1X-lite-GGUF/1f69046c9f5e/Soma-1X-lite-Q8_0.gguf (2012011264 bytes)
+
+benchq: ended 2026-12-06T19:08:39.935Z code=0 signal=null

@@ -1,0 +1,29 @@
+{
+  "id": "20261206-143342-ed2d",
+  "name": "community sweep 06/12: WePocketModel1.0-2B recall+tools (-run2)",
+  "command": "bash <campaign>/run-one.sh <models>/tencent__WePocketModel1.0-2B-GGUF/dd02becf4693/language-Q4_K_M.gguf WePocketModel1.0-2B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [
+    "OUT_SUFFIX"
+  ],
+  "note": "Continuous sweep 06/12 (wave 4): repeat runs, reasoning-off reruns and Arc speed on the new small models, same frozen runner d90bd4939.",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "WePocketModel1.0-2B"
+  },
+  "after": [
+    "20261206-143341-c86a"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:33:42.192Z",
+  "startedAt": "2026-12-06T18:34:34.862Z",
+  "endedAt": "2026-12-06T18:34:52.243Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

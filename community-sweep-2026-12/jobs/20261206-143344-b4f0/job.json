@@ -1,0 +1,28 @@
+{
+  "id": "20261206-143344-b4f0",
+  "name": "community sweep 06/12: Qwen3.5-0.8B speed (-nothink)",
+  "command": "bash <campaign>/run-one.sh <models>/unsloth__Qwen3.5-0.8B-GGUF/6ab461498e20/Qwen3.5-0.8B-Q4_K_M.gguf Qwen3.5-0.8B Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [
+    "OUT_SUFFIX",
+    "SRV_ARGS"
+  ],
+  "note": "Continuous sweep 06/12 (wave 4): repeat runs, reasoning-off reruns and Arc speed on the new small models, same frozen runner d90bd4939.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "Qwen3.5-0.8B"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:33:44.295Z",
+  "startedAt": "2026-12-06T18:37:03.458Z",
+  "endedAt": "2026-12-06T18:37:17.489Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "20261206-143345-2d52",
+  "name": "community sweep 06/12: MiniCPM5-1B recall+tools (-nothink)",
+  "command": "bash <campaign>/run-one.sh <models>/openbmb__MiniCPM5-1B-GGUF/5385560dd3e2/MiniCPM5-1B-Q4_K_M.gguf MiniCPM5-1B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [
+    "OUT_SUFFIX",
+    "SRV_ARGS"
+  ],
+  "note": "Continuous sweep 06/12 (wave 4): repeat runs, reasoning-off reruns and Arc speed on the new small models, same frozen runner d90bd4939.",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "MiniCPM5-1B"
+  },
+  "after": [
+    "20261206-143345-ac03"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:33:45.831Z",
+  "startedAt": "2026-12-06T18:37:49.621Z",
+  "endedAt": "2026-12-06T18:40:46.320Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

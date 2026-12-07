@@ -1,0 +1,27 @@
+{
+  "id": "20261206-131436-d7df",
+  "name": "community sweep 06/12: LFM3-Omni-2B Q4_K_M speed",
+  "command": "bash <campaign>/run-try.sh <models>/LiquidAI__LFM3-Omni-2B-GGUF/d508b88f08a5/LFM3-Omni-2B-Q4_K_M.gguf LFM3-Omni-2B Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 2): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "LFM3-Omni-2B"
+  },
+  "after": [
+    "20261206-131436-182c"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:14:36.863Z",
+  "startedAt": "2026-12-06T17:44:51.484Z",
+  "endedAt": "2026-12-06T17:45:07.993Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

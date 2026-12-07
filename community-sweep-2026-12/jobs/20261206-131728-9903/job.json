@@ -1,0 +1,27 @@
+{
+  "id": "20261206-131728-9903",
+  "name": "community sweep 06/12: NVIDIA-Nemotron-3-Nano-4B Q4_K_M speed",
+  "command": "bash <campaign>/run-try.sh <models>/nvidia__NVIDIA-Nemotron-3-Nano-4B-GGUF/ba223d14e455/NVIDIA-Nemotron3-Nano-4B-Q4_K_M.gguf NVIDIA-Nemotron-3-Nano-4B Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 3): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "NVIDIA-Nemotron-3-Nano-4B"
+  },
+  "after": [
+    "20261206-131727-7af6"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:17:28.503Z",
+  "startedAt": "2026-12-06T18:13:49.744Z",
+  "endedAt": "2026-12-06T18:14:24.211Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

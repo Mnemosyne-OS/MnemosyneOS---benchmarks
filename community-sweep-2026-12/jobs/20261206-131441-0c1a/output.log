@@ -1,0 +1,8 @@
+benchq: job 20261206-131441-0c1a "community sweep 06/12: download nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB 2d9e14bfc11f514814d65fd3c1f7126ded6cc524 Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf ca72b685d193c997f7a118aa00d95bf82b6ca69de7b91e540b4b602ac570c014
+benchq: started 2026-12-06T17:49:08.549Z
+
+downloaded and checked: <models>/nvidia__NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/2d9e14bfc11f/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf (4094252352 bytes)
+
+benchq: ended 2026-12-06T17:56:19.425Z code=0 signal=null

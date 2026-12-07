@@ -1,0 +1,22 @@
+{
+  "id": "20261206-131436-182c",
+  "name": "community sweep 06/12: download LiquidAI/LFM3-Omni-2B-GGUF",
+  "command": "bash <campaign>/fetch.sh LiquidAI/LFM3-Omni-2B-GGUF d508b88f08a5b4286f2d2805a6a8d69a0ff44c72 LFM3-Omni-2B-Q4_K_M.gguf 9f8d30e9d4fd7a9349d586e077988229b3ca0a0e4ad730897563d1eccc9893e2",
+  "needs": [
+    "net"
+  ],
+  "measures": false,
+  "timeoutMs": 10800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 2): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:14:36.231Z",
+  "startedAt": "2026-12-06T17:33:41.028Z",
+  "endedAt": "2026-12-06T17:35:36.041Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

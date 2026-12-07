@@ -1,0 +1,28 @@
+{
+  "id": "20261206-144813-3b85",
+  "name": "community sweep 06/12: Qwen3-1.7B speed (-nothink)",
+  "command": "bash <campaign>/run-one.sh <models>/Qwen__Qwen3-1.7B-GGUF/90862c4b9d27/Qwen3-1.7B-Q8_0.gguf Qwen3-1.7B Q8_0 speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [
+    "OUT_SUFFIX",
+    "SRV_ARGS"
+  ],
+  "note": "Continuous sweep 06/12 (wave 5): reasoning off on the reasoning models, after Qwen3.5-0.8B went 1/18 -> 18/18. Frozen runner d90bd4939, b12774 CUDA.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "Qwen3-1.7B"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:48:13.772Z",
+  "startedAt": "2026-12-06T18:50:54.572Z",
+  "endedAt": "2026-12-06T18:51:15.168Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

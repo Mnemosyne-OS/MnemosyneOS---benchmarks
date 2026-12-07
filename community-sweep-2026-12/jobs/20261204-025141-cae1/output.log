@@ -1,0 +1,124 @@
+benchq: job 20261204-025141-cae1 "community sweep: Qwen3-4B Q4_K_M speed on cpu"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-other.sh <models>/Qwen__Qwen3-4B-GGUF/bc640142c66e/Qwen3-4B-Q4_K_M.gguf Qwen3-4B Q4_K_M cpu
+benchq: started 2026-12-04T07:30:44.201Z
+
+device: CPU
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 0.9.0-dev (build 12340, commit 8954f1948)
+model:  <models>/Qwen__Qwen3-4B-GGUF/bc640142c66e/Qwen3-4B-Q4_K_M.gguf (Q4_K_M), speed on cpu
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 3x2s
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 17.6 tok/s, first token 467 ms
+  short #2: 16.6 tok/s, first token 439 ms
+  short #3: 16.5 tok/s, first token 527 ms
+  long #1: 10.2 tok/s, first token 37323 ms
+  long #2: 9.8 tok/s, first token 38923 ms
+  long #3: 7.9 tok/s, first token 42145 ms
+
+Qwen3-4B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 16.6 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T07:30:50.107Z",
+  "finishedAt": "2026-12-04T07:34:29.151Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Qwen3-4B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 540,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 36,
+          "outputTokens": 200,
+          "ttftMs": 467,
+          "genTokPerSec": 17.6,
+          "promptTokPerSec": 102,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 36,
+          "outputTokens": 200,
+          "ttftMs": 439,
+          "genTokPerSec": 16.6,
+          "promptTokPerSec": 100.2,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 35,
+          "outputTokens": 200,
+          "ttftMs": 527,
+          "genTokPerSec": 16.5,
+          "promptTokPerSec": 78,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2531,
+          "outputTokens": 200,
+          "ttftMs": 37323,
+          "genTokPerSec": 10.2,
+          "promptTokPerSec": 68.2,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2531,
+          "outputTokens": 200,
+          "ttftMs": 38923,
+          "genTokPerSec": 9.8,
+          "promptTokPerSec": 65.7,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2529,
+          "outputTokens": 200,
+          "ttftMs": 42145,
+          "genTokPerSec": 7.9,
+          "promptTokPerSec": 61.5,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/Qwen3-4B/speed-cpu\2026-12-04T07-30-50-107Z-Qwen3-4B.json
+Kept here only. Nothing was sent.
+
+benchq: ended 2026-12-04T07:34:31.604Z code=0 signal=null

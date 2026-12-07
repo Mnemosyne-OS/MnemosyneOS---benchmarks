@@ -1,0 +1,127 @@
+benchq: job 20261206-131435-58e5 "community sweep 06/12: OpenFrogNano-4B Q4_K_M speed"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-try.sh <models>/bartowski__Tiiny_OpenFrogNano-4B-GGUF/fda227e0ccd4/Tiiny_OpenFrogNano-4B-Q4_K_M.gguf OpenFrogNano-4B Q4_K_M speed
+benchq: started 2026-12-06T17:37:15.742Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/bartowski__Tiiny_OpenFrogNano-4B-GGUF/fda227e0ccd4/Tiiny_OpenFrogNano-4B-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 3998 MiB (+3529), weights 2609 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 18.63 W, [N/A], 3998 MiB, 6141 MiB, 7 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 49.4 tok/s, first token 211 ms
+  short #2: 48 tok/s, first token 125 ms
+  short #3: 46.6 tok/s, first token 136 ms
+  long #1: 44.5 tok/s, first token 1309 ms
+  long #2: 45.8 tok/s, first token 1317 ms
+  long #3: 45.4 tok/s, first token 1332 ms
+
+OpenFrogNano-4B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 48 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T17:37:20.737Z",
+  "finishedAt": "2026-12-06T17:37:51.064Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "OpenFrogNano-4B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 251,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 36,
+          "outputTokens": 200,
+          "ttftMs": 211,
+          "genTokPerSec": 49.4,
+          "promptTokPerSec": 207.8,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 37,
+          "outputTokens": 200,
+          "ttftMs": 125,
+          "genTokPerSec": 48,
+          "promptTokPerSec": 410,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 39,
+          "outputTokens": 200,
+          "ttftMs": 136,
+          "genTokPerSec": 46.6,
+          "promptTokPerSec": 441.7,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2586,
+          "outputTokens": 200,
+          "ttftMs": 1309,
+          "genTokPerSec": 44.5,
+          "promptTokPerSec": 2029,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2588,
+          "outputTokens": 200,
+          "ttftMs": 1317,
+          "genTokPerSec": 45.8,
+          "promptTokPerSec": 2088.1,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2587,
+          "outputTokens": 200,
+          "ttftMs": 1332,
+          "genTokPerSec": 45.4,
+          "promptTokPerSec": 2051.5,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/OpenFrogNano-4B/speed\2026-12-06T17-37-20-737Z-OpenFrogNano-4B.json
+Kept here only. Nothing was sent.
+36.22 W, 4018 MiB, 96 %
+
+benchq: ended 2026-12-06T17:37:53.526Z code=0 signal=null

@@ -1,0 +1,22 @@
+{
+  "id": "20261206-131437-b013",
+  "name": "community sweep 06/12: download openbmb/MiniCPM5-2B-GGUF",
+  "command": "bash <campaign>/fetch.sh openbmb/MiniCPM5-2B-GGUF 8ad02b786ab81e33d465e1c80562640c55ab2877 MiniCPM5-2B-Q4_K_M.gguf ec2d5801640099e97d8d7e8003ad4d81f336e757811f03a26173dddf386602fd",
+  "needs": [
+    "net"
+  ],
+  "measures": false,
+  "timeoutMs": 10800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 2): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:14:37.535Z",
+  "startedAt": "2026-12-06T17:35:37.397Z",
+  "endedAt": "2026-12-06T17:38:24.494Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

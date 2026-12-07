@@ -1,0 +1,8 @@
+benchq: job 20261206-131727-7af6 "community sweep 06/12: download nvidia/NVIDIA-Nemotron-3-Nano-4B-GGUF"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh nvidia/NVIDIA-Nemotron-3-Nano-4B-GGUF ba223d14e45525f7fae81db77ea8cabeb2fc6c25 NVIDIA-Nemotron3-Nano-4B-Q4_K_M.gguf be5d9a656a51922f24f1f09a759cebb694e1f5d9728bf0ef9f8c972c5a0b5ef2
+benchq: started 2026-12-06T18:03:01.487Z
+
+downloaded and checked: <models>/nvidia__NVIDIA-Nemotron-3-Nano-4B-GGUF/ba223d14e455/NVIDIA-Nemotron3-Nano-4B-Q4_K_M.gguf (2837072864 bytes)
+
+benchq: ended 2026-12-06T18:07:58.726Z code=0 signal=null

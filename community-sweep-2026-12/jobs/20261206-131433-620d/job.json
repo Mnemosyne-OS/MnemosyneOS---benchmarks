@@ -1,0 +1,22 @@
+{
+  "id": "20261206-131433-620d",
+  "name": "community sweep 06/12: download bartowski/allenai_DR-Tulu2-4B-GGUF",
+  "command": "bash <campaign>/fetch.sh bartowski/allenai_DR-Tulu2-4B-GGUF 71847f39f71b2c9efa2eb76676c599f008e8fd22 allenai_DR-Tulu2-4B-Q4_K_M.gguf 06507ef35b9f538131b44a64bf49708578ecc615747a51edaba4d45e7e51dc08",
+  "needs": [
+    "net"
+  ],
+  "measures": false,
+  "timeoutMs": 10800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 2): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:14:33.357Z",
+  "startedAt": "2026-12-06T17:21:48.379Z",
+  "endedAt": "2026-12-06T17:28:44.396Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

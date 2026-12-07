@@ -1,0 +1,127 @@
+benchq: job 20261204-025021-87ff "community sweep: gemma-4-E4B-it Q4_K_M speed (PLE in RAM, guard at 50 %)"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-one.sh <models>/unsloth__gemma-4-E4B-it-GGUF/bfc15c382204/gemma-4-E4B-it-Q4_K_M.gguf gemma-4-E4B-it Q4_K_M speed
+benchq: started 2026-12-04T06:52:05.681Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/unsloth__gemma-4-E4B-it-GGUF/bfc15c382204/gemma-4-E4B-it-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 3x2s
+offload check: VRAM 454 -> 3925 MiB (+3471), weights 4746 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 11.97 W, [N/A], 3925 MiB, 6141 MiB, 0 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 47.7 tok/s, first token 509 ms
+  short #2: 47.8 tok/s, first token 150 ms
+  short #3: 47.7 tok/s, first token 149 ms
+  long #1: 46.3 tok/s, first token 822 ms
+  long #2: 45.8 tok/s, first token 853 ms
+  long #3: 46.3 tok/s, first token 858 ms
+
+gemma-4-E4B-it on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 47.7 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T06:52:12.876Z",
+  "finishedAt": "2026-12-04T06:52:41.406Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "gemma-4-E4B-it",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 170,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 44,
+          "outputTokens": 200,
+          "ttftMs": 509,
+          "genTokPerSec": 47.7,
+          "promptTokPerSec": 85.2,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 45,
+          "outputTokens": 200,
+          "ttftMs": 150,
+          "genTokPerSec": 47.8,
+          "promptTokPerSec": 563.2,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 41,
+          "outputTokens": 200,
+          "ttftMs": 149,
+          "genTokPerSec": 47.7,
+          "promptTokPerSec": 519.2,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2575,
+          "outputTokens": 200,
+          "ttftMs": 822,
+          "genTokPerSec": 46.3,
+          "promptTokPerSec": 3510.7,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2576,
+          "outputTokens": 200,
+          "ttftMs": 853,
+          "genTokPerSec": 45.8,
+          "promptTokPerSec": 3543.1,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2576,
+          "outputTokens": 200,
+          "ttftMs": 858,
+          "genTokPerSec": 46.3,
+          "promptTokPerSec": 3496,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/gemma-4-E4B-it/speed\2026-12-04T06-52-12-876Z-gemma-4-E4B-it.json
+Kept here only. Nothing was sent.
+47.99 W, 3949 MiB, 96 %
+
+benchq: ended 2026-12-04T06:52:43.902Z code=0 signal=null

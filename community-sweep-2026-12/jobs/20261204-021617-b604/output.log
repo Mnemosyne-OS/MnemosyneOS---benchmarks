@@ -1,0 +1,14 @@
+benchq: job 20261204-021617-b604 "community sweep: gemma-4-E4B-it Q4_K_M speed"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-one.sh <models>/unsloth__gemma-4-E4B-it-GGUF/bfc15c382204/gemma-4-E4B-it-Q4_K_M.gguf gemma-4-E4B-it Q4_K_M speed
+benchq: started 2026-12-04T06:42:00.346Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/unsloth__gemma-4-E4B-it-GGUF/bfc15c382204/gemma-4-E4B-it-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 3x2s
+offload check: VRAM 454 -> 3925 MiB (+3471), weights 4746 MiB
+FAIL: the server took less VRAM than 90 % of the weights, not every layer is on the GPU
+
+benchq: ended 2026-12-04T06:42:08.384Z code=3 signal=null

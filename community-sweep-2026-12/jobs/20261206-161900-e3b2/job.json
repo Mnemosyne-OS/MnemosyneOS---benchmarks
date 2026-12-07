@@ -1,0 +1,25 @@
+{
+  "id": "20261206-161900-e3b2",
+  "name": "community sweep 06/12: gemma-4-E2B-it-qat-q4_0 speed on CPU",
+  "command": "bash <campaign>/run-other.sh <models>/google__gemma-4-E2B-it-qat-q4_0-gguf/675cff42a74c/gemma-4-E2B_q4_0-it.gguf gemma-4-E2B-it-qat-q4_0 Q4_0 cpu",
+  "needs": [
+    "cpu",
+    "ram"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "06/12 sweep, CPU column: speed only on the Core Ultra 7 155H, same frozen runner d90bd4939.",
+  "series": "community-sweep-speed-cpu",
+  "tags": {
+    "model": "gemma-4-E2B-it-qat-q4_0"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T20:19:00.273Z",
+  "startedAt": "2026-12-06T20:26:01.047Z",
+  "endedAt": "2026-12-06T20:27:40.068Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

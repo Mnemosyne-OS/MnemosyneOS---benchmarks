@@ -1,0 +1,8 @@
+benchq: job 20261206-131732-ba69 "community sweep 06/12: download google/gemma-4-E2B-it-qat-q4_0-gguf"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh google/gemma-4-E2B-it-qat-q4_0-gguf 675cff42a74c774d6cb76f76d8eacb49b48c9b93 gemma-4-E2B_q4_0-it.gguf fa401b55b07ee70a54c6dae3903c783a6e65064312529ea57175cb5f8dec6634
+benchq: started 2026-12-06T18:15:18.123Z
+
+downloaded and checked: <models>/google__gemma-4-E2B-it-qat-q4_0-gguf/675cff42a74c/gemma-4-E2B_q4_0-it.gguf (3349516256 bytes)
+
+benchq: ended 2026-12-06T18:21:15.392Z code=0 signal=null

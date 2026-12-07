@@ -1,0 +1,8 @@
+benchq: job 20261206-131726-b2a6 "community sweep 06/12: download openbmb/MiniCPM5-1B-GGUF"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh openbmb/MiniCPM5-1B-GGUF 5385560dd3e232bcc3577fd9442c332cad2facbd MiniCPM5-1B-Q4_K_M.gguf 81b64d05a23b17b34c475f42b3e72fbde62d4b92cc34541f7a8031d0752deafa
+benchq: started 2026-12-06T18:01:37.228Z
+
+downloaded and checked: <models>/openbmb__MiniCPM5-1B-GGUF/5385560dd3e2/MiniCPM5-1B-Q4_K_M.gguf (688065920 bytes)
+
+benchq: ended 2026-12-06T18:03:01.350Z code=0 signal=null

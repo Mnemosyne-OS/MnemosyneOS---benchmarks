@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T07:13:10.158Z",
+  "finishedAt": "2026-12-04T07:14:53.513Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Phi-4-mini-instruct",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 3123,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 27,
+          "outputTokens": 200,
+          "ttftMs": 308,
+          "genTokPerSec": 20.9,
+          "promptTokPerSec": 92.1,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 26,
+          "outputTokens": 192,
+          "ttftMs": 461,
+          "genTokPerSec": 20.8,
+          "promptTokPerSec": 94.4,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 26,
+          "outputTokens": 184,
+          "ttftMs": 451,
+          "genTokPerSec": 20.8,
+          "promptTokPerSec": 93.5,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2199,
+          "outputTokens": 200,
+          "ttftMs": 10458,
+          "genTokPerSec": 17.2,
+          "promptTokPerSec": 213.8,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2197,
+          "outputTokens": 199,
+          "ttftMs": 13953,
+          "genTokPerSec": 17.3,
+          "promptTokPerSec": 202.3,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2197,
+          "outputTokens": 200,
+          "ttftMs": 12549,
+          "genTokPerSec": 17.2,
+          "promptTokPerSec": 216.8,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "20261206-143341-c64b",
+  "name": "community sweep 06/12: LFM3-Omni-2B recall+tools (-run2)",
+  "command": "bash <campaign>/run-one.sh <models>/LiquidAI__LFM3-Omni-2B-GGUF/d508b88f08a5/LFM3-Omni-2B-Q4_K_M.gguf LFM3-Omni-2B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [
+    "OUT_SUFFIX"
+  ],
+  "note": "Continuous sweep 06/12 (wave 4): repeat runs, reasoning-off reruns and Arc speed on the new small models, same frozen runner d90bd4939.",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "LFM3-Omni-2B"
+  },
+  "after": [
+    "20261206-143340-3ca8"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:33:41.383Z",
+  "startedAt": "2026-12-06T18:34:00.731Z",
+  "endedAt": "2026-12-06T18:34:15.243Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

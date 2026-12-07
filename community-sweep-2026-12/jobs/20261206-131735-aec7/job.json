@@ -1,0 +1,22 @@
+{
+  "id": "20261206-131735-aec7",
+  "name": "community sweep 06/12: download XHToken/Spark-X2.5-1.7B-GGUF",
+  "command": "bash <campaign>/fetch.sh XHToken/Spark-X2.5-1.7B-GGUF 1f7fa33b1245c14730da39e125714ad3a327901b Spark-X2.5-1.7B-Q4_K_M.gguf 902bde2522394954ac17821b3e5fd0df02defbc6944f122253f2580acf0503f4",
+  "needs": [
+    "net"
+  ],
+  "measures": false,
+  "timeoutMs": 10800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 3): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:17:35.394Z",
+  "startedAt": "2026-12-06T18:24:46.192Z",
+  "endedAt": "2026-12-06T18:26:42.983Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "20261206-143343-a6d8",
+  "name": "community sweep 06/12: Spark-X2.5-1.7B speed (-run2)",
+  "command": "bash <campaign>/run-one.sh <models>/XHToken__Spark-X2.5-1.7B-GGUF/1f7fa33b1245/Spark-X2.5-1.7B-Q4_K_M.gguf Spark-X2.5-1.7B Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [
+    "OUT_SUFFIX"
+  ],
+  "note": "Continuous sweep 06/12 (wave 4): repeat runs, reasoning-off reruns and Arc speed on the new small models, same frozen runner d90bd4939.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "Spark-X2.5-1.7B"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:33:43.399Z",
+  "startedAt": "2026-12-06T18:36:03.191Z",
+  "endedAt": "2026-12-06T18:36:24.351Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

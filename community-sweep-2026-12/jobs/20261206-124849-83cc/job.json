@@ -1,0 +1,27 @@
+{
+  "id": "20261206-124849-83cc",
+  "name": "community sweep 06/12: LFM2-1.2B Q4_K_M recall+tools",
+  "command": "bash <campaign>/run-try.sh <models>/LiquidAI__LFM2-1.2B-GGUF/5399e76c648f/LFM2-1.2B-Q4_K_M.gguf LFM2-1.2B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [],
+  "note": "Sweep 06/12: models never run through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, RTX 4050, every layer on the card).",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "LFM2-1.2B"
+  },
+  "after": [
+    "20261206-124848-1833"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T16:48:49.059Z",
+  "startedAt": "2026-12-06T16:50:03.269Z",
+  "endedAt": "2026-12-06T16:50:21.083Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

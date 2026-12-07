@@ -1,0 +1,286 @@
+benchq: job 20261204-021607-eb63 "community sweep: LFM2.5-1.2B-Instruct Q4_K_M recall+tools"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-one.sh <models>/LiquidAI__LFM2.5-1.2B-Instruct-GGUF/8ed288026e23/LFM2.5-1.2B-Instruct-Q4_K_M.gguf LFM2.5-1.2B-Instruct Q4_K_M recall,tools
+benchq: started 2026-12-04T06:19:39.157Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/LiquidAI__LFM2.5-1.2B-Instruct-GGUF/8ed288026e23/LFM2.5-1.2B-Instruct-Q4_K_M.gguf (Q4_K_M), benches: recall,tools
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 454 -> 1521 MiB (+1067), weights 697 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 11.50 W, [N/A], 1521 MiB, 6141 MiB, 0 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Notebook recall
+  q01 (short): right — Dr. Varga at the Linden Street clinic
+  q02 (short): right — heron-74-slate
+  q03 (short): wrong — Bram
+  q04 (short): wrong — Desk moved to room 214, next to the print room.
+  q05 (short): wrong — 4500 euros
+  q06 (short): right — Ilse is allergic to hazelnuts.
+  q07 (short): right — The book club picked "The Salt Orchard" for April.
+  q08 (short): right — Brightwater Mutual policy number BM-55190-K
+  q09 (short): right — Osteria Fenwick
+  q10 (short): right — Cherokee Purple
+  q11 (short): right — Benedek Szabo
+  q12 (short): right — The car insurance renews on 1 June.
+  q02 (long): right — Based on the information in the notes, the Wi-Fi password for the cabin at Lake 
+  q04 (long): right — Based on the information in the notes, my desk at Peregrine Labs is now in room 
+  q06 (long): right — Based on the information in the notes, Ilse is allergic to hazelnuts, not almond
+  q08 (long): right — Based on the information in the notes, your car insurance policy number is BM-55
+  q10 (long): right — Based on the notes, it seems you planted Cherokee Purple tomatoes. The entry sta
+  q12 (long): right — Based on the information in the notes, the car insurance renews on 1 June. Speci
+
+▶ Tool calling
+  t01: right — called get_weather
+  t02: right — called create_event
+  t03: right — called send_message
+  t04: right — called search_notes
+  t05: right — called set_timer
+  t06: right — called convert_currency
+  t07: right — called add_todo
+  t08: right — called nothing
+
+LFM2.5-1.2B-Instruct on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — recall 15/18, tools 8/8
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T06:19:44.207Z",
+  "finishedAt": "2026-12-04T06:19:50.655Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "LFM2.5-1.2B-Instruct",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "recall": {
+      "asked": 18,
+      "correct": 15,
+      "truncatedSuspected": false,
+      "cases": [
+        {
+          "id": "q01",
+          "size": "short",
+          "ok": true,
+          "ms": 317,
+          "promptTokens": 1675
+        },
+        {
+          "id": "q02",
+          "size": "short",
+          "ok": true,
+          "ms": 111,
+          "promptTokens": 1678
+        },
+        {
+          "id": "q03",
+          "size": "short",
+          "ok": false,
+          "ms": 82,
+          "promptTokens": 1671
+        },
+        {
+          "id": "q04",
+          "size": "short",
+          "ok": false,
+          "ms": 137,
+          "promptTokens": 1678
+        },
+        {
+          "id": "q05",
+          "size": "short",
+          "ok": false,
+          "ms": 89,
+          "promptTokens": 1681
+        },
+        {
+          "id": "q06",
+          "size": "short",
+          "ok": true,
+          "ms": 116,
+          "promptTokens": 1672
+        },
+        {
+          "id": "q07",
+          "size": "short",
+          "ok": true,
+          "ms": 137,
+          "promptTokens": 1675
+        },
+        {
+          "id": "q08",
+          "size": "short",
+          "ok": true,
+          "ms": 132,
+          "promptTokens": 1673
+        },
+        {
+          "id": "q09",
+          "size": "short",
+          "ok": true,
+          "ms": 96,
+          "promptTokens": 1674
+        },
+        {
+          "id": "q10",
+          "size": "short",
+          "ok": true,
+          "ms": 92,
+          "promptTokens": 1672
+        },
+        {
+          "id": "q11",
+          "size": "short",
+          "ok": true,
+          "ms": 92,
+          "promptTokens": 1678
+        },
+        {
+          "id": "q12",
+          "size": "short",
+          "ok": true,
+          "ms": 119,
+          "promptTokens": 1672
+        },
+        {
+          "id": "q02",
+          "size": "long",
+          "ok": true,
+          "ms": 1280,
+          "promptTokens": 10261
+        },
+        {
+          "id": "q04",
+          "size": "long",
+          "ok": true,
+          "ms": 476,
+          "promptTokens": 10261
+        },
+        {
+          "id": "q06",
+          "size": "long",
+          "ok": true,
+          "ms": 306,
+          "promptTokens": 10255
+        },
+        {
+          "id": "q08",
+          "size": "long",
+          "ok": true,
+          "ms": 196,
+          "promptTokens": 10256
+        },
+        {
+          "id": "q10",
+          "size": "long",
+          "ok": true,
+          "ms": 666,
+          "promptTokens": 10255
+        },
+        {
+          "id": "q12",
+          "size": "long",
+          "ok": true,
+          "ms": 410,
+          "promptTokens": 10255
+        }
+      ]
+    },
+    "tools": {
+      "asked": 8,
+      "correct": 8,
+      "mode": "native",
+      "cases": [
+        {
+          "id": "t01",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 229
+        },
+        {
+          "id": "t02",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 237
+        },
+        {
+          "id": "t03",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 188
+        },
+        {
+          "id": "t04",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 153
+        },
+        {
+          "id": "t05",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 137
+        },
+        {
+          "id": "t06",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 180
+        },
+        {
+          "id": "t07",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 149
+        },
+        {
+          "id": "t08",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 311
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/LFM2.5-1.2B-Instruct/recall-tools\2026-12-04T06-19-44-207Z-LFM2.5-1.2B-Instruct.json
+Kept here only. Nothing was sent.
+48.74 W, 1525 MiB, 88 %
+
+benchq: ended 2026-12-04T06:19:53.156Z code=0 signal=null

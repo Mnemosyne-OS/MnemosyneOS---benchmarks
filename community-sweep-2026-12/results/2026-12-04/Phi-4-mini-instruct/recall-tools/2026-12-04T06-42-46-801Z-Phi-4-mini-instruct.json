@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T06:42:46.801Z",
+  "finishedAt": "2026-12-04T06:43:06.948Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Phi-4-mini-instruct",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "recall": {
+      "asked": 18,
+      "correct": 18,
+      "truncatedSuspected": false,
+      "cases": [
+        {
+          "id": "q01",
+          "size": "short",
+          "ok": true,
+          "ms": 728,
+          "promptTokens": 1610
+        },
+        {
+          "id": "q02",
+          "size": "short",
+          "ok": true,
+          "ms": 186,
+          "promptTokens": 1613
+        },
+        {
+          "id": "q03",
+          "size": "short",
+          "ok": true,
+          "ms": 89,
+          "promptTokens": 1606
+        },
+        {
+          "id": "q04",
+          "size": "short",
+          "ok": true,
+          "ms": 181,
+          "promptTokens": 1613
+        },
+        {
+          "id": "q05",
+          "size": "short",
+          "ok": true,
+          "ms": 106,
+          "promptTokens": 1613
+        },
+        {
+          "id": "q06",
+          "size": "short",
+          "ok": true,
+          "ms": 87,
+          "promptTokens": 1607
+        },
+        {
+          "id": "q07",
+          "size": "short",
+          "ok": true,
+          "ms": 105,
+          "promptTokens": 1610
+        },
+        {
+          "id": "q08",
+          "size": "short",
+          "ok": true,
+          "ms": 118,
+          "promptTokens": 1608
+        },
+        {
+          "id": "q09",
+          "size": "short",
+          "ok": true,
+          "ms": 121,
+          "promptTokens": 1608
+        },
+        {
+          "id": "q10",
+          "size": "short",
+          "ok": true,
+          "ms": 84,
+          "promptTokens": 1607
+        },
+        {
+          "id": "q11",
+          "size": "short",
+          "ok": true,
+          "ms": 128,
+          "promptTokens": 1612
+        },
+        {
+          "id": "q12",
+          "size": "short",
+          "ok": true,
+          "ms": 125,
+          "promptTokens": 1607
+        },
+        {
+          "id": "q02",
+          "size": "long",
+          "ok": true,
+          "ms": 5179,
+          "promptTokens": 9916
+        },
+        {
+          "id": "q04",
+          "size": "long",
+          "ok": true,
+          "ms": 126,
+          "promptTokens": 9916
+        },
+        {
+          "id": "q06",
+          "size": "long",
+          "ok": true,
+          "ms": 121,
+          "promptTokens": 9910
+        },
+        {
+          "id": "q08",
+          "size": "long",
+          "ok": true,
+          "ms": 173,
+          "promptTokens": 9911
+        },
+        {
+          "id": "q10",
+          "size": "long",
+          "ok": true,
+          "ms": 116,
+          "promptTokens": 9910
+        },
+        {
+          "id": "q12",
+          "size": "long",
+          "ok": true,
+          "ms": 90,
+          "promptTokens": 9910
+        }
+      ]
+    },
+    "tools": {
+      "asked": 8,
+      "correct": 1,
+      "mode": "native",
+      "cases": [
+        {
+          "id": "t01",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 1211
+        },
+        {
+          "id": "t02",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 3489
+        },
+        {
+          "id": "t03",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 792
+        },
+        {
+          "id": "t04",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 1248
+        },
+        {
+          "id": "t05",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 2760
+        },
+        {
+          "id": "t06",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 1837
+        },
+        {
+          "id": "t07",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 416
+        },
+        {
+          "id": "t08",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 522
+        }
+      ]
+    }
+  }
+}

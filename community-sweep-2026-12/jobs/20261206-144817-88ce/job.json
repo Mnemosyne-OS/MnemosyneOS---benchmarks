@@ -1,0 +1,28 @@
+{
+  "id": "20261206-144817-88ce",
+  "name": "community sweep 06/12: DR-Tulu2-4B speed (-nothink)",
+  "command": "bash <campaign>/run-one.sh <models>/bartowski__allenai_DR-Tulu2-4B-GGUF/71847f39f71b/allenai_DR-Tulu2-4B-Q4_K_M.gguf DR-Tulu2-4B Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [
+    "OUT_SUFFIX",
+    "SRV_ARGS"
+  ],
+  "note": "Continuous sweep 06/12 (wave 5): reasoning off on the reasoning models, after Qwen3.5-0.8B went 1/18 -> 18/18. Frozen runner d90bd4939, b12774 CUDA.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "DR-Tulu2-4B"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:48:17.001Z",
+  "startedAt": "2026-12-06T18:56:27.794Z",
+  "endedAt": "2026-12-06T18:57:00.704Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

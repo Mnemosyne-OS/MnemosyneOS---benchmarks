@@ -1,0 +1,27 @@
+{
+  "id": "20261204-025135-f450",
+  "name": "community sweep: Phi-4-mini-instruct Q4_K_M speed on arc",
+  "command": "bash <campaign>/run-other.sh <models>/unsloth__Phi-4-mini-instruct-GGUF/78eb92a46fc3/Phi-4-mini-instruct-Q4_K_M.gguf Phi-4-mini-instruct Q4_K_M arc",
+  "needs": [
+    "arc",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Night sweep 04/12, 2nd pass: the community bench speed on the Intel Arc iGPU (Vulkan b12340) and on the CPU (b12340), same models as the RTX pass, for the rows of machines without an NVIDIA card.",
+  "series": "community-sweep-speed-arc",
+  "tags": {
+    "model": "Phi-4-mini-instruct",
+    "device": "arc",
+    "build": "b12340"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-04T06:51:35.479Z",
+  "startedAt": "2026-12-04T07:13:02.382Z",
+  "endedAt": "2026-12-04T07:14:55.870Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-04"
+}

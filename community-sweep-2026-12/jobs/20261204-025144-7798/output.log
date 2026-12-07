@@ -1,0 +1,124 @@
+benchq: job 20261204-025144-7798 "community sweep: SmolLM3-3B Q4_K_M speed on cpu"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-other.sh <models>/ggml-org__SmolLM3-3B-GGUF/4965cb60b150/SmolLM3-Q4_K_M.gguf SmolLM3-3B Q4_K_M cpu
+benchq: started 2026-12-04T07:50:30.320Z
+
+device: CPU
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 0.9.0-dev (build 12340, commit 8954f1948)
+model:  <models>/ggml-org__SmolLM3-3B-GGUF/4965cb60b150/SmolLM3-Q4_K_M.gguf (Q4_K_M), speed on cpu
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 3x2s
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 19.9 tok/s, first token 472 ms
+  short #2: 19.6 tok/s, first token 444 ms
+  short #3: 20 tok/s, first token 448 ms
+  long #1: 14.7 tok/s, first token 27929 ms
+  long #2: 14.9 tok/s, first token 25652 ms
+  long #3: 14.6 tok/s, first token 27755 ms
+
+SmolLM3-3B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 19.9 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T07:50:36.260Z",
+  "finishedAt": "2026-12-04T07:53:11.700Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "SmolLM3-3B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 2733,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 275,
+          "outputTokens": 200,
+          "ttftMs": 472,
+          "genTokPerSec": 19.9,
+          "promptTokPerSec": 88.8,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 272,
+          "outputTokens": 200,
+          "ttftMs": 444,
+          "genTokPerSec": 19.6,
+          "promptTokPerSec": 84.2,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 272,
+          "outputTokens": 200,
+          "ttftMs": 448,
+          "genTokPerSec": 20,
+          "promptTokPerSec": 82.9,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2464,
+          "outputTokens": 200,
+          "ttftMs": 27929,
+          "genTokPerSec": 14.7,
+          "promptTokPerSec": 88.7,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2462,
+          "outputTokens": 200,
+          "ttftMs": 25652,
+          "genTokPerSec": 14.9,
+          "promptTokPerSec": 87.2,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2464,
+          "outputTokens": 200,
+          "ttftMs": 27755,
+          "genTokPerSec": 14.6,
+          "promptTokPerSec": 89.6,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/SmolLM3-3B/speed-cpu\2026-12-04T07-50-36-260Z-SmolLM3-3B.json
+Kept here only. Nothing was sent.
+
+benchq: ended 2026-12-04T07:53:14.088Z code=0 signal=null

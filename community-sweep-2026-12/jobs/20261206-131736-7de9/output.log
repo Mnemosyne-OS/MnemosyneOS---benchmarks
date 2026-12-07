@@ -1,0 +1,8 @@
+benchq: job 20261206-131736-7de9 "community sweep 06/12: download SupraLabs/Supra2.5-Pro-Instruct"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh SupraLabs/Supra2.5-Pro-Instruct 78901d93df038d77d4253c48bdaffe8276e38879 Supra2.5-65M.Q4_K_M.gguf e4761baea5f30ab89220f20c543e0e2394683a784045767c51a5e05cf699bdc3
+benchq: started 2026-12-06T18:26:44.687Z
+
+downloaded and checked: <models>/SupraLabs__Supra2.5-Pro-Instruct/78901d93df03/Supra2.5-65M.Q4_K_M.gguf (53856960 bytes)
+
+benchq: ended 2026-12-06T18:26:54.343Z code=0 signal=null

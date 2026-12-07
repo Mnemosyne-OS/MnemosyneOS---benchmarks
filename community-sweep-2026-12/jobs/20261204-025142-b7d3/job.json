@@ -1,0 +1,26 @@
+{
+  "id": "20261204-025142-b7d3",
+  "name": "community sweep: gemma-4-E4B-it Q4_K_M speed on cpu",
+  "command": "bash <campaign>/run-other.sh <models>/unsloth__gemma-4-E4B-it-GGUF/bfc15c382204/gemma-4-E4B-it-Q4_K_M.gguf gemma-4-E4B-it Q4_K_M cpu",
+  "needs": [
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Night sweep 04/12, 2nd pass: the community bench speed on the Intel Arc iGPU (Vulkan b12340) and on the CPU (b12340), same models as the RTX pass, for the rows of machines without an NVIDIA card.",
+  "series": "community-sweep-speed-cpu",
+  "tags": {
+    "model": "gemma-4-E4B-it",
+    "device": "cpu",
+    "build": "b12340"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-04T06:51:42.846Z",
+  "startedAt": "2026-12-04T07:40:38.228Z",
+  "endedAt": "2026-12-04T07:44:36.710Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-04"
+}

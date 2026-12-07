@@ -1,0 +1,127 @@
+benchq: job 20261206-143345-ac03 "community sweep 06/12: MiniCPM5-1B speed (-nothink)"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-one.sh <models>/openbmb__MiniCPM5-1B-GGUF/5385560dd3e2/MiniCPM5-1B-Q4_K_M.gguf MiniCPM5-1B Q4_K_M speed
+benchq: started 2026-12-06T18:37:33.608Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/openbmb__MiniCPM5-1B-GGUF/5385560dd3e2/MiniCPM5-1B-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 1548 MiB (+1079), weights 656 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 11.57 W, [N/A], 1548 MiB, 6141 MiB, 4 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 195.2 tok/s, first token 18 ms
+  short #2: 197.6 tok/s, first token 20 ms
+  short #3: 197.6 tok/s, first token 17 ms
+  long #1: 186 tok/s, first token 227 ms
+  long #2: 182.8 tok/s, first token 230 ms
+  long #3: 179.3 tok/s, first token 250 ms
+
+MiniCPM5-1B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 197.6 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T18:37:38.143Z",
+  "finishedAt": "2026-12-06T18:37:45.265Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "MiniCPM5-1B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 90,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 36,
+          "outputTokens": 200,
+          "ttftMs": 18,
+          "genTokPerSec": 195.2,
+          "promptTokPerSec": 2537.3,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 39,
+          "outputTokens": 193,
+          "ttftMs": 20,
+          "genTokPerSec": 197.6,
+          "promptTokPerSec": 2696.7,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 37,
+          "outputTokens": 200,
+          "ttftMs": 17,
+          "genTokPerSec": 197.6,
+          "promptTokPerSec": 2803.6,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2210,
+          "outputTokens": 200,
+          "ttftMs": 227,
+          "genTokPerSec": 186,
+          "promptTokPerSec": 10123.9,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2212,
+          "outputTokens": 200,
+          "ttftMs": 230,
+          "genTokPerSec": 182.8,
+          "promptTokPerSec": 11112.6,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2211,
+          "outputTokens": 200,
+          "ttftMs": 250,
+          "genTokPerSec": 179.3,
+          "promptTokPerSec": 10267,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/MiniCPM5-1B/speed-nothink\2026-12-06T18-37-38-143Z-MiniCPM5-1B.json
+Kept here only. Nothing was sent.
+36.82 W, 1552 MiB, 92 %
+
+benchq: ended 2026-12-06T18:37:47.801Z code=0 signal=null

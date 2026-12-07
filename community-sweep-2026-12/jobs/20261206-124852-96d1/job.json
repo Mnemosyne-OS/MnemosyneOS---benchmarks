@@ -1,0 +1,27 @@
+{
+  "id": "20261206-124852-96d1",
+  "name": "community sweep 06/12: Hy4-flash Q8_0 speed",
+  "command": "bash <campaign>/run-try.sh <models>/AngelSlim__Hy4-flash-GGUF/c50d4dd30be4/hy4-flash_dfly_Q8_0.gguf Hy4-flash Q8_0 speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Sweep 06/12: models never run through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, RTX 4050, every layer on the card).",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "Hy4-flash"
+  },
+  "after": [
+    "20261206-124846-a8b7"
+  ],
+  "status": "failed",
+  "submittedAt": "2026-12-06T16:48:52.348Z",
+  "startedAt": "2026-12-06T17:01:55.910Z",
+  "endedAt": "2026-12-06T17:02:07.166Z",
+  "exitCode": 2,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

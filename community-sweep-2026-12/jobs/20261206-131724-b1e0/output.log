@@ -1,0 +1,8 @@
+benchq: job 20261206-131724-b1e0 "community sweep 06/12: download unsloth/Qwen3.5-0.8B-GGUF"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh unsloth/Qwen3.5-0.8B-GGUF 6ab461498e2023f6e3c1baea90a8f0fe38ab64d0 Qwen3.5-0.8B-Q4_K_M.gguf bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517
+benchq: started 2026-12-06T18:00:35.181Z
+
+downloaded and checked: <models>/unsloth__Qwen3.5-0.8B-GGUF/6ab461498e20/Qwen3.5-0.8B-Q4_K_M.gguf (532517120 bytes)
+
+benchq: ended 2026-12-06T18:01:35.439Z code=0 signal=null

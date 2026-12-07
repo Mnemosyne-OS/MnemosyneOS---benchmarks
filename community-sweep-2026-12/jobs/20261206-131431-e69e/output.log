@@ -1,0 +1,8 @@
+benchq: job 20261206-131431-e69e "community sweep 06/12: download tencent/WePocketModel1.0-4B-GGUF"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh tencent/WePocketModel1.0-4B-GGUF 43d7fa047cde0d63347ce20524d6ddb3e6dd2fd5 language-Q4_K_M.gguf 5fec84c076a127308a6f0993997744b953f1156c592f9f10c69cb21632636d14
+benchq: started 2026-12-06T17:16:51.308Z
+
+downloaded and checked: <models>/tencent__WePocketModel1.0-4B-GGUF/43d7fa047cde/language-Q4_K_M.gguf (2708803200 bytes)
+
+benchq: ended 2026-12-06T17:21:48.216Z code=0 signal=null

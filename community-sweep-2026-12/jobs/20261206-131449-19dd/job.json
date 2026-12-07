@@ -1,0 +1,29 @@
+{
+  "id": "20261206-131449-19dd",
+  "name": "community sweep 06/12: LFM3-1.7B speed on b13007 (anchor for the fallback build)",
+  "command": "bash <campaign>/run-one.sh <models>/LiquidAI__LFM3-1.7B-GGUF/cd0c74c575b5/LFM3-1.7B-Q4_K_M.gguf LFM3-1.7B Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [
+    "SRV",
+    "OUT_SUFFIX"
+  ],
+  "note": "Anchor: models that only load on b13007 are compared with LFM3-1.7B on the same build (125 tok/s on b12774, 04/12).",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "LFM3-1.7B",
+    "build": "b13007"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:14:49.604Z",
+  "startedAt": "2026-12-06T17:14:50.753Z",
+  "endedAt": "2026-12-06T17:15:10.285Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

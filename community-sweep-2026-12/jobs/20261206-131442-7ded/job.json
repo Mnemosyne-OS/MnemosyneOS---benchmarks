@@ -1,0 +1,29 @@
+{
+  "id": "20261206-131442-7ded",
+  "name": "community sweep 06/12: NVIDIA-Nemotron-3.5-Bolt-E2B-2GB Q4_K_M recall+tools",
+  "command": "bash <campaign>/run-try.sh <models>/nvidia__NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/2d9e14bfc11f/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf NVIDIA-Nemotron-3.5-Bolt-E2B-2GB Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [
+    "MIN_PCT"
+  ],
+  "note": "Continuous sweep 06/12 (wave 2): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+  },
+  "after": [
+    "20261206-131442-1861"
+  ],
+  "status": "cancelled",
+  "submittedAt": "2026-12-06T17:14:42.655Z",
+  "startedAt": null,
+  "endedAt": "2026-12-06T17:57:18.295Z",
+  "exitCode": null,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

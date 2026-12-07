@@ -1,0 +1,14 @@
+benchq: job 20261204-021602-17c7 "community sweep: LFM2.5-8B-A1B speed on b11206 (build vs machine check)"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-one.sh <models>/LiquidAI__LFM2.5-8B-A1B-GGUF/LFM2.5-8B-A1B-Q4_K_M.gguf LFM2.5-8B-A1B Q4_K_M speed
+benchq: started 2026-12-04T06:16:02.671Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 0.5.0-dev (build 11206, commit 2b129ccfa)
+model:  <models>/LiquidAI__LFM2.5-8B-A1B-GGUF/LFM2.5-8B-A1B-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 5x2s
+offload check: VRAM 454 -> 454 MiB (+0), weights 4916 MiB
+FAIL: the server took less VRAM than 90 % of the weights, not every layer is on the GPU
+
+benchq: ended 2026-12-04T06:16:17.000Z code=3 signal=null

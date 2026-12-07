@@ -1,0 +1,127 @@
+benchq: job 20261204-021607-9e55 "community sweep: LFM2.5-1.2B-Thinking Q4_K_M speed"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-one.sh <models>/LiquidAI__LFM2.5-1.2B-Thinking-GGUF/b71945805f7d/LFM2.5-1.2B-Thinking-Q4_K_M.gguf LFM2.5-1.2B-Thinking Q4_K_M speed
+benchq: started 2026-12-04T06:19:53.402Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/LiquidAI__LFM2.5-1.2B-Thinking-GGUF/b71945805f7d/LFM2.5-1.2B-Thinking-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 454 -> 1521 MiB (+1067), weights 697 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 11.12 W, [N/A], 1521 MiB, 6141 MiB, 0 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 201.9 tok/s, first token 40 ms
+  short #2: 202 tok/s, first token 27 ms
+  short #3: 199.4 tok/s, first token 27 ms
+  long #1: 188.2 tok/s, first token 259 ms
+  long #2: 192.1 tok/s, first token 248 ms
+  long #3: 191 tok/s, first token 249 ms
+
+LFM2.5-1.2B-Thinking on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 201.9 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T06:19:58.681Z",
+  "finishedAt": "2026-12-04T06:20:05.670Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "LFM2.5-1.2B-Thinking",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 73,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 34,
+          "outputTokens": 200,
+          "ttftMs": 40,
+          "genTokPerSec": 201.9,
+          "promptTokPerSec": 1232.9,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 34,
+          "outputTokens": 200,
+          "ttftMs": 27,
+          "genTokPerSec": 202,
+          "promptTokPerSec": 2130.7,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 34,
+          "outputTokens": 200,
+          "ttftMs": 27,
+          "genTokPerSec": 199.4,
+          "promptTokPerSec": 2318.9,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2286,
+          "outputTokens": 200,
+          "ttftMs": 259,
+          "genTokPerSec": 188.2,
+          "promptTokPerSec": 9371.1,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2289,
+          "outputTokens": 200,
+          "ttftMs": 248,
+          "genTokPerSec": 192.1,
+          "promptTokPerSec": 10264.9,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2287,
+          "outputTokens": 200,
+          "ttftMs": 249,
+          "genTokPerSec": 191,
+          "promptTokPerSec": 10253.6,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/LFM2.5-1.2B-Thinking/speed\2026-12-04T06-19-58-681Z-LFM2.5-1.2B-Thinking.json
+Kept here only. Nothing was sent.
+49.00 W, 1527 MiB, 91 %
+
+benchq: ended 2026-12-04T06:20:08.181Z code=0 signal=null

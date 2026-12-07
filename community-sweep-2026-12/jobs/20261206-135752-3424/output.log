@@ -1,0 +1,127 @@
+benchq: job 20261206-135752-3424 "community sweep 06/12: Nemotron-3.5-Bolt-E2B Q4_K_M speed (guard 40 %)"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-try.sh <models>/nvidia__NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/2d9e14bfc11f/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf NVIDIA-Nemotron-3.5-Bolt-E2B-2GB Q4_K_M speed
+benchq: started 2026-12-06T17:57:52.468Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/nvidia__NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/2d9e14bfc11f/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 2304 MiB (+1835), weights 3904 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 13.94 W, [N/A], 2304 MiB, 6141 MiB, 16 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 72 tok/s, first token 223 ms
+  short #2: 72.3 tok/s, first token 96 ms
+  short #3: 72.7 tok/s, first token 100 ms
+  long #1: 71.4 tok/s, first token 394 ms
+  long #2: 71.6 tok/s, first token 368 ms
+  long #3: 70.6 tok/s, first token 361 ms
+
+NVIDIA-Nemotron-3.5-Bolt-E2B-2GB on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 72.3 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T17:57:57.397Z",
+  "finishedAt": "2026-12-06T17:58:15.496Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 217,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 44,
+          "outputTokens": 200,
+          "ttftMs": 223,
+          "genTokPerSec": 72,
+          "promptTokPerSec": 217.7,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 44,
+          "outputTokens": 200,
+          "ttftMs": 96,
+          "genTokPerSec": 72.3,
+          "promptTokPerSec": 901.8,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 44,
+          "outputTokens": 200,
+          "ttftMs": 100,
+          "genTokPerSec": 72.7,
+          "promptTokPerSec": 729.5,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2575,
+          "outputTokens": 200,
+          "ttftMs": 394,
+          "genTokPerSec": 71.4,
+          "promptTokPerSec": 8054.1,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2575,
+          "outputTokens": 200,
+          "ttftMs": 368,
+          "genTokPerSec": 71.6,
+          "promptTokPerSec": 8824.9,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2574,
+          "outputTokens": 200,
+          "ttftMs": 361,
+          "genTokPerSec": 70.6,
+          "promptTokPerSec": 8632,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/speed\2026-12-06T17-57-57-397Z-NVIDIA-Nemotron-3.5-Bolt-E2B-2GB.json
+Kept here only. Nothing was sent.
+35.88 W, 2326 MiB, 94 %
+
+benchq: ended 2026-12-06T17:58:17.959Z code=0 signal=null

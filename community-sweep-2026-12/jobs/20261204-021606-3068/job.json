@@ -1,0 +1,28 @@
+{
+  "id": "20261204-021606-3068",
+  "name": "community sweep: LFM3-1.7B Q4_K_M recall+tools",
+  "command": "bash <campaign>/run-one.sh <models>/LiquidAI__LFM3-1.7B-GGUF/cd0c74c575b5/LFM3-1.7B-Q4_K_M.gguf LFM3-1.7B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [],
+  "note": "Night sweep 04/12: the public community bench (runner 0.2.0 frozen, llama-server b12774 CUDA, RTX 4050, every layer on the card) on every local GGUF that fits 6 GB, so LFM3/LFM2.5 can be compared with Qwen, Gemma, Phi, Granite, SmolLM at the same quant.",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "LFM3-1.7B",
+    "build": "b12774"
+  },
+  "after": [
+    "20261204-021604-624f"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-04T06:16:06.132Z",
+  "startedAt": "2026-12-04T06:17:52.938Z",
+  "endedAt": "2026-12-04T06:19:02.902Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-04"
+}

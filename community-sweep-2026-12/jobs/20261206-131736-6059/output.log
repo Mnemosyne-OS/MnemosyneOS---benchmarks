@@ -1,0 +1,286 @@
+benchq: job 20261206-131736-6059 "community sweep 06/12: Spark-X2.5-1.7B Q4_K_M recall+tools"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-try.sh <models>/XHToken__Spark-X2.5-1.7B-GGUF/1f7fa33b1245/Spark-X2.5-1.7B-Q4_K_M.gguf Spark-X2.5-1.7B Q4_K_M recall,tools
+benchq: started 2026-12-06T18:27:18.814Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/XHToken__Spark-X2.5-1.7B-GGUF/1f7fa33b1245/Spark-X2.5-1.7B-Q4_K_M.gguf (Q4_K_M), benches: recall,tools
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 2024 MiB (+1555), weights 1056 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 14.10 W, [N/A], 2024 MiB, 6141 MiB, 4 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Notebook recall
+  q01 (short): right — Dr. Varga.
+  q02 (short): right — The Wi-Fi password at the Lake Orrin cabin is "heron-74-slate".
+  q03 (short): right — Marguerite.
+  q04 (short): right — My desk at Peregrine Labs is now in room 309 on the quiet floor.
+  q05 (short): right — 4,380 euros.
+  q06 (short): right — Ilse is allergic to hazelnuts.
+  q07 (short): right — The book club picked **"The Salt Orchard"** for April.
+  q08 (short): right — The car insurance policy number is **BM-55190-K**.
+  q09 (short): right — Osteria Fenwick.
+  q10 (short): right — The tomato variety you planted is **Cherokee Purple**, from Odile's seed swap.
+  q11 (short): right — Benedek Szabo.
+  q12 (short): right — The car insurance renews on **1 June**.
+  q02 (long): right — The Wi-Fi password at the Lake Orrin cabin is "heron-74-slate".
+  q04 (long): right — The desk is now in room 309 on the quiet floor.
+  q06 (long): right — Ilse is allergic to hazelnuts.
+  q08 (long): right — The car insurance policy number is **BM-55190-K**.
+  q10 (long): right — The tomato variety I planted was **Cherokee Purple**, from Odile's seed swap.
+  q12 (long): right — The car insurance renews on 1 June 2025.
+
+▶ Tool calling
+  t01: right — called get_weather
+  t02: right — called create_event
+  t03: wrong — called nothing
+  t04: right — called search_notes
+  t05: right — called set_timer
+  t06: right — called convert_currency
+  t07: right — called add_todo
+  t08: right — called nothing
+
+Spark-X2.5-1.7B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — recall 18/18, tools 7/8
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T18:27:23.533Z",
+  "finishedAt": "2026-12-06T18:27:53.752Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Spark-X2.5-1.7B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "recall": {
+      "asked": 18,
+      "correct": 18,
+      "truncatedSuspected": false,
+      "cases": [
+        {
+          "id": "q01",
+          "size": "short",
+          "ok": true,
+          "ms": 1578,
+          "promptTokens": 1954
+        },
+        {
+          "id": "q02",
+          "size": "short",
+          "ok": true,
+          "ms": 1288,
+          "promptTokens": 1957
+        },
+        {
+          "id": "q03",
+          "size": "short",
+          "ok": true,
+          "ms": 1014,
+          "promptTokens": 1950
+        },
+        {
+          "id": "q04",
+          "size": "short",
+          "ok": true,
+          "ms": 1514,
+          "promptTokens": 1957
+        },
+        {
+          "id": "q05",
+          "size": "short",
+          "ok": true,
+          "ms": 1097,
+          "promptTokens": 1959
+        },
+        {
+          "id": "q06",
+          "size": "short",
+          "ok": true,
+          "ms": 819,
+          "promptTokens": 1951
+        },
+        {
+          "id": "q07",
+          "size": "short",
+          "ok": true,
+          "ms": 923,
+          "promptTokens": 1954
+        },
+        {
+          "id": "q08",
+          "size": "short",
+          "ok": true,
+          "ms": 1077,
+          "promptTokens": 1952
+        },
+        {
+          "id": "q09",
+          "size": "short",
+          "ok": true,
+          "ms": 1345,
+          "promptTokens": 1954
+        },
+        {
+          "id": "q10",
+          "size": "short",
+          "ok": true,
+          "ms": 1012,
+          "promptTokens": 1951
+        },
+        {
+          "id": "q11",
+          "size": "short",
+          "ok": true,
+          "ms": 1210,
+          "promptTokens": 1957
+        },
+        {
+          "id": "q12",
+          "size": "short",
+          "ok": true,
+          "ms": 827,
+          "promptTokens": 1951
+        },
+        {
+          "id": "q02",
+          "size": "long",
+          "ok": true,
+          "ms": 3560,
+          "promptTokens": 11866
+        },
+        {
+          "id": "q04",
+          "size": "long",
+          "ok": true,
+          "ms": 1398,
+          "promptTokens": 11866
+        },
+        {
+          "id": "q06",
+          "size": "long",
+          "ok": true,
+          "ms": 1021,
+          "promptTokens": 11860
+        },
+        {
+          "id": "q08",
+          "size": "long",
+          "ok": true,
+          "ms": 1245,
+          "promptTokens": 11861
+        },
+        {
+          "id": "q10",
+          "size": "long",
+          "ok": true,
+          "ms": 1127,
+          "promptTokens": 11860
+        },
+        {
+          "id": "q12",
+          "size": "long",
+          "ok": true,
+          "ms": 1407,
+          "promptTokens": 11860
+        }
+      ]
+    },
+    "tools": {
+      "asked": 8,
+      "correct": 7,
+      "mode": "native",
+      "cases": [
+        {
+          "id": "t01",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 708
+        },
+        {
+          "id": "t02",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 1146
+        },
+        {
+          "id": "t03",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 1722
+        },
+        {
+          "id": "t04",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 609
+        },
+        {
+          "id": "t05",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 557
+        },
+        {
+          "id": "t06",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 788
+        },
+        {
+          "id": "t07",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 690
+        },
+        {
+          "id": "t08",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 529
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/Spark-X2.5-1.7B/recall-tools\2026-12-06T18-27-23-533Z-Spark-X2.5-1.7B.json
+Kept here only. Nothing was sent.
+41.67 W, 2034 MiB, 58 %
+
+benchq: ended 2026-12-06T18:27:56.241Z code=0 signal=null

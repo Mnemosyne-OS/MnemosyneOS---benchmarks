@@ -1,0 +1,8 @@
+benchq: job 20261206-131729-e54a "community sweep 06/12: download empero-ai/Qwen3.8-4B-Distill-GGUF"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh empero-ai/Qwen3.8-4B-Distill-GGUF 391fc7d103e3942a408def3e4f51c2f85d464417 Qwen3.8-4B-Q4_K_M.gguf dec96e8cf2e11b613bb46513dec485377f9ca5a351e71712ee0e244f287c6790
+benchq: started 2026-12-06T18:08:00.525Z
+
+downloaded and checked: <models>/empero-ai__Qwen3.8-4B-Distill-GGUF/391fc7d103e3/Qwen3.8-4B-Q4_K_M.gguf (2783446304 bytes)
+
+benchq: ended 2026-12-06T18:13:06.375Z code=0 signal=null

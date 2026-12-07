@@ -1,0 +1,286 @@
+benchq: job 20261206-144816-4aa7 "community sweep 06/12: SmolLM3-3B recall+tools (-nothink)"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-one.sh <models>/ggml-org__SmolLM3-3B-GGUF/4965cb60b150/SmolLM3-Q4_K_M.gguf SmolLM3-3B Q4_K_M recall,tools
+benchq: started 2026-12-06T18:55:39.682Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/ggml-org__SmolLM3-3B-GGUF/4965cb60b150/SmolLM3-Q4_K_M.gguf (Q4_K_M), benches: recall,tools
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 3638 MiB (+3169), weights 1826 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 17.96 W, [N/A], 3638 MiB, 6141 MiB, 7 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Notebook recall
+  q01 (short): right — Ilse's dentist appointment is with Dr. Varga at the Linden Street clinic on 3 Ma
+  q02 (short): right — The Wi-Fi password for the cabin at Lake Orrin is "heron-74-slate".
+  q03 (short): right — My notes indicate that I lent my green bicycle pump to Marguerite from the third
+  q04 (short): right — My desk at Peregrine Labs is now in room 309 on the quiet floor.
+  q05 (short): right — The garage roof was quoted for 4,380 euros by Halvorsen Roofing.
+  q06 (short): right — Ilse is allergic to hazelnuts, not almonds.
+  q07 (short): right — The book club picked "The Salt Orchard" for April.
+  q08 (short): right — The car insurance policy number is BM-55190-K.
+  q09 (short): right — Tobias wants the anniversary dinner at Osteria Fenwick, not at the harbour place
+  q10 (short): right — I planted the Cherokee Purple variety of tomatoes.
+  q11 (short): right — The name of the plumber who fixed the boiler is Benedek Szabo.
+  q12 (short): right — The car insurance with Brightwater Mutual renews on 1 June. The policy number is
+  q02 (long): right — The Wi-Fi password for the cabin at Lake Orrin is "heron-74-slate".
+  q04 (long): right — Okay, let's see. The user provided a bunch of notes from January to May 2025, an
+  q06 (long): right — Ilse is allergic to hazelnuts, not to almonds.
+  q08 (long): wrong — There is no mention of a car insurance policy number in the provided notes.
+  q10 (long): right — Okay, let's see. The user provided a bunch of notes from 2025, and the question 
+  q12 (long): right — The car insurance with Brightwater Mutual renews on 1 June.
+
+▶ Tool calling
+  t01: wrong — called nothing
+  t02: wrong — called nothing
+  t03: wrong — called nothing
+  t04: wrong — called nothing
+  t05: wrong — called nothing
+  t06: wrong — called nothing
+  t07: wrong — called nothing
+  t08: right — called nothing
+
+SmolLM3-3B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — recall 17/18, tools 1/8
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T18:55:44.185Z",
+  "finishedAt": "2026-12-06T18:56:25.122Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "SmolLM3-3B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "recall": {
+      "asked": 18,
+      "correct": 17,
+      "truncatedSuspected": false,
+      "cases": [
+        {
+          "id": "q01",
+          "size": "short",
+          "ok": true,
+          "ms": 1011,
+          "promptTokens": 1671
+        },
+        {
+          "id": "q02",
+          "size": "short",
+          "ok": true,
+          "ms": 400,
+          "promptTokens": 1674
+        },
+        {
+          "id": "q03",
+          "size": "short",
+          "ok": true,
+          "ms": 557,
+          "promptTokens": 1667
+        },
+        {
+          "id": "q04",
+          "size": "short",
+          "ok": true,
+          "ms": 349,
+          "promptTokens": 1674
+        },
+        {
+          "id": "q05",
+          "size": "short",
+          "ok": true,
+          "ms": 364,
+          "promptTokens": 1676
+        },
+        {
+          "id": "q06",
+          "size": "short",
+          "ok": true,
+          "ms": 247,
+          "promptTokens": 1668
+        },
+        {
+          "id": "q07",
+          "size": "short",
+          "ok": true,
+          "ms": 246,
+          "promptTokens": 1671
+        },
+        {
+          "id": "q08",
+          "size": "short",
+          "ok": true,
+          "ms": 251,
+          "promptTokens": 1669
+        },
+        {
+          "id": "q09",
+          "size": "short",
+          "ok": true,
+          "ms": 418,
+          "promptTokens": 1669
+        },
+        {
+          "id": "q10",
+          "size": "short",
+          "ok": true,
+          "ms": 204,
+          "promptTokens": 1668
+        },
+        {
+          "id": "q11",
+          "size": "short",
+          "ok": true,
+          "ms": 288,
+          "promptTokens": 1673
+        },
+        {
+          "id": "q12",
+          "size": "short",
+          "ok": true,
+          "ms": 411,
+          "promptTokens": 1668
+        },
+        {
+          "id": "q02",
+          "size": "long",
+          "ok": true,
+          "ms": 4438,
+          "promptTokens": 10059
+        },
+        {
+          "id": "q04",
+          "size": "long",
+          "ok": true,
+          "ms": 6540,
+          "promptTokens": 10059
+        },
+        {
+          "id": "q06",
+          "size": "long",
+          "ok": true,
+          "ms": 311,
+          "promptTokens": 10053
+        },
+        {
+          "id": "q08",
+          "size": "long",
+          "ok": false,
+          "ms": 10623,
+          "promptTokens": 10054
+        },
+        {
+          "id": "q10",
+          "size": "long",
+          "ok": true,
+          "ms": 2968,
+          "promptTokens": 10053
+        },
+        {
+          "id": "q12",
+          "size": "long",
+          "ok": true,
+          "ms": 339,
+          "promptTokens": 10053
+        }
+      ]
+    },
+    "tools": {
+      "asked": 8,
+      "correct": 1,
+      "mode": "native",
+      "cases": [
+        {
+          "id": "t01",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 1872
+        },
+        {
+          "id": "t02",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 655
+        },
+        {
+          "id": "t03",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 1677
+        },
+        {
+          "id": "t04",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 755
+        },
+        {
+          "id": "t05",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 954
+        },
+        {
+          "id": "t06",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 3356
+        },
+        {
+          "id": "t07",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 1272
+        },
+        {
+          "id": "t08",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 423
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/SmolLM3-3B/recall-tools-nothink\2026-12-06T18-55-44-185Z-SmolLM3-3B.json
+Kept here only. Nothing was sent.
+42.37 W, 3646 MiB, 97 %
+
+benchq: ended 2026-12-06T18:56:27.703Z code=0 signal=null

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T18:27:59.352Z",
+  "finishedAt": "2026-12-06T18:28:00.203Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Supra2.5-Pro-Instruct",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 85,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 38,
+          "outputTokens": 166,
+          "ttftMs": 32,
+          "genTokPerSec": 706.4,
+          "promptTokPerSec": 1494.4,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 40,
+          "outputTokens": 200,
+          "ttftMs": 11,
+          "genTokPerSec": 878.8,
+          "promptTokPerSec": 6400.9,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 38,
+          "outputTokens": 200,
+          "ttftMs": 11,
+          "genTokPerSec": 861.5,
+          "promptTokPerSec": 5122.6,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}

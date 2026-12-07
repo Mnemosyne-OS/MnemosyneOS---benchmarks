@@ -1,0 +1,124 @@
+benchq: job 20261206-161859-0f6e "community sweep 06/12: MiniCPM5-2B speed on CPU"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-other.sh <models>/openbmb__MiniCPM5-2B-GGUF/8ad02b786ab8/MiniCPM5-2B-Q4_K_M.gguf MiniCPM5-2B Q4_K_M cpu
+benchq: started 2026-12-06T20:23:04.445Z
+
+device: CPU
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 0.9.0-dev (build 12340, commit 8954f1948)
+model:  <models>/openbmb__MiniCPM5-2B-GGUF/8ad02b786ab8/MiniCPM5-2B-Q4_K_M.gguf (Q4_K_M), speed on cpu
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 28 tok/s, first token 174 ms
+  short #2: 28.6 tok/s, first token 191 ms
+  short #3: 29 tok/s, first token 174 ms
+  long #1: 21.1 tok/s, first token 13950 ms
+  long #2: 19.9 tok/s, first token 14667 ms
+  long #3: 20.8 tok/s, first token 14039 ms
+
+MiniCPM5-2B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 28.6 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T20:23:08.212Z",
+  "finishedAt": "2026-12-06T20:24:37.690Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "MiniCPM5-2B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 421,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 36,
+          "outputTokens": 175,
+          "ttftMs": 174,
+          "genTokPerSec": 28,
+          "promptTokPerSec": 192.2,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 37,
+          "outputTokens": 137,
+          "ttftMs": 191,
+          "genTokPerSec": 28.6,
+          "promptTokPerSec": 173.9,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 35,
+          "outputTokens": 172,
+          "ttftMs": 174,
+          "genTokPerSec": 29,
+          "promptTokPerSec": 177.3,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2213,
+          "outputTokens": 200,
+          "ttftMs": 13950,
+          "genTokPerSec": 21.1,
+          "promptTokPerSec": 158.8,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2211,
+          "outputTokens": 200,
+          "ttftMs": 14667,
+          "genTokPerSec": 19.9,
+          "promptTokPerSec": 151.3,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2213,
+          "outputTokens": 200,
+          "ttftMs": 14039,
+          "genTokPerSec": 20.8,
+          "promptTokPerSec": 158.2,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/MiniCPM5-2B/speed-cpu\2026-12-06T20-23-08-212Z-MiniCPM5-2B.json
+Kept here only. Nothing was sent.
+
+benchq: ended 2026-12-06T20:24:40.150Z code=0 signal=null

@@ -1,0 +1,27 @@
+{
+  "id": "20261206-150406-6d19",
+  "name": "community sweep 06/12: MobileLLM-R2-2.5B Q4_K_M recall+tools",
+  "command": "bash <campaign>/run-try.sh <models>/facebook__MobileLLM-R2-2.5B-GGUF/461f6315a587/MobileLLM-R2-Q4_K_M.gguf MobileLLM-R2-2.5B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 6): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "MobileLLM-R2-2.5B"
+  },
+  "after": [
+    "20261206-150406-6021"
+  ],
+  "status": "cancelled",
+  "submittedAt": "2026-12-06T19:04:06.590Z",
+  "startedAt": null,
+  "endedAt": "2026-12-06T19:05:03.964Z",
+  "exitCode": null,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

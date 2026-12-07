@@ -1,0 +1,25 @@
+{
+  "id": "20261206-161900-3742",
+  "name": "community sweep 06/12: LFM2.5-230M speed on CPU",
+  "command": "bash <campaign>/run-other.sh <models>/LiquidAI__LFM2.5-230M-GGUF/03502067c64c/LFM2.5-230M-Q4_K_M.gguf LFM2.5-230M Q4_K_M cpu",
+  "needs": [
+    "cpu",
+    "ram"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "06/12 sweep, CPU column: speed only on the Core Ultra 7 155H, same frozen runner d90bd4939.",
+  "series": "community-sweep-speed-cpu",
+  "tags": {
+    "model": "LFM2.5-230M"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T20:19:00.947Z",
+  "startedAt": "2026-12-06T20:27:41.433Z",
+  "endedAt": "2026-12-06T20:27:54.379Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

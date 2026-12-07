@@ -1,0 +1,286 @@
+benchq: job 20261204-025021-7ba9 "community sweep: gemma-4-E2B-it Q4_K_M recall+tools"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-one.sh <models>/unsloth__gemma-4-E2B-it-GGUF/0314792d7f1f/gemma-4-E2B-it-Q4_K_M.gguf gemma-4-E2B-it Q4_K_M recall,tools
+benchq: started 2026-12-04T06:50:47.490Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/unsloth__gemma-4-E2B-it-GGUF/0314792d7f1f/gemma-4-E2B-it-Q4_K_M.gguf (Q4_K_M), benches: recall,tools
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 3x2s
+offload check: VRAM 454 -> 2187 MiB (+1733), weights 2962 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 10.46 W, [N/A], 2187 MiB, 6141 MiB, 0 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Notebook recall
+  q01 (short): right — Dr. Varga.
+  q02 (short): right — The Wi-Fi password for the cabin at Lake Orrin is "heron-74-slate".
+  q03 (short): right — Marguerite has the green bicycle pump.
+  q04 (short): right — Your desk at Peregrine Labs is now in room 309 on the quiet floor.
+  q05 (short): right — Halvorsen Roofing quoted 4,380 euros for the garage roof.
+  q06 (short): right — Ilse is allergic to hazelnuts, not to almonds.
+  q07 (short): right — The book club picked "The Salt Orchard" for April.
+  q08 (short): right — Policy number BM-55190-K.
+  q09 (short): right — Tobias wants the anniversary dinner at Osteria Fenwick.
+  q10 (short): right — You planted Cherokee Purple.
+  q11 (short): right — The plumber who fixed the boiler is called Benedek Szabo.
+  q12 (short): right — The car insurance with Brightwater Mutual renews on 1 June.
+  q02 (long): right — The Wi-Fi password for the cabin at Lake Orrin is "heron-74-slate".
+  q04 (long): right — Your desk at Peregrine Labs is now in room 309 on the quiet floor.
+  q06 (long): right — Ilse is allergic to hazelnuts, not to almonds.
+  q08 (long): right — Policy number BM-55190-K.
+  q10 (long): right — You planted Cherokee Purple.
+  q12 (long): right — The car insurance with Brightwater Mutual renews on 1 June.
+
+▶ Tool calling
+  t01: right — called get_weather
+  t02: right — called create_event
+  t03: right — called send_message
+  t04: right — called search_notes
+  t05: right — called set_timer
+  t06: right — called convert_currency
+  t07: right — called add_todo
+  t08: right — called nothing
+
+gemma-4-E2B-it on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — recall 18/18, tools 8/8
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T06:50:54.424Z",
+  "finishedAt": "2026-12-04T06:52:01.438Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "gemma-4-E2B-it",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "recall": {
+      "asked": 18,
+      "correct": 18,
+      "truncatedSuspected": false,
+      "cases": [
+        {
+          "id": "q01",
+          "size": "short",
+          "ok": true,
+          "ms": 2303,
+          "promptTokens": 1888
+        },
+        {
+          "id": "q02",
+          "size": "short",
+          "ok": true,
+          "ms": 2179,
+          "promptTokens": 1891
+        },
+        {
+          "id": "q03",
+          "size": "short",
+          "ok": true,
+          "ms": 1769,
+          "promptTokens": 1883
+        },
+        {
+          "id": "q04",
+          "size": "short",
+          "ok": true,
+          "ms": 2676,
+          "promptTokens": 1890
+        },
+        {
+          "id": "q05",
+          "size": "short",
+          "ok": true,
+          "ms": 2004,
+          "promptTokens": 1890
+        },
+        {
+          "id": "q06",
+          "size": "short",
+          "ok": true,
+          "ms": 2549,
+          "promptTokens": 1884
+        },
+        {
+          "id": "q07",
+          "size": "short",
+          "ok": true,
+          "ms": 1996,
+          "promptTokens": 1887
+        },
+        {
+          "id": "q08",
+          "size": "short",
+          "ok": true,
+          "ms": 1957,
+          "promptTokens": 1885
+        },
+        {
+          "id": "q09",
+          "size": "short",
+          "ok": true,
+          "ms": 1815,
+          "promptTokens": 1885
+        },
+        {
+          "id": "q10",
+          "size": "short",
+          "ok": true,
+          "ms": 1746,
+          "promptTokens": 1884
+        },
+        {
+          "id": "q11",
+          "size": "short",
+          "ok": true,
+          "ms": 2123,
+          "promptTokens": 1889
+        },
+        {
+          "id": "q12",
+          "size": "short",
+          "ok": true,
+          "ms": 1886,
+          "promptTokens": 1884
+        },
+        {
+          "id": "q02",
+          "size": "long",
+          "ok": true,
+          "ms": 4097,
+          "promptTokens": 11516
+        },
+        {
+          "id": "q04",
+          "size": "long",
+          "ok": true,
+          "ms": 3006,
+          "promptTokens": 11515
+        },
+        {
+          "id": "q06",
+          "size": "long",
+          "ok": true,
+          "ms": 2125,
+          "promptTokens": 11509
+        },
+        {
+          "id": "q08",
+          "size": "long",
+          "ok": true,
+          "ms": 2272,
+          "promptTokens": 11510
+        },
+        {
+          "id": "q10",
+          "size": "long",
+          "ok": true,
+          "ms": 2244,
+          "promptTokens": 11509
+        },
+        {
+          "id": "q12",
+          "size": "long",
+          "ok": true,
+          "ms": 2305,
+          "promptTokens": 11509
+        }
+      ]
+    },
+    "tools": {
+      "asked": 8,
+      "correct": 8,
+      "mode": "native",
+      "cases": [
+        {
+          "id": "t01",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 3237
+        },
+        {
+          "id": "t02",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 4315
+        },
+        {
+          "id": "t03",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 3848
+        },
+        {
+          "id": "t04",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2825
+        },
+        {
+          "id": "t05",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2990
+        },
+        {
+          "id": "t06",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 3572
+        },
+        {
+          "id": "t07",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 3015
+        },
+        {
+          "id": "t08",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2147
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/gemma-4-E2B-it/recall-tools\2026-12-04T06-50-54-424Z-gemma-4-E2B-it.json
+Kept here only. Nothing was sent.
+47.87 W, 2213 MiB, 94 %
+
+benchq: ended 2026-12-04T06:52:03.972Z code=0 signal=null

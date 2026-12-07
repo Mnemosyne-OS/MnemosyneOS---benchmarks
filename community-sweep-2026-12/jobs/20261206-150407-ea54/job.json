@@ -1,0 +1,27 @@
+{
+  "id": "20261206-150407-ea54",
+  "name": "community sweep 06/12: Soma-1X-lite Q8_0 recall+tools",
+  "command": "bash <campaign>/run-try.sh <models>/AminiTech__Soma-1X-lite-GGUF/1f69046c9f5e/Soma-1X-lite-Q8_0.gguf Soma-1X-lite Q8_0 recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 6): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "Soma-1X-lite"
+  },
+  "after": [
+    "20261206-150407-b74c"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T19:04:07.939Z",
+  "startedAt": "2026-12-06T19:09:04.817Z",
+  "endedAt": "2026-12-06T19:10:10.329Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

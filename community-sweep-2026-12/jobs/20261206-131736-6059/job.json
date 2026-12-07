@@ -1,0 +1,27 @@
+{
+  "id": "20261206-131736-6059",
+  "name": "community sweep 06/12: Spark-X2.5-1.7B Q4_K_M recall+tools",
+  "command": "bash <campaign>/run-try.sh <models>/XHToken__Spark-X2.5-1.7B-GGUF/1f7fa33b1245/Spark-X2.5-1.7B-Q4_K_M.gguf Spark-X2.5-1.7B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 3): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "Spark-X2.5-1.7B"
+  },
+  "after": [
+    "20261206-131736-bc3c"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:17:36.556Z",
+  "startedAt": "2026-12-06T18:27:18.761Z",
+  "endedAt": "2026-12-06T18:27:56.242Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}
