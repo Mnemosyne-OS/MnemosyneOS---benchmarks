@@ -1,0 +1,28 @@
+{
+  "id": "20261206-144817-e358",
+  "name": "community sweep 06/12: OpenFrogNano-4B speed (-nothink)",
+  "command": "bash <campaign>/run-one.sh <models>/bartowski__Tiiny_OpenFrogNano-4B-GGUF/fda227e0ccd4/Tiiny_OpenFrogNano-4B-Q4_K_M.gguf OpenFrogNano-4B Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [
+    "OUT_SUFFIX",
+    "SRV_ARGS"
+  ],
+  "note": "Continuous sweep 06/12 (wave 5): reasoning off on the reasoning models, after Qwen3.5-0.8B went 1/18 -> 18/18. Frozen runner d90bd4939, b12774 CUDA.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "OpenFrogNano-4B"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:48:17.790Z",
+  "startedAt": "2026-12-06T18:57:38.004Z",
+  "endedAt": "2026-12-06T18:58:10.438Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "20261206-124846-a8b7",
+  "name": "community sweep 06/12: download AngelSlim/Hy4-flash-GGUF",
+  "command": "bash <campaign>/fetch.sh AngelSlim/Hy4-flash-GGUF c50d4dd30be42f2b91138e5731de0e2f32ad56b2 hy4-flash_dfly_Q8_0.gguf 609464e933b332657ca84be9ee8867a8940c388844514f7d0673b2e77a1c7e00",
+  "needs": [
+    "net"
+  ],
+  "measures": false,
+  "timeoutMs": 10800000,
+  "envNames": [],
+  "note": "Sweep 06/12: models never run through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, RTX 4050, every layer on the card).",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T16:48:46.777Z",
+  "startedAt": "2026-12-06T16:48:47.026Z",
+  "endedAt": "2026-12-06T16:50:21.085Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "20261206-150408-1fc4",
+  "name": "community sweep 06/12: download occ-ai/OCC-RAG-2B-GGUF",
+  "command": "bash <campaign>/fetch.sh occ-ai/OCC-RAG-2B-GGUF c64423b0283e30640bafd5514235d6a450a99708 OCC-RAG-2B-Q4_K_M.gguf 2ef3b6483f47632c09c6c212e9c10829250861141dd9bd67f33427d89101f7a9",
+  "needs": [
+    "net"
+  ],
+  "measures": false,
+  "timeoutMs": 10800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 6): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T19:04:08.203Z",
+  "startedAt": "2026-12-06T19:08:40.763Z",
+  "endedAt": "2026-12-06T19:10:49.897Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

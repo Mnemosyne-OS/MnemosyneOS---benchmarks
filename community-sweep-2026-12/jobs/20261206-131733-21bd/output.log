@@ -1,0 +1,8 @@
+benchq: job 20261206-131733-21bd "community sweep 06/12: download webAI-Official/TwIL-LM3"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh webAI-Official/TwIL-LM3 8ae76904e5d23c09b5eb23bf13370fa950355eb5 TwIL-LM3-Q4_K_M.gguf e4eb515cceeae304ca4d5bc77447e7635143888afe2a6b37aac45c942dc36f54
+benchq: started 2026-12-06T18:21:17.451Z
+
+downloaded and checked: <models>/webAI-Official__TwIL-LM3/8ae76904e5d2/TwIL-LM3-Q4_K_M.gguf (1915306144 bytes)
+
+benchq: ended 2026-12-06T18:24:45.277Z code=0 signal=null

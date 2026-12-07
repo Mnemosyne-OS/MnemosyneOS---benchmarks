@@ -1,0 +1,27 @@
+{
+  "id": "20261206-131734-037c",
+  "name": "community sweep 06/12: TwIL-LM3 Q4_K_M speed",
+  "command": "bash <campaign>/run-try.sh <models>/webAI-Official__TwIL-LM3/8ae76904e5d2/TwIL-LM3-Q4_K_M.gguf TwIL-LM3 Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 3): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "TwIL-LM3"
+  },
+  "after": [
+    "20261206-131733-21bd"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:17:34.570Z",
+  "startedAt": "2026-12-06T18:24:46.180Z",
+  "endedAt": "2026-12-06T18:25:13.073Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

@@ -1,0 +1,8 @@
+benchq: job 20261206-124847-fe03 "community sweep 06/12: download KRAFTON/Raon-1-nano-gguf"
+benchq: cwd <private>
+benchq: $ bash <campaign>/fetch.sh KRAFTON/Raon-1-nano-gguf 67d566c2064079b67d0623c5a4acb981e13475cb raon-1-nano-Q4_K_M.gguf 90e9ea83613626457c1249bb85e8d8471dd8874e62b4fa707d40c96737d764b6
+benchq: started 2026-12-06T16:50:21.390Z
+
+downloaded and checked: <models>/KRAFTON__Raon-1-nano-gguf/67d566c20640/raon-1-nano-Q4_K_M.gguf (2082677632 bytes)
+
+benchq: ended 2026-12-06T16:54:04.794Z code=0 signal=null

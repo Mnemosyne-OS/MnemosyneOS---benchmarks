@@ -1,0 +1,28 @@
+{
+  "id": "20261204-021611-8af9",
+  "name": "community sweep: LFM2.5-350M Q4_K_M recall+tools",
+  "command": "bash <campaign>/run-one.sh <models>/LiquidAI__LFM2.5-350M-GGUF/657e078c9408/LFM2.5-350M-Q4_K_M.gguf LFM2.5-350M Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [],
+  "note": "Night sweep 04/12: the public community bench (runner 0.2.0 frozen, llama-server b12774 CUDA, RTX 4050, every layer on the card) on every local GGUF that fits 6 GB, so LFM3/LFM2.5 can be compared with Qwen, Gemma, Phi, Granite, SmolLM at the same quant.",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "LFM2.5-350M",
+    "build": "b12774"
+  },
+  "after": [
+    "20261204-021610-0208"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-04T06:16:11.276Z",
+  "startedAt": "2026-12-04T06:24:11.827Z",
+  "endedAt": "2026-12-04T06:24:21.770Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-04"
+}

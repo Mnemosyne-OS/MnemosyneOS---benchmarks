@@ -1,0 +1,100 @@
+benchq: job 20261206-131737-84bc "community sweep 06/12: Supra2.5-Pro-Instruct Q4_K_M speed"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-try.sh <models>/SupraLabs__Supra2.5-Pro-Instruct/78901d93df03/Supra2.5-65M.Q4_K_M.gguf Supra2.5-Pro-Instruct Q4_K_M speed
+benchq: started 2026-12-06T18:27:56.938Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/SupraLabs__Supra2.5-Pro-Instruct/78901d93df03/Supra2.5-65M.Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 1x2s
+offload check: VRAM 469 -> 1128 MiB (+659), weights 51 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 13.13 W, [N/A], 1128 MiB, 6141 MiB, 17 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 706.4 tok/s, first token 32 ms
+  short #2: 878.8 tok/s, first token 11 ms
+  short #3: 861.5 tok/s, first token 11 ms
+  long #1 failed: HTTP 400: {"error":{"code":400,"message":"request (2853 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2853,"n_ctx":512}}
+  long #2 failed: HTTP 400: {"error":{"code":400,"message":"request (2851 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2851,"n_ctx":512}}
+  long #3 failed: HTTP 400: {"error":{"code":400,"message":"request (2851 tokens) exceeds the available context size (512 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":2851,"n_ctx":512}}
+
+Supra2.5-Pro-Instruct on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 861.5 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T18:27:59.352Z",
+  "finishedAt": "2026-12-06T18:28:00.203Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Supra2.5-Pro-Instruct",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 85,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 38,
+          "outputTokens": 166,
+          "ttftMs": 32,
+          "genTokPerSec": 706.4,
+          "promptTokPerSec": 1494.4,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 40,
+          "outputTokens": 200,
+          "ttftMs": 11,
+          "genTokPerSec": 878.8,
+          "promptTokPerSec": 6400.9,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 38,
+          "outputTokens": 200,
+          "ttftMs": 11,
+          "genTokPerSec": 861.5,
+          "promptTokPerSec": 5122.6,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/Supra2.5-Pro-Instruct/speed\2026-12-06T18-27-59-352Z-Supra2.5-Pro-Instruct.json
+Kept here only. Nothing was sent.
+15.68 W, 1128 MiB, 73 %
+
+benchq: ended 2026-12-06T18:28:02.674Z code=0 signal=null

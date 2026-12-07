@@ -1,0 +1,30 @@
+{
+  "id": "20261206-144818-e7a3",
+  "name": "community sweep 06/12: OpenFrogNano-4B recall+tools (-nothink)",
+  "command": "bash <campaign>/run-one.sh <models>/bartowski__Tiiny_OpenFrogNano-4B-GGUF/fda227e0ccd4/Tiiny_OpenFrogNano-4B-Q4_K_M.gguf OpenFrogNano-4B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [
+    "OUT_SUFFIX",
+    "SRV_ARGS"
+  ],
+  "note": "Continuous sweep 06/12 (wave 5): reasoning off on the reasoning models, after Qwen3.5-0.8B went 1/18 -> 18/18. Frozen runner d90bd4939, b12774 CUDA.",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "OpenFrogNano-4B"
+  },
+  "after": [
+    "20261206-144817-e358"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:48:18.452Z",
+  "startedAt": "2026-12-06T18:58:12.115Z",
+  "endedAt": "2026-12-06T18:58:49.914Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

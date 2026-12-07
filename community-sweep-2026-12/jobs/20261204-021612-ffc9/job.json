@@ -1,0 +1,26 @@
+{
+  "id": "20261204-021612-ffc9",
+  "name": "community sweep: Qwen3.5-2B Q4_K_M speed",
+  "command": "bash <campaign>/run-one.sh <models>/unsloth__Qwen3.5-2B-GGUF/Qwen3.5-2B-Q4_K_M.gguf Qwen3.5-2B Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Night sweep 04/12: the public community bench (runner 0.2.0 frozen, llama-server b12774 CUDA, RTX 4050, every layer on the card) on every local GGUF that fits 6 GB, so LFM3/LFM2.5 can be compared with Qwen, Gemma, Phi, Granite, SmolLM at the same quant.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "Qwen3.5-2B",
+    "build": "b12774"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-04T06:16:12.879Z",
+  "startedAt": "2026-12-04T06:25:01.980Z",
+  "endedAt": "2026-12-04T06:25:22.018Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-04"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "20261206-143349-0571",
+  "name": "community sweep 06/12: LFM3-1.7B speed on Arc",
+  "command": "bash <campaign>/run-other.sh <models>/LiquidAI__LFM3-1.7B-GGUF/cd0c74c575b5/LFM3-1.7B-Q4_K_M.gguf LFM3-1.7B Q4_K_M arc",
+  "needs": [
+    "arc",
+    "ram",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 4): repeat runs, reasoning-off reruns and Arc speed on the new small models, same frozen runner d90bd4939.",
+  "series": "community-sweep-speed-arc",
+  "tags": {
+    "model": "LFM3-1.7B"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:33:49.855Z",
+  "startedAt": "2026-12-06T18:46:31.533Z",
+  "endedAt": "2026-12-06T18:47:28.437Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

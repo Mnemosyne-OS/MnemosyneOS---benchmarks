@@ -1,0 +1,124 @@
+benchq: job 20261204-025143-c6c0 "community sweep: Phi-4-mini-instruct Q4_K_M speed on cpu"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-other.sh <models>/unsloth__Phi-4-mini-instruct-GGUF/78eb92a46fc3/Phi-4-mini-instruct-Q4_K_M.gguf Phi-4-mini-instruct Q4_K_M cpu
+benchq: started 2026-12-04T07:44:37.110Z
+
+device: CPU
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 0.9.0-dev (build 12340, commit 8954f1948)
+model:  <models>/unsloth__Phi-4-mini-instruct-GGUF/78eb92a46fc3/Phi-4-mini-instruct-Q4_K_M.gguf (Q4_K_M), speed on cpu
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 3x2s
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 15.7 tok/s, first token 326 ms
+  short #2: 16.1 tok/s, first token 331 ms
+  short #3: 16.8 tok/s, first token 354 ms
+  long #1: 11.9 tok/s, first token 27989 ms
+  long #2: 11.8 tok/s, first token 27862 ms
+  long #3: 12.1 tok/s, first token 28088 ms
+
+Phi-4-mini-instruct on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 16.1 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T07:44:43.145Z",
+  "finishedAt": "2026-12-04T07:47:26.352Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Phi-4-mini-instruct",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 495,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 28,
+          "outputTokens": 170,
+          "ttftMs": 326,
+          "genTokPerSec": 15.7,
+          "promptTokPerSec": 88,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 27,
+          "outputTokens": 173,
+          "ttftMs": 331,
+          "genTokPerSec": 16.1,
+          "promptTokPerSec": 77.6,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 26,
+          "outputTokens": 189,
+          "ttftMs": 354,
+          "genTokPerSec": 16.8,
+          "promptTokPerSec": 77.5,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2196,
+          "outputTokens": 194,
+          "ttftMs": 27989,
+          "genTokPerSec": 11.9,
+          "promptTokPerSec": 78.5,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2197,
+          "outputTokens": 185,
+          "ttftMs": 27862,
+          "genTokPerSec": 11.8,
+          "promptTokPerSec": 79.3,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2198,
+          "outputTokens": 163,
+          "ttftMs": 28088,
+          "genTokPerSec": 12.1,
+          "promptTokPerSec": 78.7,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/Phi-4-mini-instruct/speed-cpu\2026-12-04T07-44-43-145Z-Phi-4-mini-instruct.json
+Kept here only. Nothing was sent.
+
+benchq: ended 2026-12-04T07:47:28.753Z code=0 signal=null

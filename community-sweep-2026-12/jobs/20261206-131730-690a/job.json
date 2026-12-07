@@ -1,0 +1,22 @@
+{
+  "id": "20261206-131730-690a",
+  "name": "community sweep 06/12: download empero-ai/Qwen3.8-2B-Distill-GGUF",
+  "command": "bash <campaign>/fetch.sh empero-ai/Qwen3.8-2B-Distill-GGUF f4f73582d0b149595450c719b9a7521a03894f9c Qwen3.8-2B-Q4_K_M.gguf 4aa0fb13c431514262f259d420ecc95a8714df58ac2a2384514e20b93983f0ff",
+  "needs": [
+    "net"
+  ],
+  "measures": false,
+  "timeoutMs": 10800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 3): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:17:30.779Z",
+  "startedAt": "2026-12-06T18:13:07.600Z",
+  "endedAt": "2026-12-06T18:15:17.463Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

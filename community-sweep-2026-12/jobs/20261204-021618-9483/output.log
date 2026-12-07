@@ -1,0 +1,286 @@
+benchq: job 20261204-021618-9483 "community sweep: Phi-4-mini-instruct Q4_K_M recall+tools"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-one.sh <models>/unsloth__Phi-4-mini-instruct-GGUF/78eb92a46fc3/Phi-4-mini-instruct-Q4_K_M.gguf Phi-4-mini-instruct Q4_K_M recall,tools
+benchq: started 2026-12-04T06:42:42.438Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/unsloth__Phi-4-mini-instruct-GGUF/78eb92a46fc3/Phi-4-mini-instruct-Q4_K_M.gguf (Q4_K_M), benches: recall,tools
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 454 -> 5061 MiB (+4607), weights 2376 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 18.19 W, [N/A], 5061 MiB, 6141 MiB, 0 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Notebook recall
+  q01 (short): right — Dr. Varga
+  q02 (short): right — "heron-74-slate"
+  q03 (short): right — Marguerite
+  q04 (short): right — Room 309 on the quiet floor.
+  q05 (short): right — 4,380 euros
+  q06 (short): right — Hazelnuts
+  q07 (short): right — "The Salt Orchard"
+  q08 (short): right — BM-55190-K
+  q09 (short): right — Osteria Fenwick
+  q10 (short): right — Cherokee Purple
+  q11 (short): right — Benedek Szabo
+  q12 (short): right — 1 June 2025
+  q02 (long): right — "heron-74-slate"
+  q04 (long): right — Room 309
+  q06 (long): right — Hazelnuts
+  q08 (long): right — BM-55190-K
+  q10 (long): right — Cherokee Purple
+  q12 (long): right — 1 June
+
+▶ Tool calling
+  t01: wrong — called nothing
+  t02: wrong — called nothing
+  t03: wrong — called nothing
+  t04: wrong — called nothing
+  t05: wrong — called nothing
+  t06: wrong — called nothing
+  t07: wrong — called nothing
+  t08: right — called nothing
+
+Phi-4-mini-instruct on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — recall 18/18, tools 1/8
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T06:42:46.801Z",
+  "finishedAt": "2026-12-04T06:43:06.948Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Phi-4-mini-instruct",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "recall": {
+      "asked": 18,
+      "correct": 18,
+      "truncatedSuspected": false,
+      "cases": [
+        {
+          "id": "q01",
+          "size": "short",
+          "ok": true,
+          "ms": 728,
+          "promptTokens": 1610
+        },
+        {
+          "id": "q02",
+          "size": "short",
+          "ok": true,
+          "ms": 186,
+          "promptTokens": 1613
+        },
+        {
+          "id": "q03",
+          "size": "short",
+          "ok": true,
+          "ms": 89,
+          "promptTokens": 1606
+        },
+        {
+          "id": "q04",
+          "size": "short",
+          "ok": true,
+          "ms": 181,
+          "promptTokens": 1613
+        },
+        {
+          "id": "q05",
+          "size": "short",
+          "ok": true,
+          "ms": 106,
+          "promptTokens": 1613
+        },
+        {
+          "id": "q06",
+          "size": "short",
+          "ok": true,
+          "ms": 87,
+          "promptTokens": 1607
+        },
+        {
+          "id": "q07",
+          "size": "short",
+          "ok": true,
+          "ms": 105,
+          "promptTokens": 1610
+        },
+        {
+          "id": "q08",
+          "size": "short",
+          "ok": true,
+          "ms": 118,
+          "promptTokens": 1608
+        },
+        {
+          "id": "q09",
+          "size": "short",
+          "ok": true,
+          "ms": 121,
+          "promptTokens": 1608
+        },
+        {
+          "id": "q10",
+          "size": "short",
+          "ok": true,
+          "ms": 84,
+          "promptTokens": 1607
+        },
+        {
+          "id": "q11",
+          "size": "short",
+          "ok": true,
+          "ms": 128,
+          "promptTokens": 1612
+        },
+        {
+          "id": "q12",
+          "size": "short",
+          "ok": true,
+          "ms": 125,
+          "promptTokens": 1607
+        },
+        {
+          "id": "q02",
+          "size": "long",
+          "ok": true,
+          "ms": 5179,
+          "promptTokens": 9916
+        },
+        {
+          "id": "q04",
+          "size": "long",
+          "ok": true,
+          "ms": 126,
+          "promptTokens": 9916
+        },
+        {
+          "id": "q06",
+          "size": "long",
+          "ok": true,
+          "ms": 121,
+          "promptTokens": 9910
+        },
+        {
+          "id": "q08",
+          "size": "long",
+          "ok": true,
+          "ms": 173,
+          "promptTokens": 9911
+        },
+        {
+          "id": "q10",
+          "size": "long",
+          "ok": true,
+          "ms": 116,
+          "promptTokens": 9910
+        },
+        {
+          "id": "q12",
+          "size": "long",
+          "ok": true,
+          "ms": 90,
+          "promptTokens": 9910
+        }
+      ]
+    },
+    "tools": {
+      "asked": 8,
+      "correct": 1,
+      "mode": "native",
+      "cases": [
+        {
+          "id": "t01",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 1211
+        },
+        {
+          "id": "t02",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 3489
+        },
+        {
+          "id": "t03",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 792
+        },
+        {
+          "id": "t04",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 1248
+        },
+        {
+          "id": "t05",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 2760
+        },
+        {
+          "id": "t06",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 1837
+        },
+        {
+          "id": "t07",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 416
+        },
+        {
+          "id": "t08",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 522
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/Phi-4-mini-instruct/recall-tools\2026-12-04T06-42-46-801Z-Phi-4-mini-instruct.json
+Kept here only. Nothing was sent.
+41.09 W, 5067 MiB, 96 %
+
+benchq: ended 2026-12-04T06:43:09.330Z code=0 signal=null

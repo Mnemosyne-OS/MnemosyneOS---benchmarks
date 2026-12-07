@@ -1,0 +1,22 @@
+{
+  "id": "20261206-131441-0c1a",
+  "name": "community sweep 06/12: download nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+  "command": "bash <campaign>/fetch.sh nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB 2d9e14bfc11f514814d65fd3c1f7126ded6cc524 Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf ca72b685d193c997f7a118aa00d95bf82b6ca69de7b91e540b4b602ac570c014",
+  "needs": [
+    "net"
+  ],
+  "measures": false,
+  "timeoutMs": 10800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 2): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:14:41.569Z",
+  "startedAt": "2026-12-06T17:49:08.503Z",
+  "endedAt": "2026-12-06T17:56:19.426Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

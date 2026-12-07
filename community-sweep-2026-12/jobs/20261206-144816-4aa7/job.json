@@ -1,0 +1,30 @@
+{
+  "id": "20261206-144816-4aa7",
+  "name": "community sweep 06/12: SmolLM3-3B recall+tools (-nothink)",
+  "command": "bash <campaign>/run-one.sh <models>/ggml-org__SmolLM3-3B-GGUF/4965cb60b150/SmolLM3-Q4_K_M.gguf SmolLM3-3B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [
+    "OUT_SUFFIX",
+    "SRV_ARGS"
+  ],
+  "note": "Continuous sweep 06/12 (wave 5): reasoning off on the reasoning models, after Qwen3.5-0.8B went 1/18 -> 18/18. Frozen runner d90bd4939, b12774 CUDA.",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "SmolLM3-3B"
+  },
+  "after": [
+    "20261206-144816-8229"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:48:16.816Z",
+  "startedAt": "2026-12-06T18:55:39.626Z",
+  "endedAt": "2026-12-06T18:56:27.704Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

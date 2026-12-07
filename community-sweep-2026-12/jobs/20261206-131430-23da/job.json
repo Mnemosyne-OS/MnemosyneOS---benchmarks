@@ -1,0 +1,22 @@
+{
+  "id": "20261206-131430-23da",
+  "name": "community sweep 06/12: download tencent/WePocketModel1.0-2B-GGUF",
+  "command": "bash <campaign>/fetch.sh tencent/WePocketModel1.0-2B-GGUF dd02becf4693e72155bcf1a7274c3f08b3feedbe language-Q4_K_M.gguf 3d6cdcdbc5141e70616867f62146203fb47dab6fe9394914aff9e1bc89094f1a",
+  "needs": [
+    "net"
+  ],
+  "measures": false,
+  "timeoutMs": 10800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 2): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:14:30.562Z",
+  "startedAt": "2026-12-06T17:14:30.678Z",
+  "endedAt": "2026-12-06T17:16:50.046Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

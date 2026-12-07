@@ -1,0 +1,127 @@
+benchq: job 20261206-144817-e358 "community sweep 06/12: OpenFrogNano-4B speed (-nothink)"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-one.sh <models>/bartowski__Tiiny_OpenFrogNano-4B-GGUF/fda227e0ccd4/Tiiny_OpenFrogNano-4B-Q4_K_M.gguf OpenFrogNano-4B Q4_K_M speed
+benchq: started 2026-12-06T18:57:38.063Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/bartowski__Tiiny_OpenFrogNano-4B-GGUF/fda227e0ccd4/Tiiny_OpenFrogNano-4B-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 3x2s
+offload check: VRAM 469 -> 3998 MiB (+3529), weights 2609 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 11.46 W, [N/A], 3998 MiB, 6141 MiB, 9 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 49.9 tok/s, first token 243 ms
+  short #2: 49.8 tok/s, first token 182 ms
+  short #3: 50.5 tok/s, first token 177 ms
+  long #1: 48 tok/s, first token 1341 ms
+  long #2: 44.8 tok/s, first token 1412 ms
+  long #3: 47 tok/s, first token 1385 ms
+
+OpenFrogNano-4B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 49.9 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T18:57:44.667Z",
+  "finishedAt": "2026-12-06T18:58:07.912Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "OpenFrogNano-4B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 197,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 38,
+          "outputTokens": 132,
+          "ttftMs": 243,
+          "genTokPerSec": 49.9,
+          "promptTokPerSec": 232,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 38,
+          "outputTokens": 118,
+          "ttftMs": 182,
+          "genTokPerSec": 49.8,
+          "promptTokPerSec": 376,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 36,
+          "outputTokens": 150,
+          "ttftMs": 177,
+          "genTokPerSec": 50.5,
+          "promptTokPerSec": 362.1,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2587,
+          "outputTokens": 179,
+          "ttftMs": 1341,
+          "genTokPerSec": 48,
+          "promptTokPerSec": 2075,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2588,
+          "outputTokens": 172,
+          "ttftMs": 1412,
+          "genTokPerSec": 44.8,
+          "promptTokPerSec": 2026.7,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2587,
+          "outputTokens": 148,
+          "ttftMs": 1385,
+          "genTokPerSec": 47,
+          "promptTokPerSec": 2061.6,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/OpenFrogNano-4B/speed-nothink\2026-12-06T18-57-44-667Z-OpenFrogNano-4B.json
+Kept here only. Nothing was sent.
+38.33 W, 4024 MiB, 96 %
+
+benchq: ended 2026-12-06T18:58:10.437Z code=0 signal=null

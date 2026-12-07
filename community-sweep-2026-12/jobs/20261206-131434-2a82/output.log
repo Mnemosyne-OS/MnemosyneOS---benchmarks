@@ -1,0 +1,8 @@
+benchq: job 20261206-131434-2a82 "community sweep 06/12: download bartowski/Tiiny_OpenFrogNano-4B-GGUF"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh bartowski/Tiiny_OpenFrogNano-4B-GGUF fda227e0ccd4001a834356b3fa1503e922532ed0 Tiiny_OpenFrogNano-4B-Q4_K_M.gguf f7768dcff3b1ae2db82f111a6d3495a63f0b06811c902ddd1e3f2d3f52717745
+benchq: started 2026-12-06T17:28:46.014Z
+
+downloaded and checked: <models>/bartowski__Tiiny_OpenFrogNano-4B-GGUF/fda227e0ccd4/Tiiny_OpenFrogNano-4B-Q4_K_M.gguf (2736583328 bytes)
+
+benchq: ended 2026-12-06T17:33:40.215Z code=0 signal=null

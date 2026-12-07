@@ -1,0 +1,27 @@
+{
+  "id": "20261204-025129-38e0",
+  "name": "community sweep: LFM3-1.7B Q4_K_M speed on arc",
+  "command": "bash <campaign>/run-other.sh <models>/LiquidAI__LFM3-1.7B-GGUF/cd0c74c575b5/LFM3-1.7B-Q4_K_M.gguf LFM3-1.7B Q4_K_M arc",
+  "needs": [
+    "arc",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Night sweep 04/12, 2nd pass: the community bench speed on the Intel Arc iGPU (Vulkan b12340) and on the CPU (b12340), same models as the RTX pass, for the rows of machines without an NVIDIA card.",
+  "series": "community-sweep-speed-arc",
+  "tags": {
+    "model": "LFM3-1.7B",
+    "device": "arc",
+    "build": "b12340"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-04T06:51:29.754Z",
+  "startedAt": "2026-12-04T06:56:52.360Z",
+  "endedAt": "2026-12-04T06:57:49.120Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-04"
+}

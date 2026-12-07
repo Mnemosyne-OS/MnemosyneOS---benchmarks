@@ -1,0 +1,3884 @@
+{
+ "generatedFrom": "results/",
+ "rule": "one row per runner file; speed = median over the runs of each case in that file",
+ "rows": [
+  {
+   "night": "2026-12-04",
+   "model": "LFM2-2.6B",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-24-46-550Z-LFM2-2.6B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 342
+   },
+   "tools": {
+    "correct": 6,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2-2.6B",
+   "config": "speed",
+   "file": "2026-12-04T06-24-26-557Z-LFM2-2.6B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 100.2,
+    "genTokPerSecLong": 98.3,
+    "ttftMsLong": 543,
+    "longPromptTokens": 2287
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2-2.6B",
+   "config": "speed-arc",
+   "file": "2026-12-04T07-00-32-308Z-LFM2-2.6B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 30.3,
+    "genTokPerSecLong": 28,
+    "ttftMsLong": 5765,
+    "longPromptTokens": 2287
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2-2.6B",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-26-06-993Z-LFM2-2.6B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 27,
+    "genTokPerSecLong": 24.6,
+    "ttftMsLong": 14793,
+    "longPromptTokens": 2287
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-1.2B-Instruct",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-19-44-207Z-LFM2.5-1.2B-Instruct.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 15,
+    "asked": 18,
+    "short": "9/12",
+    "long": "6/6",
+    "medianMs": 134.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-1.2B-Instruct",
+   "config": "speed",
+   "file": "2026-12-04T06-19-30-036Z-LFM2.5-1.2B-Instruct.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 201.7,
+    "genTokPerSecLong": 191.5,
+    "ttftMsLong": 250,
+    "longPromptTokens": 2287
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-1.2B-Instruct",
+   "config": "speed-arc",
+   "file": "2026-12-04T06-57-55-556Z-LFM2.5-1.2B-Instruct.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 59.9,
+    "genTokPerSecLong": 54,
+    "ttftMsLong": 2616,
+    "longPromptTokens": 2289
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-1.2B-Instruct",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-22-00-037Z-LFM2.5-1.2B-Instruct.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 51.1,
+    "genTokPerSecLong": 43.4,
+    "ttftMsLong": 10134,
+    "longPromptTokens": 2287
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-1.2B-Thinking",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-20-14-106Z-LFM2.5-1.2B-Thinking.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 13,
+    "asked": 18,
+    "short": "10/12",
+    "long": "3/6",
+    "medianMs": 3645.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-1.2B-Thinking",
+   "config": "speed",
+   "file": "2026-12-04T06-19-58-681Z-LFM2.5-1.2B-Thinking.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 201.9,
+    "genTokPerSecLong": 191,
+    "ttftMsLong": 249,
+    "longPromptTokens": 2286
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-1.2B-Thinking",
+   "config": "speed-arc",
+   "file": "2026-12-04T06-58-25-778Z-LFM2.5-1.2B-Thinking.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 60.2,
+    "genTokPerSecLong": 53.2,
+    "ttftMsLong": 2635,
+    "longPromptTokens": 2289
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-1.2B-Thinking",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-22-54-300Z-LFM2.5-1.2B-Thinking.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 50.9,
+    "genTokPerSecLong": 26.9,
+    "ttftMsLong": 10692,
+    "longPromptTokens": 2289
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-2.6B",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-22-28-206Z-LFM2.5-2.6B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 17,
+    "asked": 18,
+    "short": "12/12",
+    "long": "5/6",
+    "medianMs": 1692
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-2.6B",
+   "config": "speed",
+   "file": "2026-12-04T06-22-06-081Z-LFM2.5-2.6B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 94.1,
+    "genTokPerSecLong": 90,
+    "ttftMsLong": 534,
+    "longPromptTokens": 2283
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-2.6B",
+   "config": "speed-arc",
+   "file": "2026-12-04T06-59-06-384Z-LFM2.5-2.6B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 30.5,
+    "genTokPerSecLong": 28.1,
+    "ttftMsLong": 5935,
+    "longPromptTokens": 2286
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-2.6B",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-24-06-778Z-LFM2.5-2.6B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 24.9,
+    "genTokPerSecLong": 23.6,
+    "ttftMsLong": 15601,
+    "longPromptTokens": 2283
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-350M",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-24-16-619Z-LFM2.5-350M.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 14,
+    "asked": 18,
+    "short": "9/12",
+    "long": "5/6",
+    "medianMs": 79.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-350M",
+   "config": "speed",
+   "file": "2026-12-04T06-24-05-220Z-LFM2.5-350M.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 324,
+    "genTokPerSecLong": 338.6,
+    "ttftMsLong": 115,
+    "longPromptTokens": 2287
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-350M",
+   "config": "speed-arc",
+   "file": "2026-12-04T07-00-14-286Z-LFM2.5-350M.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 137.6,
+    "genTokPerSecLong": 120.8,
+    "ttftMsLong": 971,
+    "longPromptTokens": 2287
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-350M",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-25-49-073Z-LFM2.5-350M.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 153.4,
+    "genTokPerSecLong": 121.2,
+    "ttftMsLong": 1968,
+    "longPromptTokens": 2288
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-8B-A1B",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-16-49-335Z-LFM2.5-8B-A1B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 17,
+    "asked": 18,
+    "short": "12/12",
+    "long": "5/6",
+    "medianMs": 1497.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-8B-A1B",
+   "config": "speed",
+   "file": "2026-12-04T06-14-56-701Z-LFM2.5-8B-A1B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 112.7,
+    "genTokPerSecLong": 109.9,
+    "ttftMsLong": 688,
+    "longPromptTokens": 2282
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-8B-A1B",
+   "config": "speed",
+   "file": "2026-12-04T06-16-28-673Z-LFM2.5-8B-A1B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 134,
+    "genTokPerSecLong": 127.5,
+    "ttftMsLong": 585,
+    "longPromptTokens": 2284
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-8B-A1B",
+   "config": "speed-arc",
+   "file": "2026-12-04T06-55-22-195Z-LFM2.5-8B-A1B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 35.2,
+    "genTokPerSecLong": 34.6,
+    "ttftMsLong": 14354,
+    "longPromptTokens": 2284
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-8B-A1B",
+   "config": "speed-b11206",
+   "file": "2026-12-04T06-19-11-544Z-LFM2.5-8B-A1B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b11206 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 134.4,
+    "genTokPerSecLong": 126.3,
+    "ttftMsLong": 658,
+    "longPromptTokens": 2283
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM2.5-8B-A1B",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-18-40-433Z-LFM2.5-8B-A1B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 33.7,
+    "genTokPerSecLong": 30.8,
+    "ttftMsLong": 20542,
+    "longPromptTokens": 2283
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM3-1.7B",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-17-57-689Z-LFM3-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 17,
+    "asked": 18,
+    "short": "11/12",
+    "long": "6/6",
+    "medianMs": 1311.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM3-1.7B",
+   "config": "speed",
+   "file": "2026-12-04T06-17-37-484Z-LFM3-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 125.2,
+    "genTokPerSecLong": 119.8,
+    "ttftMsLong": 372,
+    "longPromptTokens": 2282
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM3-1.7B",
+   "config": "speed-arc",
+   "file": "2026-12-04T06-56-57-666Z-LFM3-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 35.2,
+    "genTokPerSecLong": 29.9,
+    "ttftMsLong": 3773,
+    "longPromptTokens": 2283
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "LFM3-1.7B",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-20-28-056Z-LFM3-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 32,
+    "genTokPerSecLong": 29,
+    "ttftMsLong": 14814,
+    "longPromptTokens": 2284
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Phi-4-mini-instruct",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-42-46-801Z-Phi-4-mini-instruct.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 121
+   },
+   "tools": {
+    "correct": 1,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Phi-4-mini-instruct",
+   "config": "speed",
+   "file": "2026-12-04T06-42-15-183Z-Phi-4-mini-instruct.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 56.9,
+    "genTokPerSecLong": 50.7,
+    "ttftMsLong": 943,
+    "longPromptTokens": 2197
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Phi-4-mini-instruct",
+   "config": "speed-arc",
+   "file": "2026-12-04T07-13-10-158Z-Phi-4-mini-instruct.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 20.8,
+    "genTokPerSecLong": 17.2,
+    "ttftMsLong": 12549,
+    "longPromptTokens": 2199
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Phi-4-mini-instruct",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-44-43-145Z-Phi-4-mini-instruct.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 16.1,
+    "genTokPerSecLong": 11.9,
+    "ttftMsLong": 27989,
+    "longPromptTokens": 2196
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3-1.7B",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-32-25-742Z-Qwen3-1.7B.json",
+   "quant": "Q8_0",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 2444
+   },
+   "tools": {
+    "correct": 7,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3-1.7B",
+   "config": "speed",
+   "file": "2026-12-04T06-32-00-289Z-Qwen3-1.7B.json",
+   "quant": "Q8_0",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 86.9,
+    "genTokPerSecLong": 76.1,
+    "ttftMsLong": 516,
+    "longPromptTokens": 2529
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3-1.7B",
+   "config": "speed-arc",
+   "file": "2026-12-04T07-02-51-230Z-Qwen3-1.7B.json",
+   "quant": "Q8_0",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 25.1,
+    "genTokPerSecLong": 21.3,
+    "ttftMsLong": 11505,
+    "longPromptTokens": 2529
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3-1.7B",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-28-57-367Z-Qwen3-1.7B.json",
+   "quant": "Q8_0",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 33.3,
+    "genTokPerSecLong": 23.4,
+    "ttftMsLong": 19605,
+    "longPromptTokens": 2529
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3-4B",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-34-22-085Z-Qwen3-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 3797
+   },
+   "tools": {
+    "correct": 7,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3-4B",
+   "config": "speed",
+   "file": "2026-12-04T06-33-47-896Z-Qwen3-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 60.2,
+    "genTokPerSecLong": 51.7,
+    "ttftMsLong": 1109,
+    "longPromptTokens": 2530
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3-4B",
+   "config": "speed-arc",
+   "file": "2026-12-04T07-04-29-924Z-Qwen3-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 19.2,
+    "genTokPerSecLong": 12,
+    "ttftMsLong": 17622,
+    "longPromptTokens": 2531
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3-4B",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-30-50-107Z-Qwen3-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 16.6,
+    "genTokPerSecLong": 9.8,
+    "ttftMsLong": 38923,
+    "longPromptTokens": 2531
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3.5-2B",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-25-26-832Z-Qwen3.5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 11,
+    "asked": 18,
+    "short": "8/12",
+    "long": "3/6",
+    "medianMs": 13928
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3.5-2B",
+   "config": "speed",
+   "file": "2026-12-04T06-25-06-702Z-Qwen3.5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 109.5,
+    "genTokPerSecLong": 106.7,
+    "ttftMsLong": 463,
+    "longPromptTokens": 2586
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3.5-2B",
+   "config": "speed-arc",
+   "file": "2026-12-04T07-01-38-915Z-Qwen3.5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 32.4,
+    "genTokPerSecLong": 31.1,
+    "ttftMsLong": 5575,
+    "longPromptTokens": 2586
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3.5-2B",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-27-41-333Z-Qwen3.5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 31.7,
+    "genTokPerSecLong": 30.3,
+    "ttftMsLong": 9958,
+    "longPromptTokens": 2587
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3.5-4B",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-36-52-593Z-Qwen3.5-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 13834
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3.5-4B",
+   "config": "speed",
+   "file": "2026-12-04T06-36-18-344Z-Qwen3.5-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 53.4,
+    "genTokPerSecLong": 52.1,
+    "ttftMsLong": 1112,
+    "longPromptTokens": 2587
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3.5-4B",
+   "config": "speed-arc",
+   "file": "2026-12-04T07-06-53-919Z-Qwen3.5-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 17.6,
+    "genTokPerSecLong": 16.7,
+    "ttftMsLong": 14763,
+    "longPromptTokens": 2586
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "Qwen3.5-4B",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-34-38-848Z-Qwen3.5-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 11.8,
+    "genTokPerSecLong": 11.5,
+    "ttftMsLong": 39435,
+    "longPromptTokens": 2588
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "SmolLM3-3B",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-45-45-315Z-SmolLM3-3B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 14,
+    "asked": 18,
+    "short": "10/12",
+    "long": "4/6",
+    "medianMs": 4453.5
+   },
+   "tools": {
+    "correct": 1,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "SmolLM3-3B",
+   "config": "speed",
+   "file": "2026-12-04T06-45-17-571Z-SmolLM3-3B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 69.3,
+    "genTokPerSecLong": 66.4,
+    "ttftMsLong": 857,
+    "longPromptTokens": 2464
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "SmolLM3-3B",
+   "config": "speed-arc",
+   "file": "2026-12-04T07-16-54-742Z-SmolLM3-3B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 24.4,
+    "genTokPerSecLong": 16,
+    "ttftMsLong": 10030,
+    "longPromptTokens": 2465
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "SmolLM3-3B",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-50-36-260Z-SmolLM3-3B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 19.9,
+    "genTokPerSecLong": 14.7,
+    "ttftMsLong": 27755,
+    "longPromptTokens": 2464
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "gemma-4-E2B-it",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-50-54-424Z-gemma-4-E2B-it.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 2152
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "gemma-4-E2B-it",
+   "config": "speed",
+   "file": "2026-12-04T06-50-28-708Z-gemma-4-E2B-it.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 85.6,
+    "genTokPerSecLong": 82.3,
+    "ttftMsLong": 337,
+    "longPromptTokens": 2574
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "gemma-4-E2B-it",
+   "config": "speed-arc",
+   "file": "2026-12-04T07-09-22-036Z-gemma-4-E2B-it.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 27.4,
+    "genTokPerSecLong": 21.3,
+    "ttftMsLong": 7700,
+    "longPromptTokens": 2576
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "gemma-4-E2B-it",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-38-30-040Z-gemma-4-E2B-it.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 20.3,
+    "genTokPerSecLong": 18.7,
+    "ttftMsLong": 20723,
+    "longPromptTokens": 2576
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "gemma-4-E4B-it",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-52-53-046Z-gemma-4-E4B-it.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 3540
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "gemma-4-E4B-it",
+   "config": "speed",
+   "file": "2026-12-04T06-52-12-876Z-gemma-4-E4B-it.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 47.7,
+    "genTokPerSecLong": 46.3,
+    "ttftMsLong": 853,
+    "longPromptTokens": 2575
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "gemma-4-E4B-it",
+   "config": "speed-arc",
+   "file": "2026-12-04T07-11-01-434Z-gemma-4-E4B-it.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 16.9,
+    "genTokPerSecLong": 14.8,
+    "ttftMsLong": 13244,
+    "longPromptTokens": 2574
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "gemma-4-E4B-it",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-40-46-332Z-gemma-4-E4B-it.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 12.5,
+    "genTokPerSecLong": 10.8,
+    "ttftMsLong": 40456,
+    "longPromptTokens": 2576
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "granite-4.2-3b",
+   "config": "recall-tools",
+   "file": "2026-12-04T06-43-45-299Z-granite-4.2-3b.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 2262
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "granite-4.2-3b",
+   "config": "speed",
+   "file": "2026-12-04T06-43-14-831Z-granite-4.2-3b.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 64.9,
+    "genTokPerSecLong": 59.4,
+    "ttftMsLong": 974,
+    "longPromptTokens": 2309
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "granite-4.2-3b",
+   "config": "speed-arc",
+   "file": "2026-12-04T07-15-04-276Z-granite-4.2-3b.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 21.6,
+    "genTokPerSecLong": 14.7,
+    "ttftMsLong": 10603,
+    "longPromptTokens": 2310
+   }
+  },
+  {
+   "night": "2026-12-04",
+   "model": "granite-4.2-3b",
+   "config": "speed-cpu",
+   "file": "2026-12-04T07-47-35-755Z-granite-4.2-3b.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 18.7,
+    "genTokPerSecLong": 12.7,
+    "ttftMsLong": 30356,
+    "longPromptTokens": 2311
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "DR-Tulu2-4B",
+   "config": "recall-tools",
+   "file": "2026-12-06T17-29-30-807Z-DR-Tulu2-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 16,
+    "asked": 18,
+    "short": "11/12",
+    "long": "5/6",
+    "medianMs": 15724
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "DR-Tulu2-4B",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T18-57-06-626Z-DR-Tulu2-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 505.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "DR-Tulu2-4B",
+   "config": "speed",
+   "file": "2026-12-06T17-28-50-792Z-DR-Tulu2-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 47.6,
+    "genTokPerSecLong": 44.3,
+    "ttftMsLong": 1360,
+    "longPromptTokens": 2587
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "DR-Tulu2-4B",
+   "config": "speed-nothink",
+   "file": "2026-12-06T18-56-34-342Z-DR-Tulu2-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 50.2,
+    "genTokPerSecLong": 46.5,
+    "ttftMsLong": 1387,
+    "longPromptTokens": 2587
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Jan-v3.5-4B",
+   "config": "recall-tools",
+   "file": "2026-12-06T18-31-56-530Z-Jan-v3.5-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 195
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Jan-v3.5-4B",
+   "config": "speed",
+   "file": "2026-12-06T18-31-24-212Z-Jan-v3.5-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 55.8,
+    "genTokPerSecLong": 49.2,
+    "ttftMsLong": 1231,
+    "longPromptTokens": 2530
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM2-1.2B",
+   "config": "recall-tools",
+   "file": "2026-12-06T16-50-07-860Z-LFM2-1.2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 17,
+    "asked": 18,
+    "short": "11/12",
+    "long": "6/6",
+    "medianMs": 241
+   },
+   "tools": {
+    "correct": 1,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM2-1.2B",
+   "config": "speed",
+   "file": "2026-12-06T16-49-53-672Z-LFM2-1.2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 173.3,
+    "genTokPerSecLong": 166,
+    "ttftMsLong": 299,
+    "longPromptTokens": 2288
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM2.5-1.2B-Thinking",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T18-48-34-571Z-LFM2.5-1.2B-Thinking.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 12,
+    "asked": 18,
+    "short": "10/12",
+    "long": "2/6",
+    "medianMs": 2027
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM2.5-1.2B-Thinking",
+   "config": "speed-nothink",
+   "file": "2026-12-06T18-48-18-431Z-LFM2.5-1.2B-Thinking.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 174.6,
+    "genTokPerSecLong": 168,
+    "ttftMsLong": 302,
+    "longPromptTokens": 2287
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM2.5-230M",
+   "config": "recall-tools",
+   "file": "2026-12-06T16-50-31-720Z-LFM2.5-230M.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 15,
+    "asked": 18,
+    "short": "10/12",
+    "long": "5/6",
+    "medianMs": 58.5
+   },
+   "tools": {
+    "correct": 7,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM2.5-230M",
+   "config": "speed",
+   "file": "2026-12-06T16-50-24-124Z-LFM2.5-230M.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 541.2,
+    "genTokPerSecLong": 454.7,
+    "ttftMsLong": 79,
+    "longPromptTokens": 2287
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM2.5-230M",
+   "config": "speed-cpu",
+   "file": "2026-12-06T20-27-45-208Z-LFM2.5-230M.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 214.3,
+    "genTokPerSecLong": 169.2,
+    "ttftMsLong": 1123,
+    "longPromptTokens": 2289
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM3-1.7B",
+   "config": "speed-arc",
+   "file": "2026-12-06T18-46-36-623Z-LFM3-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 34.8,
+    "genTokPerSecLong": 30,
+    "ttftMsLong": 3851,
+    "longPromptTokens": 2282
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM3-1.7B",
+   "config": "speed-b13007",
+   "file": "2026-12-06T17-14-55-551Z-LFM3-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b13007 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 116.6,
+    "genTokPerSecLong": 108.3,
+    "ttftMsLong": 432,
+    "longPromptTokens": 2282
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM3-1.7B",
+   "config": "speed-cpu",
+   "file": "2026-12-06T20-19-02-688Z-LFM3-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 36,
+    "genTokPerSecLong": 34.1,
+    "ttftMsLong": 9176,
+    "longPromptTokens": 2284
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM3-Omni-2B",
+   "config": "recall-tools",
+   "file": "2026-12-06T17-45-14-172Z-LFM3-Omni-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 169
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM3-Omni-2B",
+   "config": "recall-tools-run2",
+   "file": "2026-12-06T18-34-05-369Z-LFM3-Omni-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 2,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 168
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM3-Omni-2B",
+   "config": "speed",
+   "file": "2026-12-06T17-44-56-357Z-LFM3-Omni-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 116.6,
+    "genTokPerSecLong": 110.9,
+    "ttftMsLong": 452,
+    "longPromptTokens": 2284
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM3-Omni-2B",
+   "config": "speed-arc",
+   "file": "2026-12-06T18-42-40-386Z-LFM3-Omni-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 35.6,
+    "genTokPerSecLong": 30.6,
+    "ttftMsLong": 3831,
+    "longPromptTokens": 2284
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM3-Omni-2B",
+   "config": "speed-cpu",
+   "file": "2026-12-06T20-20-57-467Z-LFM3-Omni-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 37.8,
+    "genTokPerSecLong": 34.8,
+    "ttftMsLong": 9072,
+    "longPromptTokens": 2283
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM3-Omni-2B",
+   "config": "speed-run2",
+   "file": "2026-12-06T18-33-47-748Z-LFM3-Omni-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 2,
+   "speed": {
+    "genTokPerSecShort": 115.9,
+    "genTokPerSecLong": 112.8,
+    "ttftMsLong": 433,
+    "longPromptTokens": 2283
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM3-VL-2B",
+   "config": "recall-tools",
+   "file": "2026-12-06T16-51-02-261Z-LFM3-VL-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 16,
+    "asked": 18,
+    "short": "12/12",
+    "long": "4/6",
+    "medianMs": 1704.5
+   },
+   "tools": {
+    "correct": 7,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "LFM3-VL-2B",
+   "config": "speed",
+   "file": "2026-12-06T16-50-42-057Z-LFM3-VL-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 112.2,
+    "genTokPerSecLong": 107.8,
+    "ttftMsLong": 442,
+    "longPromptTokens": 2285
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "MiniCPM5-1B",
+   "config": "recall-tools",
+   "file": "2026-12-06T18-10-47-706Z-MiniCPM5-1B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 8,
+    "asked": 18,
+    "short": "7/12",
+    "long": "1/6",
+    "medianMs": 2361.5
+   },
+   "tools": {
+    "correct": 7,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "MiniCPM5-1B",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T18-37-54-202Z-MiniCPM5-1B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 8,
+    "asked": 18,
+    "short": "7/12",
+    "long": "1/6",
+    "medianMs": 2243.5
+   },
+   "tools": {
+    "correct": 7,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "MiniCPM5-1B",
+   "config": "speed",
+   "file": "2026-12-06T18-10-32-014Z-MiniCPM5-1B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 189.7,
+    "genTokPerSecLong": 177.9,
+    "ttftMsLong": 248,
+    "longPromptTokens": 2211
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "MiniCPM5-1B",
+   "config": "speed-nothink",
+   "file": "2026-12-06T18-37-38-143Z-MiniCPM5-1B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 197.6,
+    "genTokPerSecLong": 182.8,
+    "ttftMsLong": 230,
+    "longPromptTokens": 2210
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "MiniCPM5-2B",
+   "config": "recall-tools",
+   "file": "2026-12-06T17-45-54-521Z-MiniCPM5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 1206
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "MiniCPM5-2B",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T19-01-11-393Z-MiniCPM5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 1194
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "MiniCPM5-2B",
+   "config": "recall-tools-run2",
+   "file": "2026-12-06T18-35-21-627Z-MiniCPM5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 2,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 1164.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "MiniCPM5-2B",
+   "config": "speed",
+   "file": "2026-12-06T17-45-30-329Z-MiniCPM5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 87.6,
+    "genTokPerSecLong": 82.6,
+    "ttftMsLong": 604,
+    "longPromptTokens": 2210
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "MiniCPM5-2B",
+   "config": "speed-arc",
+   "file": "2026-12-06T18-44-19-752Z-MiniCPM5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 29.3,
+    "genTokPerSecLong": 22.4,
+    "ttftMsLong": 6205,
+    "longPromptTokens": 2210
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "MiniCPM5-2B",
+   "config": "speed-cpu",
+   "file": "2026-12-06T20-23-08-212Z-MiniCPM5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 28.6,
+    "genTokPerSecLong": 20.8,
+    "ttftMsLong": 14039,
+    "longPromptTokens": 2213
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "MiniCPM5-2B",
+   "config": "speed-nothink",
+   "file": "2026-12-06T19-00-47-087Z-MiniCPM5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 94.1,
+    "genTokPerSecLong": 82.9,
+    "ttftMsLong": 595,
+    "longPromptTokens": 2210
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "MiniCPM5-2B",
+   "config": "speed-run2",
+   "file": "2026-12-06T18-34-57-430Z-MiniCPM5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 2,
+   "speed": {
+    "genTokPerSecShort": 93.8,
+    "genTokPerSecLong": 85.9,
+    "ttftMsLong": 582,
+    "longPromptTokens": 2210
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Ministral-3-3B-2512",
+   "config": "recall-tools",
+   "file": "2026-12-06T16-49-29-768Z-Ministral-3-3B-2512.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 214.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Ministral-3-3B-2512",
+   "config": "speed",
+   "file": "2026-12-06T16-48-58-135Z-Ministral-3-3B-2512.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 62,
+    "genTokPerSecLong": 55,
+    "ttftMsLong": 1125,
+    "longPromptTokens": 3078
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Ministral-3-3B-2512",
+   "config": "speed-cpu",
+   "file": "2026-12-06T20-28-01-140Z-Ministral-3-3B-2512.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 18.3,
+    "genTokPerSecLong": 12.7,
+    "ttftMsLong": 25149,
+    "longPromptTokens": 3079
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Ministral-3-8B-2512",
+   "config": "recall-tools",
+   "file": "2026-12-06T16-57-14-427Z-Ministral-3-8B-2512.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 2267
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Ministral-3-8B-2512",
+   "config": "speed",
+   "file": "2026-12-06T16-52-00-858Z-Ministral-3-8B-2512.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 6.3,
+    "genTokPerSecLong": 4.7,
+    "ttftMsLong": 27670,
+    "longPromptTokens": 3077
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "NVIDIA-Nemotron-3-Nano-4B",
+   "config": "recall-tools",
+   "file": "2026-12-06T18-14-30-628Z-NVIDIA-Nemotron-3-Nano-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 17,
+    "asked": 18,
+    "short": "12/12",
+    "long": "5/6",
+    "medianMs": 1670.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "NVIDIA-Nemotron-3-Nano-4B",
+   "config": "speed",
+   "file": "2026-12-06T18-13-54-747Z-NVIDIA-Nemotron-3-Nano-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 50.8,
+    "genTokPerSecLong": 49.3,
+    "ttftMsLong": 1487,
+    "longPromptTokens": 2561
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "config": "recall-tools",
+   "file": "2026-12-06T17-58-22-942Z-NVIDIA-Nemotron-3.5-Bolt-E2B-2GB.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 17,
+    "asked": 18,
+    "short": "12/12",
+    "long": "5/6",
+    "medianMs": 2337
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "config": "speed",
+   "file": "2026-12-06T17-57-57-397Z-NVIDIA-Nemotron-3.5-Bolt-E2B-2GB.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 72.3,
+    "genTokPerSecLong": 71.4,
+    "ttftMsLong": 368,
+    "longPromptTokens": 2575
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Nemotron-3.5-Bolt-E4B",
+   "config": "recall-tools",
+   "file": "2026-12-06T17-05-13-189Z-Nemotron-3.5-Bolt-E4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 3416.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Nemotron-3.5-Bolt-E4B",
+   "config": "speed",
+   "file": "2026-12-06T17-04-31-096Z-Nemotron-3.5-Bolt-E4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 42.4,
+    "genTokPerSecLong": 40.7,
+    "ttftMsLong": 954,
+    "longPromptTokens": 2575
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "OCC-4B",
+   "config": "recall-tools",
+   "file": "2026-12-06T17-49-51-408Z-OCC-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 17,
+    "asked": 18,
+    "short": "11/12",
+    "long": "6/6",
+    "medianMs": 15499.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "OCC-4B",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T18-59-31-078Z-OCC-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 576
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "OCC-4B",
+   "config": "speed",
+   "file": "2026-12-06T17-49-13-204Z-OCC-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 49,
+    "genTokPerSecLong": 45.4,
+    "ttftMsLong": 1346,
+    "longPromptTokens": 2587
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "OCC-4B",
+   "config": "speed-nothink",
+   "file": "2026-12-06T18-58-57-063Z-OCC-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 49,
+    "genTokPerSecLong": 46.1,
+    "ttftMsLong": 1371,
+    "longPromptTokens": 2585
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "OCC-RAG-2B",
+   "config": "recall-tools",
+   "file": "2026-12-06T19-11-17-893Z-OCC-RAG-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 14,
+    "asked": 18,
+    "short": "10/12",
+    "long": "4/6",
+    "medianMs": 1609
+   },
+   "tools": {
+    "correct": 1,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "OCC-RAG-2B",
+   "config": "speed",
+   "file": "2026-12-06T19-10-55-777Z-OCC-RAG-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 102.4,
+    "genTokPerSecLong": 97.8,
+    "ttftMsLong": 531,
+    "longPromptTokens": 2584
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "OpenFrogNano-4B",
+   "config": "recall-tools",
+   "file": "2026-12-06T17-37-58-375Z-OpenFrogNano-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 17,
+    "asked": 18,
+    "short": "11/12",
+    "long": "6/6",
+    "medianMs": 13923.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "OpenFrogNano-4B",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T18-58-16-650Z-OpenFrogNano-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 522
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "OpenFrogNano-4B",
+   "config": "speed",
+   "file": "2026-12-06T17-37-20-737Z-OpenFrogNano-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 48,
+    "genTokPerSecLong": 45.4,
+    "ttftMsLong": 1317,
+    "longPromptTokens": 2586
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "OpenFrogNano-4B",
+   "config": "speed-nothink",
+   "file": "2026-12-06T18-57-44-667Z-OpenFrogNano-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 49.9,
+    "genTokPerSecLong": 47,
+    "ttftMsLong": 1385,
+    "longPromptTokens": 2587
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3-1.7B",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T18-51-21-518Z-Qwen3-1.7B.json",
+   "quant": "Q8_0",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 351
+   },
+   "tools": {
+    "correct": 7,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3-1.7B",
+   "config": "speed-nothink",
+   "file": "2026-12-06T18-50-59-231Z-Qwen3-1.7B.json",
+   "quant": "Q8_0",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 81.2,
+    "genTokPerSecLong": 69.1,
+    "ttftMsLong": 625,
+    "longPromptTokens": 2530
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3-4B",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T18-52-19-613Z-Qwen3-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 3917.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3-4B",
+   "config": "speed-nothink",
+   "file": "2026-12-06T18-51-43-465Z-Qwen3-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 54.1,
+    "genTokPerSecLong": 47.9,
+    "ttftMsLong": 1347,
+    "longPromptTokens": 2531
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.5-0.8B",
+   "config": "recall-tools",
+   "file": "2026-12-06T18-03-12-381Z-Qwen3.5-0.8B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 1,
+    "asked": 18,
+    "short": "1/12",
+    "long": "0/6",
+    "medianMs": 24243.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.5-0.8B",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T18-37-21-914Z-Qwen3.5-0.8B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 210
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.5-0.8B",
+   "config": "speed",
+   "file": "2026-12-06T18-02-56-246Z-Qwen3.5-0.8B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 177.1,
+    "genTokPerSecLong": 170.1,
+    "ttftMsLong": 326,
+    "longPromptTokens": 2585
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.5-0.8B",
+   "config": "speed-cpu",
+   "file": "2026-12-06T20-20-13-965Z-Qwen3.5-0.8B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 58.9,
+    "genTokPerSecLong": 49.3,
+    "ttftMsLong": 4800,
+    "longPromptTokens": 2587
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.5-0.8B",
+   "config": "speed-nothink",
+   "file": "2026-12-06T18-37-08-161Z-Qwen3.5-0.8B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 179.9,
+    "genTokPerSecLong": 171.6,
+    "ttftMsLong": 352,
+    "longPromptTokens": 2588
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.5-2B",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T18-50-39-261Z-Qwen3.5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 269.5
+   },
+   "tools": {
+    "correct": 7,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.5-2B",
+   "config": "speed-nothink",
+   "file": "2026-12-06T18-50-18-962Z-Qwen3.5-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 99.9,
+    "genTokPerSecLong": 93.4,
+    "ttftMsLong": 572,
+    "longPromptTokens": 2588
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.5-4B",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T18-54-45-088Z-Qwen3.5-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 550
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.5-4B",
+   "config": "speed-nothink",
+   "file": "2026-12-06T18-54-13-940Z-Qwen3.5-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 50.2,
+    "genTokPerSecLong": 47.2,
+    "ttftMsLong": 1335,
+    "longPromptTokens": 2587
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.8-2B-Distill",
+   "config": "recall-tools",
+   "file": "2026-12-06T18-17-51-255Z-Qwen3.8-2B-Distill.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 15,
+    "asked": 18,
+    "short": "12/12",
+    "long": "3/6",
+    "medianMs": 1439
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.8-2B-Distill",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T18-41-10-941Z-Qwen3.8-2B-Distill.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 369.5
+   },
+   "tools": {
+    "correct": 6,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.8-2B-Distill",
+   "config": "speed",
+   "file": "2026-12-06T18-17-29-209Z-Qwen3.8-2B-Distill.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 100.5,
+    "genTokPerSecLong": 93.4,
+    "ttftMsLong": 545,
+    "longPromptTokens": 2585
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.8-2B-Distill",
+   "config": "speed-nothink",
+   "file": "2026-12-06T18-40-53-217Z-Qwen3.8-2B-Distill.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 101.9,
+    "genTokPerSecLong": 92.2,
+    "ttftMsLong": 587,
+    "longPromptTokens": 2584
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.8-4B-Distill",
+   "config": "recall-tools",
+   "file": "2026-12-06T18-16-09-182Z-Qwen3.8-4B-Distill.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 2554
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.8-4B-Distill",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T18-42-07-206Z-Qwen3.8-4B-Distill.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 560
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.8-4B-Distill",
+   "config": "speed",
+   "file": "2026-12-06T18-15-30-886Z-Qwen3.8-4B-Distill.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 47.5,
+    "genTokPerSecLong": 44.2,
+    "ttftMsLong": 1317,
+    "longPromptTokens": 2587
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Qwen3.8-4B-Distill",
+   "config": "speed-nothink",
+   "file": "2026-12-06T18-41-35-122Z-Qwen3.8-4B-Distill.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 50.6,
+    "genTokPerSecLong": 47,
+    "ttftMsLong": 1346,
+    "longPromptTokens": 2587
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "SmolLM3-3B",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T18-55-44-185Z-SmolLM3-3B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 17,
+    "asked": 18,
+    "short": "12/12",
+    "long": "5/6",
+    "medianMs": 382
+   },
+   "tools": {
+    "correct": 1,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "SmolLM3-3B",
+   "config": "speed-nothink",
+   "file": "2026-12-06T18-55-18-108Z-SmolLM3-3B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 72.4,
+    "genTokPerSecLong": 63.7,
+    "ttftMsLong": 906,
+    "longPromptTokens": 2462
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Soma-1X-lite",
+   "config": "recall-tools",
+   "file": "2026-12-06T19-09-09-656Z-Soma-1X-lite.json",
+   "quant": "Q8_0",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 0,
+    "asked": 18,
+    "short": "0/12",
+    "long": "0/6",
+    "medianMs": 1276.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Soma-1X-lite",
+   "config": "speed",
+   "file": "2026-12-06T19-08-45-447Z-Soma-1X-lite.json",
+   "quant": "Q8_0",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 72,
+    "genTokPerSecLong": 70.6,
+    "ttftMsLong": 562,
+    "longPromptTokens": 2690
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Spark-X2.5-1.7B",
+   "config": "recall-tools",
+   "file": "2026-12-06T18-27-23-533Z-Spark-X2.5-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 1168.5
+   },
+   "tools": {
+    "correct": 7,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Spark-X2.5-1.7B",
+   "config": "recall-tools-nothink",
+   "file": "2026-12-06T19-00-29-037Z-Spark-X2.5-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 185.5
+   },
+   "tools": {
+    "correct": 3,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Spark-X2.5-1.7B",
+   "config": "recall-tools-run2",
+   "file": "2026-12-06T18-36-29-919Z-Spark-X2.5-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 2,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 1162.5
+   },
+   "tools": {
+    "correct": 7,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Spark-X2.5-1.7B",
+   "config": "speed",
+   "file": "2026-12-06T18-27-01-203Z-Spark-X2.5-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 104.1,
+    "genTokPerSecLong": 96.3,
+    "ttftMsLong": 549,
+    "longPromptTokens": 2659
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Spark-X2.5-1.7B",
+   "config": "speed-arc",
+   "file": "2026-12-06T18-45-31-936Z-Spark-X2.5-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 35.2,
+    "genTokPerSecLong": 31,
+    "ttftMsLong": 5709,
+    "longPromptTokens": 2661
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Spark-X2.5-1.7B",
+   "config": "speed-cpu",
+   "file": "2026-12-06T20-24-44-735Z-Spark-X2.5-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 34.6,
+    "genTokPerSecLong": 28.9,
+    "ttftMsLong": 11317,
+    "longPromptTokens": 2661
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Spark-X2.5-1.7B",
+   "config": "speed-nothink",
+   "file": "2026-12-06T19-00-12-991Z-Spark-X2.5-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "off (--reasoning-budget 0)",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 103.3,
+    "genTokPerSecLong": 87.5,
+    "ttftMsLong": 568,
+    "longPromptTokens": 2661
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Spark-X2.5-1.7B",
+   "config": "speed-run2",
+   "file": "2026-12-06T18-36-07-901Z-Spark-X2.5-1.7B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 2,
+   "speed": {
+    "genTokPerSecShort": 103,
+    "genTokPerSecLong": 95.3,
+    "ttftMsLong": 527,
+    "longPromptTokens": 2660
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Spark-X2.5-4B",
+   "config": "recall-tools",
+   "file": "2026-12-06T18-01-17-902Z-Spark-X2.5-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 3880.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Spark-X2.5-4B",
+   "config": "speed",
+   "file": "2026-12-06T18-00-40-563Z-Spark-X2.5-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 50.5,
+    "genTokPerSecLong": 46.8,
+    "ttftMsLong": 1376,
+    "longPromptTokens": 2660
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Spark-X2.6-4B",
+   "config": "recall-tools",
+   "file": "2026-12-06T17-47-20-721Z-Spark-X2.6-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 2449.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Spark-X2.6-4B",
+   "config": "speed",
+   "file": "2026-12-06T17-46-40-542Z-Spark-X2.6-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 45.8,
+    "genTokPerSecLong": 43.6,
+    "ttftMsLong": 1397,
+    "longPromptTokens": 2712
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Supra2.5-Pro-Instruct",
+   "config": "recall-tools",
+   "file": "2026-12-06T18-28-05-770Z-Supra2.5-Pro-Instruct.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 0,
+    "asked": 18,
+    "short": "0/12",
+    "long": "0/6",
+    "medianMs": 0
+   },
+   "tools": {
+    "correct": 1,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "Supra2.5-Pro-Instruct",
+   "config": "speed",
+   "file": "2026-12-06T18-27-59-352Z-Supra2.5-Pro-Instruct.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 861.5,
+    "genTokPerSecLong": null,
+    "ttftMsLong": null,
+    "longPromptTokens": null
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "TwIL-LM3",
+   "config": "recall-tools",
+   "file": "2026-12-06T18-25-19-222Z-TwIL-LM3.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 10,
+    "asked": 18,
+    "short": "6/12",
+    "long": "4/6",
+    "medianMs": 905.5
+   },
+   "tools": {
+    "correct": 1,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "TwIL-LM3",
+   "config": "speed",
+   "file": "2026-12-06T18-24-50-772Z-TwIL-LM3.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 72.7,
+    "genTokPerSecLong": 63.8,
+    "ttftMsLong": 921,
+    "longPromptTokens": 2463
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "WePocketModel1.0-2B",
+   "config": "recall-tools",
+   "file": "2026-12-06T17-17-15-879Z-WePocketModel1.0-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 205
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "WePocketModel1.0-2B",
+   "config": "recall-tools-run2",
+   "file": "2026-12-06T18-34-39-362Z-WePocketModel1.0-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 2,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 201.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "WePocketModel1.0-2B",
+   "config": "speed",
+   "file": "2026-12-06T17-16-56-014Z-WePocketModel1.0-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 97.5,
+    "genTokPerSecLong": 91.4,
+    "ttftMsLong": 559,
+    "longPromptTokens": 2583
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "WePocketModel1.0-2B",
+   "config": "speed-arc",
+   "file": "2026-12-06T18-43-27-676Z-WePocketModel1.0-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "Intel Arc iGPU",
+   "server": "llama-server b12340 Vulkan",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 32.5,
+    "genTokPerSecLong": 31.2,
+    "ttftMsLong": 5115,
+    "longPromptTokens": 2584
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "WePocketModel1.0-2B",
+   "config": "speed-cpu",
+   "file": "2026-12-06T20-21-55-843Z-WePocketModel1.0-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 30.9,
+    "genTokPerSecLong": 28.1,
+    "ttftMsLong": 10372,
+    "longPromptTokens": 2586
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "WePocketModel1.0-2B",
+   "config": "speed-run2",
+   "file": "2026-12-06T18-34-21-314Z-WePocketModel1.0-2B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 2,
+   "speed": {
+    "genTokPerSecShort": 102.3,
+    "genTokPerSecLong": 94.2,
+    "ttftMsLong": 547,
+    "longPromptTokens": 2584
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "WePocketModel1.0-4B",
+   "config": "recall-tools",
+   "file": "2026-12-06T17-22-27-451Z-WePocketModel1.0-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 483
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "WePocketModel1.0-4B",
+   "config": "speed",
+   "file": "2026-12-06T17-21-53-048Z-WePocketModel1.0-4B.json",
+   "quant": "Q4_K_M",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 48.1,
+    "genTokPerSecLong": 46.6,
+    "ttftMsLong": 1318,
+    "longPromptTokens": 2586
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "gemma-4-E2B-it-qat-q4_0",
+   "config": "recall-tools",
+   "file": "2026-12-06T18-21-46-288Z-gemma-4-E2B-it-qat-q4_0.json",
+   "quant": "Q4_0",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "recall": {
+    "correct": 18,
+    "asked": 18,
+    "short": "12/12",
+    "long": "6/6",
+    "medianMs": 2183.5
+   },
+   "tools": {
+    "correct": 8,
+    "asked": 8,
+    "mode": "native"
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "gemma-4-E2B-it-qat-q4_0",
+   "config": "speed",
+   "file": "2026-12-06T18-21-22-211Z-gemma-4-E2B-it-qat-q4_0.json",
+   "quant": "Q4_0",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "RTX 4050 Laptop",
+   "server": "llama-server b12774 CUDA",
+   "ctx": 16384,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 88.3,
+    "genTokPerSecLong": 85.7,
+    "ttftMsLong": 347,
+    "longPromptTokens": 2574
+   }
+  },
+  {
+   "night": "2026-12-06",
+   "model": "gemma-4-E2B-it-qat-q4_0",
+   "config": "speed-cpu",
+   "file": "2026-12-06T20-26-07-089Z-gemma-4-E2B-it-qat-q4_0.json",
+   "quant": "Q4_0",
+   "runner": "0.2.0",
+   "dataset": "a7f8aa31",
+   "device": "CPU (Core Ultra 7 155H)",
+   "server": "llama-server b12340 CPU",
+   "ctx": 8192,
+   "reasoning": "default",
+   "run": 1,
+   "speed": {
+    "genTokPerSecShort": 32,
+    "genTokPerSecLong": 25.8,
+    "ttftMsLong": 15967,
+    "longPromptTokens": 2575
+   }
+  }
+ ]
+}

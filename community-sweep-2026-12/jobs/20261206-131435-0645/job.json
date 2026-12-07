@@ -1,0 +1,27 @@
+{
+  "id": "20261206-131435-0645",
+  "name": "community sweep 06/12: OpenFrogNano-4B Q4_K_M recall+tools",
+  "command": "bash <campaign>/run-try.sh <models>/bartowski__Tiiny_OpenFrogNano-4B-GGUF/fda227e0ccd4/Tiiny_OpenFrogNano-4B-Q4_K_M.gguf OpenFrogNano-4B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 2): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "OpenFrogNano-4B"
+  },
+  "after": [
+    "20261206-131435-58e5"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:14:35.971Z",
+  "startedAt": "2026-12-06T17:37:53.815Z",
+  "endedAt": "2026-12-06T17:44:49.801Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

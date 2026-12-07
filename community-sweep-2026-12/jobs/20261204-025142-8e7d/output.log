@@ -1,0 +1,124 @@
+benchq: job 20261204-025142-8e7d "community sweep: gemma-4-E2B-it Q4_K_M speed on cpu"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-other.sh <models>/unsloth__gemma-4-E2B-it-GGUF/0314792d7f1f/gemma-4-E2B-it-Q4_K_M.gguf gemma-4-E2B-it Q4_K_M cpu
+benchq: started 2026-12-04T07:38:23.762Z
+
+device: CPU
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 0.9.0-dev (build 12340, commit 8954f1948)
+model:  <models>/unsloth__gemma-4-E2B-it-GGUF/0314792d7f1f/gemma-4-E2B-it-Q4_K_M.gguf (Q4_K_M), speed on cpu
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 3x2s
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 21.5 tok/s, first token 482 ms
+  short #2: 20.3 tok/s, first token 503 ms
+  short #3: 18.5 tok/s, first token 554 ms
+  long #1: 18.4 tok/s, first token 21211 ms
+  long #2: 18.7 tok/s, first token 20327 ms
+  long #3: 18.8 tok/s, first token 20723 ms
+
+gemma-4-E2B-it on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 20.3 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T07:38:30.040Z",
+  "finishedAt": "2026-12-04T07:40:35.238Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "gemma-4-E2B-it",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 556,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 43,
+          "outputTokens": 200,
+          "ttftMs": 482,
+          "genTokPerSec": 21.5,
+          "promptTokPerSec": 107.2,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 44,
+          "outputTokens": 200,
+          "ttftMs": 503,
+          "genTokPerSec": 20.3,
+          "promptTokPerSec": 110.9,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 45,
+          "outputTokens": 200,
+          "ttftMs": 554,
+          "genTokPerSec": 18.5,
+          "promptTokPerSec": 97,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2576,
+          "outputTokens": 200,
+          "ttftMs": 21211,
+          "genTokPerSec": 18.4,
+          "promptTokPerSec": 122.4,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2576,
+          "outputTokens": 200,
+          "ttftMs": 20327,
+          "genTokPerSec": 18.7,
+          "promptTokPerSec": 128,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2572,
+          "outputTokens": 200,
+          "ttftMs": 20723,
+          "genTokPerSec": 18.8,
+          "promptTokPerSec": 125.3,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/gemma-4-E2B-it/speed-cpu\2026-12-04T07-38-30-040Z-gemma-4-E2B-it.json
+Kept here only. Nothing was sent.
+
+benchq: ended 2026-12-04T07:40:37.605Z code=0 signal=null

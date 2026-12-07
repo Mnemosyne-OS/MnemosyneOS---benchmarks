@@ -1,0 +1,27 @@
+{
+  "id": "20261206-131738-6b4c",
+  "name": "community sweep 06/12: Jan-v3.5-4B Q4_K_M speed",
+  "command": "bash <campaign>/run-try.sh <models>/janhq__Jan-v3.5-4B-gguf/2b0fcab00661/Jan-v3.5-4B-Q4_K_M.gguf Jan-v3.5-4B Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 3): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "Jan-v3.5-4B"
+  },
+  "after": [
+    "20261206-131738-c998"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:17:38.948Z",
+  "startedAt": "2026-12-06T18:31:19.538Z",
+  "endedAt": "2026-12-06T18:31:50.566Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

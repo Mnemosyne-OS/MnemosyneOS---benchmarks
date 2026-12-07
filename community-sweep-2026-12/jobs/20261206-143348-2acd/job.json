@@ -1,0 +1,26 @@
+{
+  "id": "20261206-143348-2acd",
+  "name": "community sweep 06/12: MiniCPM5-2B speed on Arc",
+  "command": "bash <campaign>/run-other.sh <models>/openbmb__MiniCPM5-2B-GGUF/8ad02b786ab8/MiniCPM5-2B-Q4_K_M.gguf MiniCPM5-2B Q4_K_M arc",
+  "needs": [
+    "arc",
+    "ram",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 4): repeat runs, reasoning-off reruns and Arc speed on the new small models, same frozen runner d90bd4939.",
+  "series": "community-sweep-speed-arc",
+  "tags": {
+    "model": "MiniCPM5-2B"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:33:48.831Z",
+  "startedAt": "2026-12-06T18:44:15.061Z",
+  "endedAt": "2026-12-06T18:45:26.990Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

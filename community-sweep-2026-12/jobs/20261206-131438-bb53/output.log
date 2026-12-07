@@ -1,0 +1,8 @@
+benchq: job 20261206-131438-bb53 "community sweep 06/12: download XHToken/Spark-X2.6-4B-GGUF"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh XHToken/Spark-X2.6-4B-GGUF 8e2c9cdc73d22834e739bae141d527e360a66846 Spark-X2.6-4B-Q4_K_M.gguf 91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9
+benchq: started 2026-12-06T17:38:25.957Z
+
+downloaded and checked: <models>/XHToken__Spark-X2.6-4B-GGUF/8e2c9cdc73d2/Spark-X2.6-4B-Q4_K_M.gguf (3543441312 bytes)
+
+benchq: ended 2026-12-06T17:44:29.270Z code=0 signal=null

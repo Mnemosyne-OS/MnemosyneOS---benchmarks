@@ -1,0 +1,127 @@
+benchq: job 20261204-021618-4078 "community sweep: Phi-4-mini-instruct Q4_K_M speed"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-one.sh <models>/unsloth__Phi-4-mini-instruct-GGUF/78eb92a46fc3/Phi-4-mini-instruct-Q4_K_M.gguf Phi-4-mini-instruct Q4_K_M speed
+benchq: started 2026-12-04T06:42:10.361Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/unsloth__Phi-4-mini-instruct-GGUF/78eb92a46fc3/Phi-4-mini-instruct-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 454 -> 5061 MiB (+4607), weights 2376 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 18.19 W, [N/A], 5061 MiB, 6141 MiB, 65 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 53.3 tok/s, first token 52 ms
+  short #2: 56.9 tok/s, first token 43 ms
+  short #3: 57.8 tok/s, first token 46 ms
+  long #1: 49.7 tok/s, first token 885 ms
+  long #2: 53.8 tok/s, first token 943 ms
+  long #3: 50.7 tok/s, first token 960 ms
+
+Phi-4-mini-instruct on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 56.9 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T06:42:15.183Z",
+  "finishedAt": "2026-12-04T06:42:38.740Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Phi-4-mini-instruct",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 180,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 28,
+          "outputTokens": 186,
+          "ttftMs": 52,
+          "genTokPerSec": 53.3,
+          "promptTokPerSec": 625.8,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 29,
+          "outputTokens": 184,
+          "ttftMs": 43,
+          "genTokPerSec": 56.9,
+          "promptTokPerSec": 930.2,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 27,
+          "outputTokens": 192,
+          "ttftMs": 46,
+          "genTokPerSec": 57.8,
+          "promptTokPerSec": 918.6,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2197,
+          "outputTokens": 161,
+          "ttftMs": 885,
+          "genTokPerSec": 49.7,
+          "promptTokPerSec": 2601.4,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2196,
+          "outputTokens": 178,
+          "ttftMs": 943,
+          "genTokPerSec": 53.8,
+          "promptTokPerSec": 2717.4,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2196,
+          "outputTokens": 200,
+          "ttftMs": 960,
+          "genTokPerSec": 50.7,
+          "promptTokPerSec": 2676.8,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/Phi-4-mini-instruct/speed\2026-12-04T06-42-15-183Z-Phi-4-mini-instruct.json
+Kept here only. Nothing was sent.
+36.29 W, 5065 MiB, 97 %
+
+benchq: ended 2026-12-04T06:42:41.117Z code=0 signal=null

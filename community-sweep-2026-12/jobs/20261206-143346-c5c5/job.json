@@ -1,0 +1,28 @@
+{
+  "id": "20261206-143346-c5c5",
+  "name": "community sweep 06/12: Qwen3.8-4B-Distill speed (-nothink)",
+  "command": "bash <campaign>/run-one.sh <models>/empero-ai__Qwen3.8-4B-Distill-GGUF/391fc7d103e3/Qwen3.8-4B-Q4_K_M.gguf Qwen3.8-4B-Distill Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [
+    "OUT_SUFFIX",
+    "SRV_ARGS"
+  ],
+  "note": "Continuous sweep 06/12 (wave 4): repeat runs, reasoning-off reruns and Arc speed on the new small models, same frozen runner d90bd4939.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "Qwen3.8-4B-Distill"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:33:46.992Z",
+  "startedAt": "2026-12-06T18:41:28.446Z",
+  "endedAt": "2026-12-06T18:42:01.816Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

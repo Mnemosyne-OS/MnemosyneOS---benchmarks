@@ -1,0 +1,22 @@
+{
+  "id": "20261206-150406-1f26",
+  "name": "community sweep 06/12: download AminiTech/Soma-1X-lite-GGUF",
+  "command": "bash <campaign>/fetch.sh AminiTech/Soma-1X-lite-GGUF 1f69046c9f5e9cd3c5004cbcfe233ac845274812 Soma-1X-lite-Q8_0.gguf 389ee2aa6aa08f22b701f8fe7c208d5de94e44950a0ce6c6ef95e175de8cb901",
+  "needs": [
+    "net"
+  ],
+  "measures": false,
+  "timeoutMs": 10800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 6): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T19:04:06.846Z",
+  "startedAt": "2026-12-06T19:05:01.959Z",
+  "endedAt": "2026-12-06T19:08:39.935Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "20261206-144820-dc99",
+  "name": "community sweep 06/12: Spark-X2.5-1.7B recall+tools (-nothink)",
+  "command": "bash <campaign>/run-one.sh <models>/XHToken__Spark-X2.5-1.7B-GGUF/1f7fa33b1245/Spark-X2.5-1.7B-Q4_K_M.gguf Spark-X2.5-1.7B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [
+    "OUT_SUFFIX",
+    "SRV_ARGS"
+  ],
+  "note": "Continuous sweep 06/12 (wave 5): reasoning off on the reasoning models, after Qwen3.5-0.8B went 1/18 -> 18/18. Frozen runner d90bd4939, b12774 CUDA.",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "Spark-X2.5-1.7B"
+  },
+  "after": [
+    "20261206-144819-0b75"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:48:20.146Z",
+  "startedAt": "2026-12-06T19:00:24.587Z",
+  "endedAt": "2026-12-06T19:00:42.247Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

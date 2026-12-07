@@ -1,0 +1,26 @@
+{
+  "id": "20261204-025141-b494",
+  "name": "community sweep: Qwen3.5-4B Q4_K_M speed on cpu",
+  "command": "bash <campaign>/run-other.sh <models>/unsloth__Qwen3.5-4B-GGUF/e87f176479d0/Qwen3.5-4B-Q4_K_M.gguf Qwen3.5-4B Q4_K_M cpu",
+  "needs": [
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Night sweep 04/12, 2nd pass: the community bench speed on the Intel Arc iGPU (Vulkan b12340) and on the CPU (b12340), same models as the RTX pass, for the rows of machines without an NVIDIA card.",
+  "series": "community-sweep-speed-cpu",
+  "tags": {
+    "model": "Qwen3.5-4B",
+    "device": "cpu",
+    "build": "b12340"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-04T06:51:41.879Z",
+  "startedAt": "2026-12-04T07:34:33.012Z",
+  "endedAt": "2026-12-04T07:38:22.864Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-04"
+}

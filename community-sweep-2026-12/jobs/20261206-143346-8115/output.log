@@ -1,0 +1,127 @@
+benchq: job 20261206-143346-8115 "community sweep 06/12: Qwen3.8-2B-Distill speed (-nothink)"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-one.sh <models>/empero-ai__Qwen3.8-2B-Distill-GGUF/f4f73582d0b1/Qwen3.8-2B-Q4_K_M.gguf Qwen3.8-2B-Distill Q4_K_M speed
+benchq: started 2026-12-06T18:40:48.350Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/empero-ai__Qwen3.8-2B-Distill-GGUF/f4f73582d0b1/Qwen3.8-2B-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 2112 MiB (+1643), weights 1251 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 14.35 W, [N/A], 2112 MiB, 6141 MiB, 6 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 102.5 tok/s, first token 105 ms
+  short #2: 100.9 tok/s, first token 83 ms
+  short #3: 101.9 tok/s, first token 79 ms
+  long #1: 92.2 tok/s, first token 557 ms
+  long #2: 92.2 tok/s, first token 587 ms
+  long #3: 93.5 tok/s, first token 587 ms
+
+Qwen3.8-2B-Distill on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 101.9 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T18:40:53.217Z",
+  "finishedAt": "2026-12-06T18:41:02.435Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Qwen3.8-2B-Distill",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 108,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 38,
+          "outputTokens": 97,
+          "ttftMs": 105,
+          "genTokPerSec": 102.5,
+          "promptTokPerSec": 652.9,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 38,
+          "outputTokens": 105,
+          "ttftMs": 83,
+          "genTokPerSec": 100.9,
+          "promptTokPerSec": 853.6,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 39,
+          "outputTokens": 131,
+          "ttftMs": 79,
+          "genTokPerSec": 101.9,
+          "promptTokPerSec": 886.1,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2584,
+          "outputTokens": 125,
+          "ttftMs": 557,
+          "genTokPerSec": 92.2,
+          "promptTokPerSec": 5025.3,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2588,
+          "outputTokens": 117,
+          "ttftMs": 587,
+          "genTokPerSec": 92.2,
+          "promptTokPerSec": 4879.8,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2588,
+          "outputTokens": 133,
+          "ttftMs": 587,
+          "genTokPerSec": 93.5,
+          "promptTokPerSec": 4868.1,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/Qwen3.8-2B-Distill/speed-nothink\2026-12-06T18-40-53-217Z-Qwen3.8-2B-Distill.json
+Kept here only. Nothing was sent.
+36.70 W, 2126 MiB, 95 %
+
+benchq: ended 2026-12-06T18:41:04.957Z code=0 signal=null

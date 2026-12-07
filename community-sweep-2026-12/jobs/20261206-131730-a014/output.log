@@ -1,0 +1,127 @@
+benchq: job 20261206-131730-a014 "community sweep 06/12: Qwen3.8-4B-Distill Q4_K_M speed"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-try.sh <models>/empero-ai__Qwen3.8-4B-Distill-GGUF/391fc7d103e3/Qwen3.8-4B-Q4_K_M.gguf Qwen3.8-4B-Distill Q4_K_M speed
+benchq: started 2026-12-06T18:15:26.153Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/empero-ai__Qwen3.8-4B-Distill-GGUF/391fc7d103e3/Qwen3.8-4B-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 3948 MiB (+3479), weights 2654 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 13.76 W, [N/A], 3948 MiB, 6141 MiB, 41 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 47.5 tok/s, first token 151 ms
+  short #2: 45.8 tok/s, first token 126 ms
+  short #3: 48.2 tok/s, first token 133 ms
+  long #1: 44.8 tok/s, first token 1324 ms
+  long #2: 44.2 tok/s, first token 1313 ms
+  long #3: 43.8 tok/s, first token 1317 ms
+
+Qwen3.8-4B-Distill on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 47.5 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T18:15:30.886Z",
+  "finishedAt": "2026-12-06T18:16:01.675Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Qwen3.8-4B-Distill",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 254,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 36,
+          "outputTokens": 200,
+          "ttftMs": 151,
+          "genTokPerSec": 47.5,
+          "promptTokPerSec": 337.9,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 39,
+          "outputTokens": 200,
+          "ttftMs": 126,
+          "genTokPerSec": 45.8,
+          "promptTokPerSec": 445.8,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 38,
+          "outputTokens": 200,
+          "ttftMs": 133,
+          "genTokPerSec": 48.2,
+          "promptTokPerSec": 384.5,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2587,
+          "outputTokens": 200,
+          "ttftMs": 1324,
+          "genTokPerSec": 44.8,
+          "promptTokPerSec": 2018.1,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2587,
+          "outputTokens": 200,
+          "ttftMs": 1313,
+          "genTokPerSec": 44.2,
+          "promptTokPerSec": 2075.3,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2585,
+          "outputTokens": 200,
+          "ttftMs": 1317,
+          "genTokPerSec": 43.8,
+          "promptTokPerSec": 2076.6,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/Qwen3.8-4B-Distill/speed\2026-12-06T18-15-30-886Z-Qwen3.8-4B-Distill.json
+Kept here only. Nothing was sent.
+37.71 W, 3954 MiB, 96 %
+
+benchq: ended 2026-12-06T18:16:04.171Z code=0 signal=null

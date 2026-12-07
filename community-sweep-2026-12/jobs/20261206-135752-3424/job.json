@@ -1,0 +1,27 @@
+{
+  "id": "20261206-135752-3424",
+  "name": "community sweep 06/12: Nemotron-3.5-Bolt-E2B Q4_K_M speed (guard 40 %)",
+  "command": "bash <campaign>/run-try.sh <models>/nvidia__NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/2d9e14bfc11f/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf NVIDIA-Nemotron-3.5-Bolt-E2B-2GB Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [
+    "MIN_PCT"
+  ],
+  "note": "Rerun: Gemma 4 architecture keeps per-layer embeddings in RAM, 47 % of the file on the card (gemma-4-E2B was 57 % on 04/12); guard at 40 %.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "Nemotron-3.5-Bolt-E2B"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:57:52.265Z",
+  "startedAt": "2026-12-06T17:57:52.414Z",
+  "endedAt": "2026-12-06T17:58:17.959Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

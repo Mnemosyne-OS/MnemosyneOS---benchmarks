@@ -1,0 +1,286 @@
+benchq: job 20261206-131435-0645 "community sweep 06/12: OpenFrogNano-4B Q4_K_M recall+tools"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-try.sh <models>/bartowski__Tiiny_OpenFrogNano-4B-GGUF/fda227e0ccd4/Tiiny_OpenFrogNano-4B-Q4_K_M.gguf OpenFrogNano-4B Q4_K_M recall,tools
+benchq: started 2026-12-06T17:37:53.867Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/bartowski__Tiiny_OpenFrogNano-4B-GGUF/fda227e0ccd4/Tiiny_OpenFrogNano-4B-Q4_K_M.gguf (Q4_K_M), benches: recall,tools
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 3998 MiB (+3529), weights 2609 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 18.85 W, [N/A], 3998 MiB, 6141 MiB, 7 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Notebook recall
+  q01 (short): right — Dr. Varga
+  q02 (short): right — The Wi-Fi password is "heron-74-slate".
+  q03 (short): right — Marguerite
+  q04 (short): right — Room 309
+  q05 (short): right — 4,380 euros
+  q06 (short): wrong —  [stopped at the 4096-token budget before answering]
+  q07 (short): right — The Salt Orchard
+  q08 (short): right — BM-55190-K
+  q09 (short): right — Osteria Fenwick
+  q10 (short): right — Cherokee Purple
+  q11 (short): right — Benedek Szabo
+  q12 (short): right — 1 June
+  q02 (long): right — The Wi-Fi password for the cabin at Lake Orrin is "heron-74-slate".
+  q04 (long): right — Room 309
+  q06 (long): right — Ilse is allergic to hazelnuts.
+  q08 (long): right — BM-55190-K
+  q10 (long): right — Cherokee Purple
+  q12 (long): right — 1 June
+
+▶ Tool calling
+  t01: right — called get_weather
+  t02: right — called create_event
+  t03: right — called send_message
+  t04: right — called search_notes
+  t05: right — called set_timer
+  t06: right — called convert_currency
+  t07: right — called add_todo
+  t08: right — called nothing
+
+OpenFrogNano-4B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — recall 17/18, tools 8/8
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T17:37:58.375Z",
+  "finishedAt": "2026-12-06T17:44:47.276Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "OpenFrogNano-4B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "recall": {
+      "asked": 18,
+      "correct": 17,
+      "truncatedSuspected": false,
+      "cases": [
+        {
+          "id": "q01",
+          "size": "short",
+          "ok": true,
+          "ms": 14961,
+          "promptTokens": 1904
+        },
+        {
+          "id": "q02",
+          "size": "short",
+          "ok": true,
+          "ms": 45345,
+          "promptTokens": 1907
+        },
+        {
+          "id": "q03",
+          "size": "short",
+          "ok": true,
+          "ms": 9164,
+          "promptTokens": 1900
+        },
+        {
+          "id": "q04",
+          "size": "short",
+          "ok": true,
+          "ms": 11048,
+          "promptTokens": 1907
+        },
+        {
+          "id": "q05",
+          "size": "short",
+          "ok": true,
+          "ms": 13228,
+          "promptTokens": 1908
+        },
+        {
+          "id": "q06",
+          "size": "short",
+          "ok": false,
+          "ms": 92554,
+          "promptTokens": 1901
+        },
+        {
+          "id": "q07",
+          "size": "short",
+          "ok": true,
+          "ms": 8438,
+          "promptTokens": 1904
+        },
+        {
+          "id": "q08",
+          "size": "short",
+          "ok": true,
+          "ms": 14212,
+          "promptTokens": 1902
+        },
+        {
+          "id": "q09",
+          "size": "short",
+          "ok": true,
+          "ms": 16472,
+          "promptTokens": 1902
+        },
+        {
+          "id": "q10",
+          "size": "short",
+          "ok": true,
+          "ms": 11855,
+          "promptTokens": 1901
+        },
+        {
+          "id": "q11",
+          "size": "short",
+          "ok": true,
+          "ms": 9629,
+          "promptTokens": 1906
+        },
+        {
+          "id": "q12",
+          "size": "short",
+          "ok": true,
+          "ms": 18813,
+          "promptTokens": 1901
+        },
+        {
+          "id": "q02",
+          "size": "long",
+          "ok": true,
+          "ms": 51087,
+          "promptTokens": 11621
+        },
+        {
+          "id": "q04",
+          "size": "long",
+          "ok": true,
+          "ms": 12039,
+          "promptTokens": 11621
+        },
+        {
+          "id": "q06",
+          "size": "long",
+          "ok": true,
+          "ms": 19874,
+          "promptTokens": 11615
+        },
+        {
+          "id": "q08",
+          "size": "long",
+          "ok": true,
+          "ms": 13635,
+          "promptTokens": 11616
+        },
+        {
+          "id": "q10",
+          "size": "long",
+          "ok": true,
+          "ms": 6324,
+          "promptTokens": 11615
+        },
+        {
+          "id": "q12",
+          "size": "long",
+          "ok": true,
+          "ms": 18896,
+          "promptTokens": 11615
+        }
+      ]
+    },
+    "tools": {
+      "asked": 8,
+      "correct": 8,
+      "mode": "native",
+      "cases": [
+        {
+          "id": "t01",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2665
+        },
+        {
+          "id": "t02",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 4512
+        },
+        {
+          "id": "t03",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2954
+        },
+        {
+          "id": "t04",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 1864
+        },
+        {
+          "id": "t05",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 1766
+        },
+        {
+          "id": "t06",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2723
+        },
+        {
+          "id": "t07",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 1988
+        },
+        {
+          "id": "t08",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2848
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/OpenFrogNano-4B/recall-tools\2026-12-06T17-37-58-375Z-OpenFrogNano-4B.json
+Kept here only. Nothing was sent.
+36.47 W, 4024 MiB, 98 %
+
+benchq: ended 2026-12-06T17:44:49.801Z code=0 signal=null

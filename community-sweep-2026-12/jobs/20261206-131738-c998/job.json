@@ -1,0 +1,22 @@
+{
+  "id": "20261206-131738-c998",
+  "name": "community sweep 06/12: download janhq/Jan-v3.5-4B-gguf",
+  "command": "bash <campaign>/fetch.sh janhq/Jan-v3.5-4B-gguf 2b0fcab0066198e78f7c004a0815179fbce13985 Jan-v3.5-4B-Q4_K_M.gguf 2f5305d93100ad9105eeb47c45ef1af99ba6d568c734fc267b0628b3be41c07a",
+  "needs": [
+    "net"
+  ],
+  "measures": false,
+  "timeoutMs": 10800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 3): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": null,
+  "tags": {},
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:17:38.287Z",
+  "startedAt": "2026-12-06T18:26:54.672Z",
+  "endedAt": "2026-12-06T18:31:18.235Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

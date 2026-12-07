@@ -1,0 +1,127 @@
+benchq: job 20261204-021615-a1db "community sweep: Qwen3.5-4B Q4_K_M speed"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-one.sh <models>/unsloth__Qwen3.5-4B-GGUF/e87f176479d0/Qwen3.5-4B-Q4_K_M.gguf Qwen3.5-4B Q4_K_M speed
+benchq: started 2026-12-04T06:36:11.566Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/unsloth__Qwen3.5-4B-GGUF/e87f176479d0/Qwen3.5-4B-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 3x2s
+offload check: VRAM 454 -> 3963 MiB (+3509), weights 2613 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 12.88 W, [N/A], 3963 MiB, 6141 MiB, 0 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 53.4 tok/s, first token 128 ms
+  short #2: 53.3 tok/s, first token 107 ms
+  short #3: 53.5 tok/s, first token 105 ms
+  long #1: 52.1 tok/s, first token 1093 ms
+  long #2: 52.1 tok/s, first token 1112 ms
+  long #3: 52 tok/s, first token 1126 ms
+
+Qwen3.5-4B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 53.4 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-04T06:36:18.344Z",
+  "finishedAt": "2026-12-04T06:36:44.897Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Qwen3.5-4B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 235,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 37,
+          "outputTokens": 200,
+          "ttftMs": 128,
+          "genTokPerSec": 53.4,
+          "promptTokPerSec": 377.9,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 38,
+          "outputTokens": 200,
+          "ttftMs": 107,
+          "genTokPerSec": 53.3,
+          "promptTokPerSec": 496.7,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 36,
+          "outputTokens": 200,
+          "ttftMs": 105,
+          "genTokPerSec": 53.5,
+          "promptTokPerSec": 479.3,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2587,
+          "outputTokens": 200,
+          "ttftMs": 1093,
+          "genTokPerSec": 52.1,
+          "promptTokPerSec": 2439,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2587,
+          "outputTokens": 200,
+          "ttftMs": 1112,
+          "genTokPerSec": 52.1,
+          "promptTokPerSec": 2482.9,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2588,
+          "outputTokens": 200,
+          "ttftMs": 1126,
+          "genTokPerSec": 52,
+          "promptTokPerSec": 2450.6,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/Qwen3.5-4B/speed\2026-12-04T06-36-18-344Z-Qwen3.5-4B.json
+Kept here only. Nothing was sent.
+51.98 W, 3969 MiB, 96 %
+
+benchq: ended 2026-12-04T06:36:47.304Z code=0 signal=null

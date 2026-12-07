@@ -1,0 +1,26 @@
+{
+  "id": "20261204-021620-a23f",
+  "name": "community sweep: SmolLM3-3B Q4_K_M speed",
+  "command": "bash <campaign>/run-one.sh <models>/ggml-org__SmolLM3-3B-GGUF/4965cb60b150/SmolLM3-Q4_K_M.gguf SmolLM3-3B Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Night sweep 04/12: the public community bench (runner 0.2.0 frozen, llama-server b12774 CUDA, RTX 4050, every layer on the card) on every local GGUF that fits 6 GB, so LFM3/LFM2.5 can be compared with Qwen, Gemma, Phi, Granite, SmolLM at the same quant.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "SmolLM3-3B",
+    "build": "b12774"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-04T06:16:20.627Z",
+  "startedAt": "2026-12-04T06:45:12.750Z",
+  "endedAt": "2026-12-04T06:45:40.451Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-04"
+}

@@ -1,0 +1,14 @@
+benchq: job 20261206-131442-1861 "community sweep 06/12: NVIDIA-Nemotron-3.5-Bolt-E2B-2GB Q4_K_M speed"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-try.sh <models>/nvidia__NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/2d9e14bfc11f/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf NVIDIA-Nemotron-3.5-Bolt-E2B-2GB Q4_K_M speed
+benchq: started 2026-12-06T17:57:10.311Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/nvidia__NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/2d9e14bfc11f/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 2304 MiB (+1835), weights 3904 MiB
+FAIL: the server took less VRAM than 90 % of the weights, not every layer is on the GPU
+
+benchq: ended 2026-12-06T17:57:16.369Z code=3 signal=null

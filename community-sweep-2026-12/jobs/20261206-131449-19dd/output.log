@@ -1,0 +1,127 @@
+benchq: job 20261206-131449-19dd "community sweep 06/12: LFM3-1.7B speed on b13007 (anchor for the fallback build)"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-one.sh <models>/LiquidAI__LFM3-1.7B-GGUF/cd0c74c575b5/LFM3-1.7B-Q4_K_M.gguf LFM3-1.7B Q4_K_M speed
+benchq: started 2026-12-06T17:14:50.818Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.1-dev (build 13007, commit 8f50b1db9)
+model:  <models>/LiquidAI__LFM3-1.7B-GGUF/cd0c74c575b5/LFM3-1.7B-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 1902 MiB (+1433), weights 1048 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 11.82 W, [N/A], 1902 MiB, 6141 MiB, 7 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 116.9 tok/s, first token 76 ms
+  short #2: 115.2 tok/s, first token 45 ms
+  short #3: 116.6 tok/s, first token 37 ms
+  long #1: 107.5 tok/s, first token 423 ms
+  long #2: 108.3 tok/s, first token 435 ms
+  long #3: 110.1 tok/s, first token 432 ms
+
+LFM3-1.7B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 116.6 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T17:14:55.551Z",
+  "finishedAt": "2026-12-06T17:15:07.801Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "LFM3-1.7B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 147,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 36,
+          "outputTokens": 200,
+          "ttftMs": 76,
+          "genTokPerSec": 116.9,
+          "promptTokPerSec": 512.9,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 35,
+          "outputTokens": 200,
+          "ttftMs": 45,
+          "genTokPerSec": 115.2,
+          "promptTokPerSec": 1084.5,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 35,
+          "outputTokens": 200,
+          "ttftMs": 37,
+          "genTokPerSec": 116.6,
+          "promptTokPerSec": 1142,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2282,
+          "outputTokens": 200,
+          "ttftMs": 423,
+          "genTokPerSec": 107.5,
+          "promptTokPerSec": 5501.8,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2285,
+          "outputTokens": 200,
+          "ttftMs": 435,
+          "genTokPerSec": 108.3,
+          "promptTokPerSec": 5485.7,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2282,
+          "outputTokens": 200,
+          "ttftMs": 432,
+          "genTokPerSec": 110.1,
+          "promptTokPerSec": 5538.6,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/LFM3-1.7B/speed-b13007\2026-12-06T17-14-55-551Z-LFM3-1.7B.json
+Kept here only. Nothing was sent.
+36.17 W, 1908 MiB, 91 %
+
+benchq: ended 2026-12-06T17:15:10.285Z code=0 signal=null

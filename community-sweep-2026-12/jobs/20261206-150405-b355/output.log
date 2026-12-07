@@ -1,0 +1,19 @@
+benchq: job 20261206-150405-b355 "community sweep 06/12: download facebook/MobileLLM-R2-2.5B-GGUF"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh facebook/MobileLLM-R2-2.5B-GGUF 461f6315a587c3615e3a749e7834fdfc6097bc2f MobileLLM-R2-Q4_K_M.gguf 7970fbcd343c29fe4cfe3ff9fef4ca013f26cb35082fd4b1ceb562f11a23b1f6
+benchq: started 2026-12-06T19:04:05.805Z
+
+curl: (22) The requested URL returned error: 401
+attempt 1 cut, resuming
+curl: (22) The requested URL returned error: 401
+attempt 2 cut, resuming
+curl: (22) The requested URL returned error: 401
+attempt 3 cut, resuming
+curl: (22) The requested URL returned error: 401
+attempt 4 cut, resuming
+curl: (22) The requested URL returned error: 401
+attempt 5 cut, resuming
+sha256sum: '<models>/facebook__MobileLLM-R2-2.5B-GGUF/461f6315a587/MobileLLM-R2-Q4_K_M.gguf.part': No such file or directory
+FAIL: sha256 , expected 7970fbcd343c29fe4cfe3ff9fef4ca013f26cb35082fd4b1ceb562f11a23b1f6
+
+benchq: ended 2026-12-06T19:05:01.318Z code=4 signal=null

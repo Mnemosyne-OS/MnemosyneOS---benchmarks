@@ -1,0 +1,30 @@
+{
+  "id": "20261206-144813-ec31",
+  "name": "community sweep 06/12: Qwen3.5-2B recall+tools (-nothink)",
+  "command": "bash <campaign>/run-one.sh <models>/unsloth__Qwen3.5-2B-GGUF/Qwen3.5-2B-Q4_K_M.gguf Qwen3.5-2B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [
+    "OUT_SUFFIX",
+    "SRV_ARGS"
+  ],
+  "note": "Continuous sweep 06/12 (wave 5): reasoning off on the reasoning models, after Qwen3.5-0.8B went 1/18 -> 18/18. Frozen runner d90bd4939, b12774 CUDA.",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "Qwen3.5-2B"
+  },
+  "after": [
+    "20261206-144812-4ac9"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:48:13.601Z",
+  "startedAt": "2026-12-06T18:50:34.519Z",
+  "endedAt": "2026-12-06T18:50:53.825Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

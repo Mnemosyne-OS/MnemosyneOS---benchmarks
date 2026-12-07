@@ -1,0 +1,28 @@
+{
+  "id": "20261204-025021-87ff",
+  "name": "community sweep: gemma-4-E4B-it Q4_K_M speed (PLE in RAM, guard at 50 %)",
+  "command": "bash <campaign>/run-one.sh <models>/unsloth__gemma-4-E4B-it-GGUF/bfc15c382204/gemma-4-E4B-it-Q4_K_M.gguf gemma-4-E4B-it Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [
+    "MIN_PCT"
+  ],
+  "note": "Night sweep 04/12, Gemma 4 rerun: its per-layer embedding tables stay in RAM by design, so the VRAM guard is lowered to 50 % of the file.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "gemma-4-E4B-it",
+    "build": "b12774"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-04T06:50:21.475Z",
+  "startedAt": "2026-12-04T06:52:05.616Z",
+  "endedAt": "2026-12-04T06:52:43.902Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-04"
+}

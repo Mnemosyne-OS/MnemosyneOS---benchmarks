@@ -1,0 +1,30 @@
+{
+  "id": "20261204-025022-2669",
+  "name": "community sweep: gemma-4-E4B-it Q4_K_M recall+tools",
+  "command": "bash <campaign>/run-one.sh <models>/unsloth__gemma-4-E4B-it-GGUF/bfc15c382204/gemma-4-E4B-it-Q4_K_M.gguf gemma-4-E4B-it Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [
+    "MIN_PCT"
+  ],
+  "note": "Night sweep 04/12, Gemma 4 rerun (PLE in RAM).",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "gemma-4-E4B-it",
+    "build": "b12774"
+  },
+  "after": [
+    "20261204-025021-87ff"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-04T06:50:22.155Z",
+  "startedAt": "2026-12-04T06:52:45.747Z",
+  "endedAt": "2026-12-04T06:54:53.960Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-04"
+}

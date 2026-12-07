@@ -1,0 +1,8 @@
+benchq: job 20261206-131738-c998 "community sweep 06/12: download janhq/Jan-v3.5-4B-gguf"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/fetch.sh janhq/Jan-v3.5-4B-gguf 2b0fcab0066198e78f7c004a0815179fbce13985 Jan-v3.5-4B-Q4_K_M.gguf 2f5305d93100ad9105eeb47c45ef1af99ba6d568c734fc267b0628b3be41c07a
+benchq: started 2026-12-06T18:26:54.727Z
+
+downloaded and checked: <models>/janhq__Jan-v3.5-4B-gguf/2b0fcab00661/Jan-v3.5-4B-Q4_K_M.gguf (2716066656 bytes)
+
+benchq: ended 2026-12-06T18:31:18.235Z code=0 signal=null

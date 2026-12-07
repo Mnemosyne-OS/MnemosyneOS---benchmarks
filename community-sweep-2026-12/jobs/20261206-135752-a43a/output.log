@@ -1,0 +1,286 @@
+benchq: job 20261206-135752-a43a "community sweep 06/12: Nemotron-3.5-Bolt-E2B Q4_K_M recall+tools"
+benchq: cwd <private>
+benchq: $ bash <campaign>/run-try.sh <models>/nvidia__NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/2d9e14bfc11f/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf NVIDIA-Nemotron-3.5-Bolt-E2B-2GB Q4_K_M recall,tools
+benchq: started 2026-12-06T17:58:18.549Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/nvidia__NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/2d9e14bfc11f/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf (Q4_K_M), benches: recall,tools
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 2304 MiB (+1835), weights 3904 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 16.49 W, [N/A], 2304 MiB, 6141 MiB, 7 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Notebook recall
+  q01 (short): right — Dr. Varga
+  q02 (short): right — "heron-74-slate"
+  q03 (short): right — Marguerite has my green bicycle pump.
+  q04 (short): right — Room 309 on the quiet floor.
+  q05 (short): right — 4,380 euros
+  q06 (short): right — Ilse is allergic to hazelnuts, not to almonds.
+  q07 (short): right — The book club picked "The Salt Orchard" for April.
+  q08 (short): right — BM-55190-K
+  q09 (short): right — Osteria Fenwick
+  q10 (short): right — Cherokee Purple
+  q11 (short): right — Benedek Szabo
+  q12 (short): right — 1 June
+  q02 (long): right — heron-74-slate
+  q04 (long): wrong — Room 214
+  q06 (long): right — Ilse is allergic to hazelnuts, not to almonds.
+  q08 (long): right — BM-55190-K
+  q10 (long): right — Cherokee Purple
+  q12 (long): right — 1 June
+
+▶ Tool calling
+  t01: right — called get_weather
+  t02: right — called create_event
+  t03: right — called send_message
+  t04: right — called search_notes
+  t05: right — called set_timer
+  t06: right — called convert_currency
+  t07: right — called add_todo
+  t08: right — called nothing
+
+NVIDIA-Nemotron-3.5-Bolt-E2B-2GB on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — recall 17/18, tools 8/8
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T17:58:22.942Z",
+  "finishedAt": "2026-12-06T17:59:34.568Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "recall": {
+      "asked": 18,
+      "correct": 17,
+      "truncatedSuspected": false,
+      "cases": [
+        {
+          "id": "q01",
+          "size": "short",
+          "ok": true,
+          "ms": 2438,
+          "promptTokens": 1888
+        },
+        {
+          "id": "q02",
+          "size": "short",
+          "ok": true,
+          "ms": 2383,
+          "promptTokens": 1891
+        },
+        {
+          "id": "q03",
+          "size": "short",
+          "ok": true,
+          "ms": 1825,
+          "promptTokens": 1883
+        },
+        {
+          "id": "q04",
+          "size": "short",
+          "ok": true,
+          "ms": 3110,
+          "promptTokens": 1890
+        },
+        {
+          "id": "q05",
+          "size": "short",
+          "ok": true,
+          "ms": 2188,
+          "promptTokens": 1890
+        },
+        {
+          "id": "q06",
+          "size": "short",
+          "ok": true,
+          "ms": 2545,
+          "promptTokens": 1884
+        },
+        {
+          "id": "q07",
+          "size": "short",
+          "ok": true,
+          "ms": 2418,
+          "promptTokens": 1887
+        },
+        {
+          "id": "q08",
+          "size": "short",
+          "ok": true,
+          "ms": 2333,
+          "promptTokens": 1885
+        },
+        {
+          "id": "q09",
+          "size": "short",
+          "ok": true,
+          "ms": 2022,
+          "promptTokens": 1885
+        },
+        {
+          "id": "q10",
+          "size": "short",
+          "ok": true,
+          "ms": 2179,
+          "promptTokens": 1884
+        },
+        {
+          "id": "q11",
+          "size": "short",
+          "ok": true,
+          "ms": 2227,
+          "promptTokens": 1889
+        },
+        {
+          "id": "q12",
+          "size": "short",
+          "ok": true,
+          "ms": 1902,
+          "promptTokens": 1884
+        },
+        {
+          "id": "q02",
+          "size": "long",
+          "ok": true,
+          "ms": 4289,
+          "promptTokens": 11516
+        },
+        {
+          "id": "q04",
+          "size": "long",
+          "ok": false,
+          "ms": 2344,
+          "promptTokens": 11515
+        },
+        {
+          "id": "q06",
+          "size": "long",
+          "ok": true,
+          "ms": 3122,
+          "promptTokens": 11509
+        },
+        {
+          "id": "q08",
+          "size": "long",
+          "ok": true,
+          "ms": 2341,
+          "promptTokens": 11510
+        },
+        {
+          "id": "q10",
+          "size": "long",
+          "ok": true,
+          "ms": 2159,
+          "promptTokens": 11509
+        },
+        {
+          "id": "q12",
+          "size": "long",
+          "ok": true,
+          "ms": 2050,
+          "promptTokens": 11509
+        }
+      ]
+    },
+    "tools": {
+      "asked": 8,
+      "correct": 8,
+      "mode": "native",
+      "cases": [
+        {
+          "id": "t01",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 3013
+        },
+        {
+          "id": "t02",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 5529
+        },
+        {
+          "id": "t03",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 3889
+        },
+        {
+          "id": "t04",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 3976
+        },
+        {
+          "id": "t05",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2790
+        },
+        {
+          "id": "t06",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 3515
+        },
+        {
+          "id": "t07",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2951
+        },
+        {
+          "id": "t08",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2079
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/recall-tools\2026-12-06T17-58-22-942Z-NVIDIA-Nemotron-3.5-Bolt-E2B-2GB.json
+Kept here only. Nothing was sent.
+35.67 W, 2332 MiB, 94 %
+
+benchq: ended 2026-12-06T17:59:37.114Z code=0 signal=null

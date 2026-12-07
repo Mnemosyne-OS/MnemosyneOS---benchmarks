@@ -1,0 +1,286 @@
+benchq: job 20261206-150409-5fce "community sweep 06/12: OCC-RAG-2B Q4_K_M recall+tools"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-try.sh <models>/occ-ai__OCC-RAG-2B-GGUF/c64423b0283e/OCC-RAG-2B-Q4_K_M.gguf OCC-RAG-2B Q4_K_M recall,tools
+benchq: started 2026-12-06T19:11:13.374Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/occ-ai__OCC-RAG-2B-GGUF/c64423b0283e/OCC-RAG-2B-Q4_K_M.gguf (Q4_K_M), benches: recall,tools
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 2132 MiB (+1663), weights 1225 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 18.97 W, [N/A], 2132 MiB, 6141 MiB, 7 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Notebook recall
+  q01 (short): right — {"status":"ANSWERABLE","sources":[14],"answer":"Dr. Varga","full_answer":"Ilse's
+  q02 (short): right — {"status":"ANSWERABLE","sources":[1],"answer":"heron-74-slate","full_answer":"Th
+  q03 (short): right — {"status":"ANSWERABLE","sources":[1],"answer":"Marguerite","full_answer":"Your g
+  q04 (short): wrong — {"status":"ANSWERABLE","sources":[2025-02-11],"answer":"Room 214","full_answer":
+  q05 (short): wrong — {"status":"UNANSWERABLE","sources":[],"answer":"Not enough information","full_an
+  q06 (short): right — {"status":"ANSWERABLE","sources":[1],"answer":"hazelnuts","full_answer":"Accordi
+  q07 (short): right — {"status":"ANSWERABLE","sources":[9],"answer":"The Salt Orchard","full_answer":"
+  q08 (short): right — {"status":"ANSWERABLE","sources":[2025-03-22],"answer":"BM-55190-K","full_answer
+  q09 (short): right — {"status":"ANSWERABLE","sources":[1],"answer":"Osteria Fenwick","full_answer":"T
+  q10 (short): right — {"status":"ANSWERABLE","sources":[1],"answer":"Cherokee Purple","full_answer":"Y
+  q11 (short): right — {"status":"ANSWERABLE","sources":[1],"answer":"Benedek Szabo","full_answer":"The
+  q12 (short): right — {"status":"ANSWERABLE","sources":[1],"answer":"1 June","full_answer":"The car in
+  q02 (long): right — {"status":"ANSWERABLE","sources":[1],"answer":"heron-74-slate","full_answer":"Th
+  q04 (long): wrong — {"status":"ANSWERABLE","sources":[1],"answer":"Room 214","full_answer":"Accordin
+  q06 (long): right — {"status":"ANSWERABLE","sources":[2025-03-01],"answer":"hazelnuts","full_answer"
+  q08 (long): right — {"status":"ANSWERABLE","sources":[2025-03-22],"answer":"BM-55190-K","full_answer
+  q10 (long): wrong — {"status":"UNANSWERABLE","sources":[],"answer":"Not enough information","full_an
+  q12 (long): right — {"status":"ANSWERABLE","sources":[1],"answer":"1 June","full_answer":"The car in
+
+▶ Tool calling
+  t01: wrong — called nothing
+  t02: wrong — called nothing
+  t03: wrong — called nothing
+  t04: wrong — called nothing
+  t05: wrong — called nothing
+  t06: wrong — called nothing
+  t07: wrong — called nothing
+  t08: right — called nothing
+
+OCC-RAG-2B on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — recall 14/18, tools 1/8
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T19:11:17.893Z",
+  "finishedAt": "2026-12-06T19:12:18.192Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "OCC-RAG-2B",
+    "quant": "Q4_K_M"
+  },
+  "benches": {
+    "recall": {
+      "asked": 18,
+      "correct": 14,
+      "truncatedSuspected": false,
+      "cases": [
+        {
+          "id": "q01",
+          "size": "short",
+          "ok": true,
+          "ms": 1738,
+          "promptTokens": 1902
+        },
+        {
+          "id": "q02",
+          "size": "short",
+          "ok": true,
+          "ms": 1535,
+          "promptTokens": 1905
+        },
+        {
+          "id": "q03",
+          "size": "short",
+          "ok": true,
+          "ms": 2158,
+          "promptTokens": 1898
+        },
+        {
+          "id": "q04",
+          "size": "short",
+          "ok": false,
+          "ms": 1873,
+          "promptTokens": 1905
+        },
+        {
+          "id": "q05",
+          "size": "short",
+          "ok": false,
+          "ms": 3899,
+          "promptTokens": 1906
+        },
+        {
+          "id": "q06",
+          "size": "short",
+          "ok": true,
+          "ms": 1343,
+          "promptTokens": 1899
+        },
+        {
+          "id": "q07",
+          "size": "short",
+          "ok": true,
+          "ms": 1528,
+          "promptTokens": 1902
+        },
+        {
+          "id": "q08",
+          "size": "short",
+          "ok": true,
+          "ms": 1634,
+          "promptTokens": 1900
+        },
+        {
+          "id": "q09",
+          "size": "short",
+          "ok": true,
+          "ms": 1404,
+          "promptTokens": 1900
+        },
+        {
+          "id": "q10",
+          "size": "short",
+          "ok": true,
+          "ms": 1382,
+          "promptTokens": 1899
+        },
+        {
+          "id": "q11",
+          "size": "short",
+          "ok": true,
+          "ms": 1535,
+          "promptTokens": 1904
+        },
+        {
+          "id": "q12",
+          "size": "short",
+          "ok": true,
+          "ms": 1584,
+          "promptTokens": 1899
+        },
+        {
+          "id": "q02",
+          "size": "long",
+          "ok": true,
+          "ms": 4133,
+          "promptTokens": 11619
+        },
+        {
+          "id": "q04",
+          "size": "long",
+          "ok": false,
+          "ms": 1866,
+          "promptTokens": 11619
+        },
+        {
+          "id": "q06",
+          "size": "long",
+          "ok": true,
+          "ms": 1459,
+          "promptTokens": 11613
+        },
+        {
+          "id": "q08",
+          "size": "long",
+          "ok": true,
+          "ms": 1706,
+          "promptTokens": 11614
+        },
+        {
+          "id": "q10",
+          "size": "long",
+          "ok": false,
+          "ms": 3238,
+          "promptTokens": 11613
+        },
+        {
+          "id": "q12",
+          "size": "long",
+          "ok": true,
+          "ms": 1514,
+          "promptTokens": 11613
+        }
+      ]
+    },
+    "tools": {
+      "asked": 8,
+      "correct": 1,
+      "mode": "native",
+      "cases": [
+        {
+          "id": "t01",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 2218
+        },
+        {
+          "id": "t02",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 3404
+        },
+        {
+          "id": "t03",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 2268
+        },
+        {
+          "id": "t04",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 2189
+        },
+        {
+          "id": "t05",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 1495
+        },
+        {
+          "id": "t06",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 5402
+        },
+        {
+          "id": "t07",
+          "rightTool": false,
+          "argsOk": false,
+          "ok": false,
+          "ms": 5302
+        },
+        {
+          "id": "t08",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2486
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/OCC-RAG-2B/recall-tools\2026-12-06T19-11-17-893Z-OCC-RAG-2B.json
+Kept here only. Nothing was sent.
+41.35 W, 2142 MiB, 93 %
+
+benchq: ended 2026-12-06T19:12:20.714Z code=0 signal=null

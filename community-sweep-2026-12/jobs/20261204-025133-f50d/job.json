@@ -1,0 +1,27 @@
+{
+  "id": "20261204-025133-f50d",
+  "name": "community sweep: Qwen3-1.7B Q8_0 speed on arc",
+  "command": "bash <campaign>/run-other.sh <models>/Qwen__Qwen3-1.7B-GGUF/90862c4b9d27/Qwen3-1.7B-Q8_0.gguf Qwen3-1.7B Q8_0 arc",
+  "needs": [
+    "arc",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Night sweep 04/12, 2nd pass: the community bench speed on the Intel Arc iGPU (Vulkan b12340) and on the CPU (b12340), same models as the RTX pass, for the rows of machines without an NVIDIA card.",
+  "series": "community-sweep-speed-arc",
+  "tags": {
+    "model": "Qwen3-1.7B",
+    "device": "arc",
+    "build": "b12340"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-04T06:51:33.074Z",
+  "startedAt": "2026-12-04T07:02:43.783Z",
+  "endedAt": "2026-12-04T07:04:20.476Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-04"
+}

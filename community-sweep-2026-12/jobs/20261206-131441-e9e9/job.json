@@ -1,0 +1,27 @@
+{
+  "id": "20261206-131441-e9e9",
+  "name": "community sweep 06/12: OCC-4B Q4_K_M recall+tools",
+  "command": "bash <campaign>/run-try.sh <models>/occ-ai__OCC-4B-GGUF/76d4b2385b56/OCC-4B-Q4_K_M.gguf OCC-4B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 2): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "OCC-4B"
+  },
+  "after": [
+    "20261206-131440-760e"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:14:41.296Z",
+  "startedAt": "2026-12-06T17:49:46.634Z",
+  "endedAt": "2026-12-06T17:57:09.526Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

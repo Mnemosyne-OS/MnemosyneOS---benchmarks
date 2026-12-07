@@ -1,0 +1,27 @@
+{
+  "id": "20261206-131725-ee5c",
+  "name": "community sweep 06/12: Qwen3.5-0.8B Q4_K_M speed",
+  "command": "bash <campaign>/run-try.sh <models>/unsloth__Qwen3.5-0.8B-GGUF/6ab461498e20/Qwen3.5-0.8B-Q4_K_M.gguf Qwen3.5-0.8B Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 3): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "Qwen3.5-0.8B"
+  },
+  "after": [
+    "20261206-131724-b1e0"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:17:25.406Z",
+  "startedAt": "2026-12-06T18:02:51.386Z",
+  "endedAt": "2026-12-06T18:03:06.887Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

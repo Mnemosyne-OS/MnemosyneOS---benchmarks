@@ -1,0 +1,286 @@
+benchq: job 20261206-150407-ea54 "community sweep 06/12: Soma-1X-lite Q8_0 recall+tools"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-try.sh <models>/AminiTech__Soma-1X-lite-GGUF/1f69046c9f5e/Soma-1X-lite-Q8_0.gguf Soma-1X-lite Q8_0 recall,tools
+benchq: started 2026-12-06T19:09:04.874Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/AminiTech__Soma-1X-lite-GGUF/1f69046c9f5e/Soma-1X-lite-Q8_0.gguf (Q8_0), benches: recall,tools
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 2826 MiB (+2357), weights 1918 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 17.14 W, [N/A], 2826 MiB, 6141 MiB, 7 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Notebook recall
+  q01 (short): wrong — 
+  q02 (short): wrong — 
+  q03 (short): wrong — 
+  q04 (short): wrong — 
+  q05 (short): wrong — 
+  q06 (short): wrong — 
+  q07 (short): wrong — 
+  q08 (short): wrong — 
+  q09 (short): wrong — 
+  q10 (short): wrong — 
+  q11 (short): wrong — 
+  q12 (short): wrong — 
+  q02 (long): wrong — 
+  q04 (long): wrong — 
+  q06 (long): wrong — 
+  q08 (long): wrong — 
+  q10 (long): wrong — 
+  q12 (long): wrong — 
+
+▶ Tool calling
+  t01: right — called get_weather
+  t02: right — called create_event
+  t03: right — called send_message
+  t04: right — called search_notes
+  t05: right — called set_timer
+  t06: right — called convert_currency
+  t07: right — called add_todo
+  t08: right — called nothing
+
+Soma-1X-lite on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — recall 0/18, tools 8/8
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T19:09:09.656Z",
+  "finishedAt": "2026-12-06T19:10:07.846Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Soma-1X-lite",
+    "quant": "Q8_0"
+  },
+  "benches": {
+    "recall": {
+      "asked": 18,
+      "correct": 0,
+      "truncatedSuspected": false,
+      "cases": [
+        {
+          "id": "q01",
+          "size": "short",
+          "ok": false,
+          "ms": 1981,
+          "promptTokens": 1904
+        },
+        {
+          "id": "q02",
+          "size": "short",
+          "ok": false,
+          "ms": 1359,
+          "promptTokens": 1907
+        },
+        {
+          "id": "q03",
+          "size": "short",
+          "ok": false,
+          "ms": 643,
+          "promptTokens": 1900
+        },
+        {
+          "id": "q04",
+          "size": "short",
+          "ok": false,
+          "ms": 2001,
+          "promptTokens": 1907
+        },
+        {
+          "id": "q05",
+          "size": "short",
+          "ok": false,
+          "ms": 4169,
+          "promptTokens": 1908
+        },
+        {
+          "id": "q06",
+          "size": "short",
+          "ok": false,
+          "ms": 882,
+          "promptTokens": 1901
+        },
+        {
+          "id": "q07",
+          "size": "short",
+          "ok": false,
+          "ms": 1281,
+          "promptTokens": 1904
+        },
+        {
+          "id": "q08",
+          "size": "short",
+          "ok": false,
+          "ms": 1153,
+          "promptTokens": 1902
+        },
+        {
+          "id": "q09",
+          "size": "short",
+          "ok": false,
+          "ms": 10213,
+          "promptTokens": 1902
+        },
+        {
+          "id": "q10",
+          "size": "short",
+          "ok": false,
+          "ms": 1074,
+          "promptTokens": 1901
+        },
+        {
+          "id": "q11",
+          "size": "short",
+          "ok": false,
+          "ms": 1852,
+          "promptTokens": 1906
+        },
+        {
+          "id": "q12",
+          "size": "short",
+          "ok": false,
+          "ms": 1224,
+          "promptTokens": 1901
+        },
+        {
+          "id": "q02",
+          "size": "long",
+          "ok": false,
+          "ms": 3471,
+          "promptTokens": 11621
+        },
+        {
+          "id": "q04",
+          "size": "long",
+          "ok": false,
+          "ms": 13392,
+          "promptTokens": 11621
+        },
+        {
+          "id": "q06",
+          "size": "long",
+          "ok": false,
+          "ms": 1005,
+          "promptTokens": 11615
+        },
+        {
+          "id": "q08",
+          "size": "long",
+          "ok": false,
+          "ms": 726,
+          "promptTokens": 11616
+        },
+        {
+          "id": "q10",
+          "size": "long",
+          "ok": false,
+          "ms": 636,
+          "promptTokens": 11615
+        },
+        {
+          "id": "q12",
+          "size": "long",
+          "ok": false,
+          "ms": 1272,
+          "promptTokens": 11615
+        }
+      ]
+    },
+    "tools": {
+      "asked": 8,
+      "correct": 8,
+      "mode": "native",
+      "cases": [
+        {
+          "id": "t01",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 1633
+        },
+        {
+          "id": "t02",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 2336
+        },
+        {
+          "id": "t03",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 1269
+        },
+        {
+          "id": "t04",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 693
+        },
+        {
+          "id": "t05",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 845
+        },
+        {
+          "id": "t06",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 1340
+        },
+        {
+          "id": "t07",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 849
+        },
+        {
+          "id": "t08",
+          "rightTool": true,
+          "argsOk": true,
+          "ok": true,
+          "ms": 883
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/Soma-1X-lite/recall-tools\2026-12-06T19-09-09-656Z-Soma-1X-lite.json
+Kept here only. Nothing was sent.
+36.10 W, 2834 MiB, 95 %
+
+benchq: ended 2026-12-06T19:10:10.329Z code=0 signal=null

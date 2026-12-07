@@ -1,0 +1,25 @@
+{
+  "id": "20261206-161857-32fd",
+  "name": "community sweep 06/12: Qwen3.5-0.8B speed on CPU",
+  "command": "bash <campaign>/run-other.sh <models>/unsloth__Qwen3.5-0.8B-GGUF/6ab461498e20/Qwen3.5-0.8B-Q4_K_M.gguf Qwen3.5-0.8B Q4_K_M cpu",
+  "needs": [
+    "cpu",
+    "ram"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "06/12 sweep, CPU column: speed only on the Core Ultra 7 155H, same frozen runner d90bd4939.",
+  "series": "community-sweep-speed-cpu",
+  "tags": {
+    "model": "Qwen3.5-0.8B"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T20:18:57.591Z",
+  "startedAt": "2026-12-06T20:20:09.651Z",
+  "endedAt": "2026-12-06T20:20:53.738Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

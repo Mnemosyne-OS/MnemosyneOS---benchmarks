@@ -1,0 +1,28 @@
+{
+  "id": "20261206-144820-6535",
+  "name": "community sweep 06/12: MiniCPM5-2B speed (-nothink)",
+  "command": "bash <campaign>/run-one.sh <models>/openbmb__MiniCPM5-2B-GGUF/8ad02b786ab8/MiniCPM5-2B-Q4_K_M.gguf MiniCPM5-2B Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [
+    "OUT_SUFFIX",
+    "SRV_ARGS"
+  ],
+  "note": "Continuous sweep 06/12 (wave 5): reasoning off on the reasoning models, after Qwen3.5-0.8B went 1/18 -> 18/18. Frozen runner d90bd4939, b12774 CUDA.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "MiniCPM5-2B"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:48:20.330Z",
+  "startedAt": "2026-12-06T19:00:42.670Z",
+  "endedAt": "2026-12-06T19:01:04.941Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

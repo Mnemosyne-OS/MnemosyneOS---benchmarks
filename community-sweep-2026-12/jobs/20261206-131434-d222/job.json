@@ -1,0 +1,27 @@
+{
+  "id": "20261206-131434-d222",
+  "name": "community sweep 06/12: DR-Tulu2-4B Q4_K_M recall+tools",
+  "command": "bash <campaign>/run-try.sh <models>/bartowski__allenai_DR-Tulu2-4B-GGUF/71847f39f71b/allenai_DR-Tulu2-4B-Q4_K_M.gguf DR-Tulu2-4B Q4_K_M recall,tools",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": false,
+  "timeoutMs": 4500000,
+  "envNames": [],
+  "note": "Continuous sweep 06/12 (wave 2): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-quality",
+  "tags": {
+    "model": "DR-Tulu2-4B"
+  },
+  "after": [
+    "20261206-131434-fef0"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:14:34.562Z",
+  "startedAt": "2026-12-06T17:29:26.089Z",
+  "endedAt": "2026-12-06T17:37:13.905Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

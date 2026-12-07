@@ -1,0 +1,26 @@
+{
+  "id": "20261204-021618-7e8f",
+  "name": "community sweep: granite-4.2-3b Q4_K_M speed",
+  "command": "bash <campaign>/run-one.sh <models>/ibm-granite__granite-4.2-3b-GGUF/c40945d71cd9/granite-4.2-3b-Q4_K_M.gguf granite-4.2-3b Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [],
+  "note": "Night sweep 04/12: the public community bench (runner 0.2.0 frozen, llama-server b12774 CUDA, RTX 4050, every layer on the card) on every local GGUF that fits 6 GB, so LFM3/LFM2.5 can be compared with Qwen, Gemma, Phi, Granite, SmolLM at the same quant.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "granite-4.2-3b",
+    "build": "b12774"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-04T06:16:18.907Z",
+  "startedAt": "2026-12-04T06:43:10.452Z",
+  "endedAt": "2026-12-04T06:43:39.572Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-04"
+}

@@ -1,0 +1,14 @@
+benchq: job 20261204-021403-6584 "community bench sweep: LFM2.5-8B-A1B Q4_K_M speed, b12774 CUDA (anchor vs 9e68)"
+benchq: cwd <bench-queue>
+benchq: $ bash <campaign>/run-one.sh <models>/LiquidAI__LFM2.5-8B-A1B-GGUF/LFM2.5-8B-A1B-Q4_K_M.gguf LFM2.5-8B-A1B Q4_K_M speed
+benchq: started 2026-12-04T06:14:04.337Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/LiquidAI__LFM2.5-8B-A1B-GGUF/LFM2.5-8B-A1B-Q4_K_M.gguf (Q4_K_M), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 5x2s
+offload: not found
+FAIL: not every layer is on the GPU
+
+benchq: ended 2026-12-04T06:14:19.406Z code=3 signal=null

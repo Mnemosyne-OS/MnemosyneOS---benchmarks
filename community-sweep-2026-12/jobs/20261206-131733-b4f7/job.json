@@ -1,0 +1,29 @@
+{
+  "id": "20261206-131733-b4f7",
+  "name": "community sweep 06/12: gemma-4-E2B-it-qat-q4_0 Q4_0 speed",
+  "command": "bash <campaign>/run-try.sh <models>/google__gemma-4-E2B-it-qat-q4_0-gguf/675cff42a74c/gemma-4-E2B_q4_0-it.gguf gemma-4-E2B-it-qat-q4_0 Q4_0 speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [
+    "MIN_PCT"
+  ],
+  "note": "Continuous sweep 06/12 (wave 3): new small GGUFs from Hugging Face through the community bench, same protocol as the 04/12 table (runner d90bd4939, b12774 CUDA, falls back to b13007 for an unknown arch).",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "gemma-4-E2B-it-qat-q4_0"
+  },
+  "after": [
+    "20261206-131732-ba69"
+  ],
+  "status": "done",
+  "submittedAt": "2026-12-06T17:17:33.117Z",
+  "startedAt": "2026-12-06T18:21:17.386Z",
+  "endedAt": "2026-12-06T18:21:39.965Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

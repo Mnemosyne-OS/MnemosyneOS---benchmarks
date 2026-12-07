@@ -1,0 +1,28 @@
+{
+  "id": "20261206-144816-8229",
+  "name": "community sweep 06/12: SmolLM3-3B speed (-nothink)",
+  "command": "bash <campaign>/run-one.sh <models>/ggml-org__SmolLM3-3B-GGUF/4965cb60b150/SmolLM3-Q4_K_M.gguf SmolLM3-3B Q4_K_M speed",
+  "needs": [
+    "nvidia",
+    "cpu"
+  ],
+  "measures": true,
+  "timeoutMs": 1800000,
+  "envNames": [
+    "OUT_SUFFIX",
+    "SRV_ARGS"
+  ],
+  "note": "Continuous sweep 06/12 (wave 5): reasoning off on the reasoning models, after Qwen3.5-0.8B went 1/18 -> 18/18. Frozen runner d90bd4939, b12774 CUDA.",
+  "series": "community-sweep-speed",
+  "tags": {
+    "model": "SmolLM3-3B"
+  },
+  "after": [],
+  "status": "done",
+  "submittedAt": "2026-12-06T18:48:16.188Z",
+  "startedAt": "2026-12-06T18:55:13.536Z",
+  "endedAt": "2026-12-06T18:55:38.644Z",
+  "exitCode": 0,
+  "retryOf": null,
+  "submittedBy": "night sweep 2026-12-06"
+}

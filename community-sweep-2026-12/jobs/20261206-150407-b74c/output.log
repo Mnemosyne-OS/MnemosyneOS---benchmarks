@@ -1,0 +1,127 @@
+benchq: job 20261206-150407-b74c "community sweep 06/12: Soma-1X-lite Q8_0 speed"
+benchq: cwd <campaign>
+benchq: $ bash <campaign>/run-try.sh <models>/AminiTech__Soma-1X-lite-GGUF/1f69046c9f5e/Soma-1X-lite-Q8_0.gguf Soma-1X-lite Q8_0 speed
+benchq: started 2026-12-06T19:08:40.815Z
+
+runner: community bench 0.2.0, frozen copy of tools/community-bench at d90bd4939
+server: version: 1.1.0-dev (build 12774, commit 171527522)
+model:  <models>/AminiTech__Soma-1X-lite-GGUF/1f69046c9f5e/Soma-1X-lite-Q8_0.gguf (Q8_0), benches: speed
+power: battery status 2 (2 = on AC), charge 100 %
+server up after 2x2s
+offload check: VRAM 469 -> 2826 MiB (+2357), weights 1918 MiB
+name, driver_version, power.draw [W], power.limit [W], memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 592.82, 16.72 W, [N/A], 2826 MiB, 6141 MiB, 7 %
+Mnemosyne community bench 0.2.0
+Everything in the dataset is fictional. Nothing is sent unless you choose it at the end.
+
+Dataset mnemo-community-bench v1 (sha256 a7f8aa3164aa…) ready.
+
+
+Machine: Intel(R) Core(TM) Ultra 7 155H, 22 threads, 31.4 GB RAM, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+
+▶ Speed
+  short #1: 72 tok/s, first token 83 ms
+  short #2: 72.3 tok/s, first token 74 ms
+  short #3: 72 tok/s, first token 89 ms
+  long #1: 70.6 tok/s, first token 542 ms
+  long #2: 71.1 tok/s, first token 562 ms
+  long #3: 69.9 tok/s, first token 563 ms
+
+Soma-1X-lite on NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB — 72 tok/s
+
+This is the whole result, exactly as it would be sent:
+{
+  "schema": 1,
+  "runner": "0.2.0",
+  "dataset": {
+    "id": "mnemo-community-bench",
+    "version": "1",
+    "sha256": "a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95"
+  },
+  "startedAt": "2026-12-06T19:08:45.447Z",
+  "finishedAt": "2026-12-06T19:09:00.292Z",
+  "machine": {
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+    "cpuCores": 22,
+    "ramGb": 31.4,
+    "gpus": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB"
+    ],
+    "gpuNote": null
+  },
+  "engine": {
+    "server": "openai-compatible",
+    "model": "Soma-1X-lite",
+    "quant": "Q8_0"
+  },
+  "benches": {
+    "speed": {
+      "warmupMs": 216,
+      "runs": [
+        {
+          "case": "short",
+          "promptTokens": 140,
+          "outputTokens": 44,
+          "ttftMs": 83,
+          "genTokPerSec": 72,
+          "promptTokPerSec": 460,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 140,
+          "outputTokens": 200,
+          "ttftMs": 74,
+          "genTokPerSec": 72.3,
+          "promptTokPerSec": 532,
+          "source": "server"
+        },
+        {
+          "case": "short",
+          "promptTokens": 142,
+          "outputTokens": 78,
+          "ttftMs": 89,
+          "genTokPerSec": 72,
+          "promptTokPerSec": 526,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2690,
+          "outputTokens": 188,
+          "ttftMs": 542,
+          "genTokPerSec": 70.6,
+          "promptTokPerSec": 5008.6,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2692,
+          "outputTokens": 200,
+          "ttftMs": 562,
+          "genTokPerSec": 71.1,
+          "promptTokPerSec": 4950.8,
+          "source": "server"
+        },
+        {
+          "case": "long",
+          "promptTokens": 2692,
+          "outputTokens": 200,
+          "ttftMs": 563,
+          "genTokPerSec": 69.9,
+          "promptTokPerSec": 5123.3,
+          "source": "server"
+        }
+      ]
+    }
+  }
+}
+
+Saved to <campaign>/out/Soma-1X-lite/speed\2026-12-06T19-08-45-447Z-Soma-1X-lite.json
+Kept here only. Nothing was sent.
+34.92 W, 2834 MiB, 93 %
+
+benchq: ended 2026-12-06T19:09:02.957Z code=0 signal=null
