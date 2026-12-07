@@ -5,8 +5,8 @@
 
 Two nights of runs, 4 and 6 December 2026. One laptop, 44 GGUF models from 65M to 8B
 parameters, every one run with the public [community bench](../community-bench/) of this
-repository. Each figure below is recomputed from the raw runner files by
-[`verify.js`](verify.js).
+repository. Every table row below is recomputed from the raw runner files by
+[`verify.js`](verify.js), which fails if a row of this page differs.
 
 **Not a memory score.** The recall test gives a bare model a notebook inside its prompt
 and asks questions about it. No Mnemosyne OS memory engine is involved. Nothing here
@@ -21,7 +21,7 @@ compares with the LongMemEval or BEAM rows of this repository.
 ## Method
 
 - Runner: community bench 0.2.0, the copy in [`community-bench/`](../community-bench/)
-  (frozen at source commit `d90bd4939`). Dataset `mnemo-community-bench` v1, sha256
+  (frozen at source commit `d90bd4939`, published here as `2ce88da`). Dataset `mnemo-community-bench` v1, sha256
   `a7f8aa3164aa17c01c479689f99e998940ee6719300090b56d875e7404430f95`, fictional and CC0.
 - **Speed**: generation tokens per second reported by the server, median of 3 runs on a
   short prompt. Each runner file also holds 3 runs on a prompt of about 2 300 tokens.
@@ -31,6 +31,8 @@ compares with the LongMemEval or BEAM rows of this repository.
   checking the call, no judge.
 - Server: `llama-server` with `--jinja`. One run per model and setting, except the
   4 models of the repeat table.
+- Background load on the laptop was not held equal between the two nights. Compare
+  speeds within one night.
 
 | Config folder | Device | Server | Context | Reasoning |
 |---|---|---|---|---|
@@ -111,36 +113,39 @@ Ordered by speed. "Reasoning off" columns exist for the models that think before
 
 15 models that think before they answer, run again on 6 December with
 `--reasoning-budget 0`. The "on" side is the model's own run in the default setting.
+Read speed within a night: the pairs measured on the same night move by 0 to 8 %, the
+pairs whose "on" run is from 4 December by up to 14 %.
 
-| Model | Gen tok/s on → off | Recall on → off | Tools on → off | Median time per recall answer on → off |
-|---|---|---|---|---|
-| LFM2.5-1.2B-Thinking | 201.9 → 174.6 | 13/18 → 12/18 | 8/8 → 8/8 | 3.6 s → 2.0 s |
-| MiniCPM5-1B | 189.7 → 197.6 | 8/18 → 8/18 | 7/8 → 7/8 | 2.4 s → 2.2 s |
-| Qwen3.5-0.8B | 177.1 → 179.9 | 1/18 → 18/18 | 8/8 → 8/8 | 24.2 s → 0.21 s |
-| Qwen3.5-2B | 109.5 → 99.9 | 11/18 → 18/18 | 8/8 → 7/8 | 13.9 s → 0.27 s |
-| Spark-X2.5-1.7B | 104.1 → 103.3 | 18/18 → 18/18 | 7/8 → 3/8 | 1.2 s → 0.19 s |
-| Qwen3.8-2B-Distill | 100.5 → 101.9 | 15/18 → 18/18 | 8/8 → 6/8 | 1.4 s → 0.37 s |
-| MiniCPM5-2B | 87.6 → 94.1 | 18/18 → 18/18 | 8/8 → 8/8 | 1.2 s → 1.2 s |
-| Qwen3-1.7B | 86.9 → 81.2 | 18/18 → 18/18 | 7/8 → 7/8 | 2.4 s → 0.35 s |
-| SmolLM3-3B | 69.3 → 72.4 | 14/18 → 17/18 | 1/8 → 1/8 | 4.5 s → 0.38 s |
-| Qwen3-4B | 60.2 → 54.1 | 18/18 → 18/18 | 7/8 → 8/8 | 3.8 s → 3.9 s |
-| Qwen3.5-4B | 53.4 → 50.2 | 18/18 → 18/18 | 8/8 → 8/8 | 13.8 s → 0.55 s |
-| OCC-4B | 49 → 49 | 17/18 → 18/18 | 8/8 → 8/8 | 15.5 s → 0.58 s |
-| OpenFrogNano-4B | 48 → 49.9 | 17/18 → 18/18 | 8/8 → 8/8 | 13.9 s → 0.52 s |
-| DR-Tulu2-4B | 47.6 → 50.2 | 16/18 → 18/18 | 8/8 → 8/8 | 15.7 s → 0.51 s |
-| Qwen3.8-4B-Distill | 47.5 → 50.6 | 18/18 → 18/18 | 8/8 → 8/8 | 2.6 s → 0.56 s |
+| Model | Night on → off | Gen tok/s on → off | Recall on → off | Tools on → off | Median time per recall answer on → off |
+|---|---|---|---|---|---|
+| LFM2.5-1.2B-Thinking | 12-04 → 12-06 | 201.9 → 174.6 | 13/18 → 12/18 | 8/8 → 8/8 | 3.6 s → 2.0 s |
+| MiniCPM5-1B | 12-06 → 12-06 | 189.7 → 197.6 | 8/18 → 8/18 | 7/8 → 7/8 | 2.4 s → 2.2 s |
+| Qwen3.5-0.8B | 12-06 → 12-06 | 177.1 → 179.9 | 1/18 → 18/18 | 8/8 → 8/8 | 24.2 s → 0.21 s |
+| Qwen3.5-2B | 12-04 → 12-06 | 109.5 → 99.9 | 11/18 → 18/18 | 8/8 → 7/8 | 13.9 s → 0.27 s |
+| Spark-X2.5-1.7B | 12-06 → 12-06 | 104.1 → 103.3 | 18/18 → 18/18 | 7/8 → 3/8 | 1.2 s → 0.19 s |
+| Qwen3.8-2B-Distill | 12-06 → 12-06 | 100.5 → 101.9 | 15/18 → 18/18 | 8/8 → 6/8 | 1.4 s → 0.37 s |
+| MiniCPM5-2B | 12-06 → 12-06 | 87.6 → 94.1 | 18/18 → 18/18 | 8/8 → 8/8 | 1.2 s → 1.2 s |
+| Qwen3-1.7B | 12-04 → 12-06 | 86.9 → 81.2 | 18/18 → 18/18 | 7/8 → 7/8 | 2.4 s → 0.35 s |
+| SmolLM3-3B | 12-04 → 12-06 | 69.3 → 72.4 | 14/18 → 17/18 | 1/8 → 1/8 | 4.5 s → 0.38 s |
+| Qwen3-4B | 12-04 → 12-06 | 60.2 → 54.1 | 18/18 → 18/18 | 7/8 → 8/8 | 3.8 s → 3.9 s |
+| Qwen3.5-4B | 12-04 → 12-06 | 53.4 → 50.2 | 18/18 → 18/18 | 8/8 → 8/8 | 13.8 s → 0.55 s |
+| OCC-4B | 12-06 → 12-06 | 49 → 49 | 17/18 → 18/18 | 8/8 → 8/8 | 15.5 s → 0.58 s |
+| OpenFrogNano-4B | 12-06 → 12-06 | 48 → 49.9 | 17/18 → 18/18 | 8/8 → 8/8 | 13.9 s → 0.52 s |
+| DR-Tulu2-4B | 12-06 → 12-06 | 47.6 → 50.2 | 16/18 → 18/18 | 8/8 → 8/8 | 15.7 s → 0.51 s |
+| Qwen3.8-4B-Distill | 12-06 → 12-06 | 47.5 → 50.6 | 18/18 → 18/18 | 8/8 → 8/8 | 2.6 s → 0.56 s |
 
 What the rows show:
 
-- Qwen3.5-0.8B with reasoning on spent the whole 4 096-token budget thinking on almost
-  every question (24 s each) and rarely reached an answer. With reasoning off it answers
-  all 18 in about 0.2 s each.
-- The same holds for Qwen3.5-2B and the 4B fine-tunes based on Qwen3.5 (OCC, OpenFrogNano,
-  DR-Tulu2): their recall misses were the thinking running out of budget, not the reading.
+- Qwen3.5-0.8B with reasoning on missed 17 of 18. Each miss took 23 to 27 s, about the
+  time this model needs to generate the whole 4 096-token answer budget. With reasoning
+  off it answers all 18 in about 0.2 s each.
+- Same pattern for Qwen3.5-2B (misses of 39 to 43 s) and for the three 4B models whose
+  model cards name Qwen3.5-4B as their base (OCC-4B, OpenFrogNano-4B, DR-Tulu2-4B, misses
+  of 83 to 100 s). With reasoning off all of them reach 18/18.
 - Turning reasoning off cost tool calls on two models: Spark-X2.5-1.7B (7/8 → 3/8) and
   Qwen3.8-2B-Distill (8/8 → 6/8). Measure both settings before choosing one.
-- The flag changes nothing on MiniCPM5 and Qwen3-4B (same time per answer): their chat
-  templates do not pass it through, so the server cannot cut their thinking.
+- The flag has no visible effect on MiniCPM5 and Qwen3-4B: same scores, same time per
+  answer. Why was not probed.
 
 ## Repeat runs
 

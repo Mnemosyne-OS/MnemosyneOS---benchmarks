@@ -5,6 +5,7 @@
 // record the server flags, so the config folder name carries them: see CONFIGS below and
 // the job that wrote the folder in jobs/ (its output.log prints the server build and model).
 // Every runner file is its own row: nothing is pooled across files.
+// The default mode also checks that every table row of SUMMARY.md matches the raw files.
 //
 //   node verify.js            exit 0 when data.json matches the raw files, 1 otherwise
 //   node verify.js --write    rewrite data.json from the raw files
@@ -69,10 +70,9 @@ const data = { generatedFrom: 'results/', rule: 'one row per runner file; speed 
 const file = path.join(here, 'data.json');
 const arg = process.argv[2];
 
-if (arg === '--write') {
-  fs.writeFileSync(file, JSON.stringify(data, null, 1) + '\n');
-  console.log(`data.json written, ${data.rows.length} rows`);
-} else if (arg === '--tables') {
+function tables() {
+  const lines = [];
+  const log = (x) => lines.push(...x.split('\n'));
   const R = data.rows;
   const find = (night, model, config) => R.find((r) => r.night === night && r.model === model && r.config === config);
   const frac = (x) => (x ? `${x.correct}/${x.asked}` : '-');
@@ -88,39 +88,54 @@ if (arg === '--write') {
     main.push({ m, night, quant: (s || q).quant, tok: s?.speed.genTokPerSecShort ?? null, s, q, off, offS });
   }
   main.sort((a, b) => (b.tok ?? -1) - (a.tok ?? -1));
-  console.log('| Model | Quant | Night | Gen tok/s | Recall | Tools | Recall, reasoning off | Tools, reasoning off |');
-  console.log('|---|---|---|---|---|---|---|---|');
+  log('| Model | Quant | Night | Gen tok/s | Recall | Tools | Recall, reasoning off | Tools, reasoning off |');
+  log('|---|---|---|---|---|---|---|---|');
   for (const x of main) {
-    console.log(`| ${x.m} | ${x.quant} | ${x.night.slice(5)} | ${x.tok ?? '-'} | ${x.q ? `${frac(x.q.recall)} (${x.q.recall.short} short, ${x.q.recall.long} long)` : '-'} | ${frac(x.q?.tools)} | ${frac(x.off?.recall)} | ${frac(x.off?.tools)} |`);
+    log(`| ${x.m} | ${x.quant} | ${x.night.slice(5)} | ${x.tok ?? '-'} | ${x.q ? `${frac(x.q.recall)} (${x.q.recall.short} short, ${x.q.recall.long} long)` : '-'} | ${frac(x.q?.tools)} | ${frac(x.off?.recall)} | ${frac(x.off?.tools)} |`);
   }
-  console.log('\n| Model | Gen tok/s on → off | Recall on → off | Tools on → off | Median time per recall answer on → off |');
-  console.log('|---|---|---|---|---|');
+  // Speed differs between nights on this machine: each side of a pair names its night.
+  log('\n| Model | Night on → off | Gen tok/s on → off | Recall on → off | Tools on → off | Median time per recall answer on → off |');
+  log('|---|---|---|---|---|---|');
   for (const x of main.filter((y) => y.off)) {
     const on = find('2026-12-06', x.m, 'recall-tools') || find('2026-12-04', x.m, 'recall-tools');
     const onS = find('2026-12-06', x.m, 'speed') || find('2026-12-04', x.m, 'speed');
-    console.log(`| ${x.m} | ${onS?.speed.genTokPerSecShort ?? '-'} → ${x.offS?.speed.genTokPerSecShort ?? '-'} | ${frac(on?.recall)} → ${frac(x.off.recall)} | ${frac(on?.tools)} → ${frac(x.off.tools)} | ${sec(on?.recall.medianMs)} → ${sec(x.off.recall.medianMs)} |`);
+    log(`| ${x.m} | ${(onS || on).night.slice(5)} → 12-06 | ${onS?.speed.genTokPerSecShort ?? '-'} → ${x.offS?.speed.genTokPerSecShort ?? '-'} | ${frac(on?.recall)} → ${frac(x.off.recall)} | ${frac(on?.tools)} → ${frac(x.off.tools)} | ${sec(on?.recall.medianMs)} → ${sec(x.off.recall.medianMs)} |`);
   }
-  console.log('\n| Model | Run 1 tok/s | Run 2 tok/s | Run 1 recall, tools | Run 2 recall, tools |');
-  console.log('|---|---|---|---|---|');
+  log('\n| Model | Run 1 tok/s | Run 2 tok/s | Run 1 recall, tools | Run 2 recall, tools |');
+  log('|---|---|---|---|---|');
   for (const r of R.filter((y) => y.config === 'speed-run2')) {
     const a = find(r.night, r.model, 'speed'); const qa = find(r.night, r.model, 'recall-tools'); const qb = find(r.night, r.model, 'recall-tools-run2');
-    console.log(`| ${r.model} | ${a.speed.genTokPerSecShort} | ${r.speed.genTokPerSecShort} | ${frac(qa.recall)}, ${frac(qa.tools)} | ${frac(qb.recall)}, ${frac(qb.tools)} |`);
+    log(`| ${r.model} | ${a.speed.genTokPerSecShort} | ${r.speed.genTokPerSecShort} | ${frac(qa.recall)}, ${frac(qa.tools)} | ${frac(qb.recall)}, ${frac(qb.tools)} |`);
   }
   for (const cfg of ['speed-arc', 'speed-cpu']) {
-    console.log(`\n| Model | Night | ${CONFIGS[cfg].device} gen tok/s |`);
-    console.log('|---|---|---|');
+    log(`\n| Model | Night | ${CONFIGS[cfg].device} gen tok/s |`);
+    log('|---|---|---|');
     for (const r of R.filter((y) => y.config === cfg).sort((a, b) => b.speed.genTokPerSecShort - a.speed.genTokPerSecShort)) {
-      console.log(`| ${r.model} | ${r.night.slice(5)} | ${r.speed.genTokPerSecShort} |`);
+      log(`| ${r.model} | ${r.night.slice(5)} | ${r.speed.genTokPerSecShort} |`);
     }
   }
-  console.log('\n| Model | Night | Build | Gen tok/s | File |');
-  console.log('|---|---|---|---|---|');
+  log('\n| Model | Night | Build | Gen tok/s | File |');
+  log('|---|---|---|---|---|');
   for (const r of R.filter((y) => /^speed(-b\d+)?$/.test(y.config) && (y.config !== 'speed' || R.filter((z) => z.model === y.model && z.config === 'speed' && z.night === y.night).length > 1 || R.some((z) => z.model === y.model && /^speed-b\d+$/.test(z.config))))) {
-    console.log(`| ${r.model} | ${r.night.slice(5)} | ${r.server} | ${r.speed.genTokPerSecShort} | ${r.file} |`);
+    log(`| ${r.model} | ${r.night.slice(5)} | ${r.server} | ${r.speed.genTokPerSecShort} | ${r.file} |`);
   }
+  return lines;
+  return lines;
+}
+
+if (arg === '--write') {
+  fs.writeFileSync(file, JSON.stringify(data, null, 1) + '\n');
+  console.log(`data.json written, ${data.rows.length} rows`);
+} else if (arg === '--tables') {
+  console.log(tables().join('\n'));
 } else {
   if (!fs.existsSync(file)) { console.error('data.json missing: run node verify.js --write'); process.exit(1); }
   const want = JSON.stringify(data); const have = JSON.stringify(JSON.parse(fs.readFileSync(file, 'utf8')));
   if (want !== have) { console.error('MISMATCH: data.json does not match the raw files in results/'); process.exit(1); }
-  console.log(`OK: ${data.rows.length} rows of data.json recomputed from ${data.rows.length} raw runner files`);
+  // Every data row of every table must appear, character for character, in SUMMARY.md.
+  const summary = fs.readFileSync(path.join(here, 'SUMMARY.md'), 'utf8').replace(/\r\n/g, '\n').split('\n');
+  const rowsOut = tables().filter((l) => l.startsWith('| ') && !/^\| Model \|/.test(l));
+  const missing = rowsOut.filter((l) => !summary.includes(l));
+  if (missing.length) { console.error(`MISMATCH: ${missing.length} table rows of SUMMARY.md differ from the raw files, first: ${missing[0]}`); process.exit(1); }
+  console.log(`OK: ${data.rows.length} rows of data.json recomputed from ${data.rows.length} raw runner files; ${rowsOut.length} table rows of SUMMARY.md match`);
 }
