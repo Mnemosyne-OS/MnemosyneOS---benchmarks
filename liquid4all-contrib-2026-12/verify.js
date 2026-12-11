@@ -22,6 +22,23 @@ function fisherOneSided(a, b, c, d) {
   return p;
 }
 
+// Whitespace between </think> and the next text, counted per call class. Generations
+// without a </think> are counted apart.
+function afterThink(gens) {
+  const out = {};
+  for (const g of gens) {
+    const i = g.text.indexOf('</think>');
+    let key = 'no </think>';
+    if (i >= 0) {
+      const ws = g.text.slice(i + '</think>'.length).match(/^[ \t\r\n]*/)[0];
+      key = ws === '' ? 'nothing' : JSON.stringify(ws);
+    }
+    out[key] ??= {};
+    out[key][g.class] = (out[key][g.class] ?? 0) + 1;
+  }
+  return out;
+}
+
 // --- docs#130: tool-call format, 20 samples per cell (job 21b8) ---
 function toolcall() {
   const id = '20261203-053730-21b8';
@@ -51,6 +68,9 @@ function toolcall() {
       wellFormedExcludingCut: `${good.length}/${tool.length - cut.length}`,
       proseWhenNoToolNeeded: `${none.filter((g) => g.class === 'prose').length}/${none.length}`,
       quoting: quote,
+      // What the model writes right after </think>, against the class of the call
+      // (added 2026-12-10 for the question on LiquidAI/LFM2.5-8B-A1B discussion #36).
+      afterThink: afterThink(tool),
       perScenario: Object.fromEntries(metrics.rows.filter((r) => r.variant === v).map((r) => [r.scenario, r.counts])),
     };
   }

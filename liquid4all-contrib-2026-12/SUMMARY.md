@@ -47,6 +47,13 @@ Script: [`scripts/toolcall_drift.py`](scripts/toolcall_drift.py), job `21b8`.
 | prose when no tool is needed | 20/20 | 20/20 |
 
 - Without the cut-off runs: 98/98 against 85/95. Fisher exact, one-sided, p = 0.00065.
+- Five of the directive's 85 well-formed calls are written inside an unclosed `<think>`. The
+  classifier counts them as well-formed, but a server that splits reasoning from content would
+  likely drop them.
+- What follows `</think>` (`afterThink` in `data.json`, added 2026-12-10): with the published
+  template all 98 calls start right after it, with no whitespace. With the directive, 30
+  generations put a newline first, and all 10 failed calls that closed their thinking are
+  among them.
 - Not tested: a provider that matches the sentinels as plain text. The issue names it
   as the worst case.
 

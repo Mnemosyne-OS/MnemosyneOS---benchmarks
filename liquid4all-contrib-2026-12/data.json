@@ -17,6 +17,14 @@
      "single": 0,
      "mixedOrNone": 0
     },
+    "afterThink": {
+     "nothing": {
+      "pythonic": 98
+     },
+     "no </think>": {
+      "prose": 2
+     }
+    },
     "perScenario": {
      "repo-explore": {
       "pythonic": 18,
@@ -50,6 +58,22 @@
      "double": 55,
      "single": 15,
      "mixedOrNone": 15
+    },
+    "afterThink": {
+     "nothing": {
+      "pythonic": 62
+     },
+     "no </think>": {
+      "json": 1,
+      "prose": 4,
+      "pythonic": 5
+     },
+     "\"\\n\"": {
+      "pythonic": 18,
+      "bare-pythonic": 7,
+      "prose": 1,
+      "json": 2
+     }
     },
     "perScenario": {
      "repo-explore": {
